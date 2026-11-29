@@ -217,9 +217,16 @@
       "maturity_date": "2026-11-29",
       "falsification": "Signals tied to Trump, Putin and Xi plan historic joint meeting in China next week, White House says fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-11-29T01:08:34.006637+00:00",
+      "evidence_used": [
+        "- BBC World: Zelensky questions 'strange' Trump-Putin friendship in BBC interview (https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Zelensky criticises 'strange' Trump-Putin friendship in BBC interview (https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Two American Airlines planes clip wings before takeoff at Reagan airport (https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Behind China's spectacular rise, voices who defied it say they are being drowned out (https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Argentina's bid to stop Falklands oil drilling rejected (https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)"
+      ]
     },
     {
       "id": "fbace670921da0a1",
@@ -2617,5 +2624,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-11-28T02:34:04.832006+00:00"
+  "last_updated": "2026-11-29T01:08:33.515633+00:00"
 }
