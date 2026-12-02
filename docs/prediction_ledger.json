@@ -53,6 +53,19 @@
       "validated_at": null
     },
     {
+      "id": "2fbe44775f133873",
+      "created_at": "2026-12-03",
+      "root_cause": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "prediction": "Momentum around EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea is likely to compound if current conditions hold.",
+      "timeline": "4-8 weeks",
+      "maturity_date": "2027-01-28",
+      "falsification": "Signals tied to EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea fade or reverse without downstream spillover.",
+      "severity": "medium",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
       "id": "bbe27002b16713ad",
       "created_at": "2026-11-24",
       "root_cause": "Iranian authorities flog singer who performed without hijab, lawyers say",
@@ -2651,5 +2664,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-01T09:19:15.906464+00:00"
+  "last_updated": "2026-12-02T15:59:54.238217+00:00"
 }
