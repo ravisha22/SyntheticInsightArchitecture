@@ -53,6 +53,19 @@
       "validated_at": null
     },
     {
+      "id": "335823afcb37a791",
+      "created_at": "2026-12-04",
+      "root_cause": "Tech companies issue urgent call for advanced security over AI threat",
+      "prediction": "Momentum around Tech companies issue urgent call for advanced security over AI threat is likely to compound if current conditions hold.",
+      "timeline": "4-8 weeks",
+      "maturity_date": "2027-01-29",
+      "falsification": "Signals tied to Tech companies issue urgent call for advanced security over AI threat fade or reverse without downstream spillover.",
+      "severity": "medium",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
       "id": "2fbe44775f133873",
       "created_at": "2026-12-03",
       "root_cause": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
@@ -113,6 +126,19 @@
       "maturity_date": "2027-01-16",
       "falsification": "Signals tied to Trump threatens ban on US firms building AI data centres overseas fade or reverse without downstream spillover.",
       "severity": "medium",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
+      "id": "16b64f899e79f406",
+      "created_at": "2026-12-04",
+      "root_cause": "Record-breaking El Niño pushes global temperatures to new heights",
+      "prediction": "Momentum around Record-breaking El Niño pushes global temperatures to new heights is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-18",
+      "falsification": "Signals tied to Record-breaking El Niño pushes global temperatures to new heights fade or reverse without downstream spillover.",
+      "severity": "high",
       "status": "open",
       "validation_notes": "",
       "validated_at": null
@@ -204,9 +230,16 @@
       "maturity_date": "2026-12-04",
       "falsification": "Signals tied to Dozens missing after boat carrying migrants sinks off Senegal's coast fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-03T20:29:03.624369+00:00",
+      "evidence_used": [
+        "- BBC World: Senegal families mourn after more than 100 dead in migrant boat tragedy (https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: What we know about the Senegal migrant boat tragedy (https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: 'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died' (https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack (https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Nepal confirms thousands more deaths from August floods (https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss)"
+      ]
     },
     {
       "id": "b9a5401c0167378b",
@@ -2664,5 +2697,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-02T15:59:54.238217+00:00"
+  "last_updated": "2026-12-03T20:29:03.073530+00:00"
 }
