@@ -1,21 +1,133 @@
 {
-  "report_date": "2026-12-03",
-  "generated_at": "2026-12-02T15:59:54.239896+00:00",
+  "report_date": "2026-12-04",
+  "generated_at": "2026-12-03T20:29:03.626121+00:00",
   "story_count": 20,
   "stories": [
     {
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "body": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "body": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 15:39:51 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 14:55:41 GMT"
     },
     {
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "body": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "body": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 14:53:53 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 19:10:57 GMT"
+    },
+    {
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "body": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 18:50:25 GMT"
+    },
+    {
+      "title": "China seeks to regulate relationships between humans and robots",
+      "body": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 18:53:03 GMT"
+    },
+    {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "body": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 20:08:37 GMT"
+    },
+    {
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "body": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 16:46:35 GMT"
+    },
+    {
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "body": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 13:51:18 GMT"
+    },
+    {
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "body": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 09:49:12 GMT"
+    },
+    {
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "body": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 14:52:17 GMT"
+    },
+    {
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "body": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 10:41:17 GMT"
+    },
+    {
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "body": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 15:17:53 GMT"
+    },
+    {
+      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+      "body": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 14:20:47 GMT"
+    },
+    {
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "body": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 09:28:18 GMT"
+    },
+    {
+      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+      "body": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 12:44:57 GMT"
+    },
+    {
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "body": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 13:56:25 GMT"
+    },
+    {
+      "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+      "body": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 08:10:06 GMT"
+    },
+    {
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "body": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 23:41:16 GMT"
+    },
+    {
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "body": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 03:46:06 GMT"
     },
     {
       "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
@@ -25,123 +137,11 @@
       "published": "Wed, 02 Dec 2026 10:18:44 GMT"
     },
     {
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "body": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+      "body": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 13:50:57 GMT"
-    },
-    {
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "body": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 05:04:02 GMT"
-    },
-    {
-      "title": "Two children and police officer killed by man in New Jersey",
-      "body": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 15:51:35 GMT"
-    },
-    {
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "body": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 09:37:40 GMT"
-    },
-    {
-      "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
-      "body": "Leticia Ocampos, wife of jailed former President Santiago Peña, is suspected of money laundering, which she denies.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 15:24:09 GMT"
-    },
-    {
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "body": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 11:10:28 GMT"
-    },
-    {
-      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-      "body": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 11:26:40 GMT"
-    },
-    {
-      "title": "California officials vote to strip John Wayne's name from airport",
-      "body": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 12:26:33 GMT"
-    },
-    {
-      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-      "body": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 11:20:30 GMT"
-    },
-    {
-      "title": "Chinese cuisine gains Unesco cultural heritage status",
-      "body": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 08:23:26 GMT"
-    },
-    {
-      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-      "body": "The man said he targeted the woman so that he would receive the death penalty.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 07:19:41 GMT"
-    },
-    {
-      "title": "Ugandan music legend Jose Chameleone dies aged 47",
-      "body": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 09:25:26 GMT"
-    },
-    {
-      "title": "MLB lockout begins after failure to agree deal",
-      "body": "The start of the 2027 Major League Baseball season is in doubt after owners and the players' union fail to agree on a collective bargaining agreement.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 07:26:22 GMT"
-    },
-    {
-      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-      "body": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 17:24:49 GMT"
-    },
-    {
-      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "body": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 22:32:29 GMT"
-    },
-    {
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "body": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 17:47:29 GMT"
-    },
-    {
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "body": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 13:46:27 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 16:57:18 GMT"
     }
   ],
   "signals": [
@@ -149,24 +149,184 @@
       "number": 1,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "body": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "body": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 15:39:51 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 14:55:41 GMT"
     },
     {
       "number": 2,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "body": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "body": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 14:53:53 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 19:10:57 GMT"
     },
     {
       "number": 3,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "body": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 18:50:25 GMT"
+    },
+    {
+      "number": 4,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "body": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 18:53:03 GMT"
+    },
+    {
+      "number": 5,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "body": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 20:08:37 GMT"
+    },
+    {
+      "number": 6,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "body": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 16:46:35 GMT"
+    },
+    {
+      "number": 7,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "body": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 13:51:18 GMT"
+    },
+    {
+      "number": 8,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "body": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 09:49:12 GMT"
+    },
+    {
+      "number": 9,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "body": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 14:52:17 GMT"
+    },
+    {
+      "number": 10,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "body": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 10:41:17 GMT"
+    },
+    {
+      "number": 11,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "body": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 15:17:53 GMT"
+    },
+    {
+      "number": 12,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+      "body": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 14:20:47 GMT"
+    },
+    {
+      "number": 13,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "body": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 09:28:18 GMT"
+    },
+    {
+      "number": 14,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+      "body": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 12:44:57 GMT"
+    },
+    {
+      "number": 15,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "body": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 13:56:25 GMT"
+    },
+    {
+      "number": 16,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+      "body": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 08:10:06 GMT"
+    },
+    {
+      "number": 17,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "body": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 23:41:16 GMT"
+    },
+    {
+      "number": 18,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "body": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 03:46:06 GMT"
+    },
+    {
+      "number": 19,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
@@ -176,177 +336,593 @@
       "published": "Wed, 02 Dec 2026 10:18:44 GMT"
     },
     {
-      "number": 4,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "body": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 13:50:57 GMT"
-    },
-    {
-      "number": 5,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "body": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 05:04:02 GMT"
-    },
-    {
-      "number": 6,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Two children and police officer killed by man in New Jersey",
-      "body": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 15:51:35 GMT"
-    },
-    {
-      "number": 7,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "body": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 09:37:40 GMT"
-    },
-    {
-      "number": 8,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
-      "body": "Leticia Ocampos, wife of jailed former President Santiago Peña, is suspected of money laundering, which she denies.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 15:24:09 GMT"
-    },
-    {
-      "number": 9,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "body": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 11:10:28 GMT"
-    },
-    {
-      "number": 10,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-      "body": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 11:26:40 GMT"
-    },
-    {
-      "number": 11,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "California officials vote to strip John Wayne's name from airport",
-      "body": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 12:26:33 GMT"
-    },
-    {
-      "number": 12,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-      "body": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 11:20:30 GMT"
-    },
-    {
-      "number": 13,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Chinese cuisine gains Unesco cultural heritage status",
-      "body": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 08:23:26 GMT"
-    },
-    {
-      "number": 14,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-      "body": "The man said he targeted the woman so that he would receive the death penalty.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 07:19:41 GMT"
-    },
-    {
-      "number": 15,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Ugandan music legend Jose Chameleone dies aged 47",
-      "body": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 09:25:26 GMT"
-    },
-    {
-      "number": 16,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "MLB lockout begins after failure to agree deal",
-      "body": "The start of the 2027 Major League Baseball season is in doubt after owners and the players' union fail to agree on a collective bargaining agreement.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 07:26:22 GMT"
-    },
-    {
-      "number": 17,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-      "body": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 17:24:49 GMT"
-    },
-    {
-      "number": 18,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "body": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 22:32:29 GMT"
-    },
-    {
-      "number": 19,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "body": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 17:47:29 GMT"
-    },
-    {
       "number": 20,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "body": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+      "body": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 13:46:27 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 16:57:18 GMT"
     }
   ],
   "priorities": [
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 3.255078510454304,
+      "category": "niche_concern",
+      "polarity": 1,
+      "sign_agreement": 0.5555555555555556,
+      "central_tendency": 0.1366489661089504,
+      "contestedness": 0.11773912062564522,
+      "impact": 0.1875,
+      "top_clusters": {
+        "expression_oriented": 0.2461730598346114,
+        "knowledge_oriented": 0.1918702180399428
+      },
+      "bottom_clusters": {
+        "sovereignty_order_oriented": -0.10540093502865704
+      },
+      "cluster_means": {
+        "survival_focused": -0.0894068385208895,
+        "stability_seeking": -0.08050559756566164,
+        "achievement_oriented": 0.03723352305998358,
+        "care_oriented": 0.08971448841348584,
+        "knowledge_oriented": 0.1918702180399428,
+        "governance_oriented": 0.013748959774658495,
+        "sovereignty_order_oriented": -0.10540093502865704,
+        "expression_oriented": 0.2461730598346114,
+        "ecosystem_oriented": 0.10326156984859874
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.022076085117308478
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 0.9392572041448605,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.5555555555555556,
+      "central_tendency": 0.16964594154236706,
+      "contestedness": 0.09854708143511287,
+      "impact": 0.0825,
+      "top_clusters": {
+        "expression_oriented": 0.3086730598346114,
+        "knowledge_oriented": 0.2543702180399428
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.2219068385208895
+      },
+      "cluster_means": {
+        "survival_focused": -0.2219068385208895,
+        "stability_seeking": -0.08300559756566162,
+        "achievement_oriented": 0.044733523059983585,
+        "care_oriented": -0.015285511586514151,
+        "knowledge_oriented": 0.2543702180399428,
+        "governance_oriented": -0.016251040225341493,
+        "sovereignty_order_oriented": -0.20040093502865708,
+        "expression_oriented": 0.3086730598346114,
+        "ecosystem_oriented": 0.08326156984859873
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.008130134218396812
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.10416666666666669,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "governance_oriented": 0.1875,
+        "stability_seeking": 0.15000000000000002
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.07500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.07500000000000001,
+        "stability_seeking": 0.15000000000000002,
+        "achievement_oriented": 0.07500000000000001,
+        "care_oriented": 0.07500000000000001,
+        "knowledge_oriented": 0.11249999999999999,
+        "governance_oriented": 0.1875,
+        "sovereignty_order_oriented": 0.07500000000000001,
+        "expression_oriented": 0.11249999999999999,
+        "ecosystem_oriented": 0.07500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.14018010945856496,
+      "contestedness": 0.04044881460096436,
+      "impact": 0.0,
+      "top_clusters": {
+        "care_oriented": 0.220452151836123,
+        "governance_oriented": 0.19460467917158558
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.061077427829345984
+      },
+      "cluster_means": {
+        "survival_focused": 0.1574909655322586,
+        "stability_seeking": 0.15320604962785087,
+        "achievement_oriented": 0.061077427829345984,
+        "care_oriented": 0.220452151836123,
+        "knowledge_oriented": 0.09028283467655088,
+        "governance_oriented": 0.19460467917158558,
+        "sovereignty_order_oriented": 0.13594323954183493,
+        "expression_oriented": 0.10405741115528536,
+        "ecosystem_oriented": 0.14450622575624972
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 2.412652608069831,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.3298526502267215,
+      "contestedness": 0.050379167565059946,
+      "impact": 0.3375,
+      "top_clusters": {
+        "care_oriented": 0.4217011481871025,
+        "expression_oriented": 0.37958809251435
+      },
+      "bottom_clusters": {
+        "stability_seeking": 0.26066534736395175
+      },
+      "cluster_means": {
+        "survival_focused": 0.32920892494929005,
+        "stability_seeking": 0.26066534736395175,
+        "achievement_oriented": 0.3733919575496201,
+        "care_oriented": 0.4217011481871025,
+        "knowledge_oriented": 0.3593923895610379,
+        "governance_oriented": 0.2953878161508807,
+        "sovereignty_order_oriented": 0.2763264980871726,
+        "expression_oriented": 0.37958809251435,
+        "ecosystem_oriented": 0.2730116776770881
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.017002969053207733
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.18836832797074693,
+      "contestedness": 0.12160104914221664,
+      "impact": 0.0,
+      "top_clusters": {
+        "achievement_oriented": -0.0067226890756302525,
+        "sovereignty_order_oriented": -0.026933430107213597
+      },
+      "bottom_clusters": {
+        "care_oriented": -0.36044485287377237
+      },
+      "cluster_means": {
+        "survival_focused": -0.0878713410271565,
+        "stability_seeking": -0.1329324010030939,
+        "achievement_oriented": -0.0067226890756302525,
+        "care_oriented": -0.36044485287377237,
+        "knowledge_oriented": -0.21566677756497182,
+        "governance_oriented": -0.22768254334152985,
+        "sovereignty_order_oriented": -0.026933430107213597,
+        "expression_oriented": -0.2765802174431826,
+        "ecosystem_oriented": -0.33726782670718847
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.30611576347017955,
+        "sovereignty_order_oriented": 0.2692274331158296
+      },
+      "bottom_clusters": {
+        "expression_oriented": 0.020915032679738564
+      },
+      "cluster_means": {
+        "survival_focused": 0.30611576347017955,
+        "stability_seeking": 0.22867094492961337,
+        "achievement_oriented": 0.14865843448963656,
+        "care_oriented": 0.14448665977361672,
+        "knowledge_oriented": 0.05502217152109515,
+        "governance_oriented": 0.1316388563762222,
+        "sovereignty_order_oriented": 0.2692274331158296,
+        "expression_oriented": 0.020915032679738564,
+        "ecosystem_oriented": 0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.4226407219616484,
+      "contestedness": 0.15986738627635627,
+      "impact": 0.0,
+      "top_clusters": {
+        "sovereignty_order_oriented": 0.6243809405741978,
+        "achievement_oriented": 0.6168038755182064
+      },
+      "bottom_clusters": {
+        "expression_oriented": 0.18047801462627888
+      },
+      "cluster_means": {
+        "survival_focused": 0.5308727258295138,
+        "stability_seeking": 0.5187041343433085,
+        "achievement_oriented": 0.6168038755182064,
+        "care_oriented": 0.24774558426100562,
+        "knowledge_oriented": 0.29645851366192816,
+        "governance_oriented": 0.45632589993828443,
+        "sovereignty_order_oriented": 0.6243809405741978,
+        "expression_oriented": 0.18047801462627888,
+        "ecosystem_oriented": 0.3319968089021129
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.21256325892803138,
+      "contestedness": 0.058096131624891634,
+      "impact": 0.0,
+      "top_clusters": {
+        "knowledge_oriented": -0.14230116038645868,
+        "expression_oriented": -0.14610209891127307
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.2642850735878038,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.22101169858124647,
+        "knowledge_oriented": -0.14230116038645868,
+        "governance_oriented": -0.2067545661145282,
+        "sovereignty_order_oriented": -0.27530511543765634,
+        "expression_oriented": -0.14610209891127307,
+        "ecosystem_oriented": -0.20253541937349961
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.24163394389549403,
+      "contestedness": 0.05073824424516707,
+      "impact": 0.0,
+      "top_clusters": {
+        "sovereignty_order_oriented": 0.3190695471304037,
+        "governance_oriented": 0.3136843418604117
+      },
+      "bottom_clusters": {
+        "expression_oriented": 0.13725016819187635
+      },
+      "cluster_means": {
+        "survival_focused": 0.25179697145547986,
+        "stability_seeking": 0.2617156313506726,
+        "achievement_oriented": 0.2565547259302827,
+        "care_oriented": 0.19053299907772886,
+        "knowledge_oriented": 0.2010587272103128,
+        "governance_oriented": 0.3136843418604117,
+        "sovereignty_order_oriented": 0.3190695471304037,
+        "expression_oriented": 0.13725016819187635,
+        "ecosystem_oriented": 0.22894642188724662
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.4455519177820047,
+      "contestedness": 0.10925783601634442,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.26849514684035125,
+        "ecosystem_oriented": -0.32910768551170866
+      },
+      "bottom_clusters": {
+        "sovereignty_order_oriented": -0.5947526871588316
+      },
+      "cluster_means": {
+        "survival_focused": -0.5806307876639962,
+        "stability_seeking": -0.526885850387788,
+        "achievement_oriented": -0.5269954102782632,
+        "care_oriented": -0.3448896742732447,
+        "knowledge_oriented": -0.36683706627620627,
+        "governance_oriented": -0.4713729516476518,
+        "sovereignty_order_oriented": -0.5947526871588316,
+        "expression_oriented": -0.26849514684035125,
+        "ecosystem_oriented": -0.32910768551170866
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
     {
       "signal_id": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "title": "Rubio warns Ukraine war risks spreading into other countries",
@@ -355,7 +931,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
+      "contest_score": -0.4108076413859045,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.8055555555555556,
@@ -384,555 +960,15 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
+      "contest_score": -0.03406606049452402,
       "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.9722222222222222,
-      "central_tendency": 0.24163394389549403,
-      "contestedness": 0.05073824424516707,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.13725016819187635,
-        "care_oriented": -0.19053299907772886
-      },
-      "bottom_clusters": {
-        "sovereignty_order_oriented": -0.3190695471304037
-      },
-      "cluster_means": {
-        "survival_focused": -0.25179697145547986,
-        "stability_seeking": -0.2617156313506726,
-        "achievement_oriented": -0.2565547259302827,
-        "care_oriented": -0.19053299907772886,
-        "knowledge_oriented": -0.2010587272103128,
-        "governance_oriented": -0.3136843418604117,
-        "sovereignty_order_oriented": -0.3190695471304037,
-        "expression_oriented": -0.13725016819187635,
-        "ecosystem_oriented": -0.22894642188724662
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.07638888888888891,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "governance_oriented": 0.1375,
-        "stability_seeking": 0.11000000000000001
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.05500000000000001
-      },
-      "cluster_means": {
-        "survival_focused": 0.05500000000000001,
-        "stability_seeking": 0.11000000000000001,
-        "achievement_oriented": 0.05500000000000001,
-        "care_oriented": 0.05500000000000001,
-        "knowledge_oriented": 0.0825,
-        "governance_oriented": 0.1375,
-        "sovereignty_order_oriented": 0.05500000000000001,
-        "expression_oriented": 0.0825,
-        "ecosystem_oriented": 0.05500000000000001
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 0.8539702950125172,
-      "category": "niche_concern",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.12083333333333335,
-      "contestedness": 0.03749999999999998,
-      "impact": 0.11249999999999999,
-      "top_clusters": {
-        "knowledge_oriented": 0.1875,
-        "expression_oriented": 0.1875
-      },
-      "bottom_clusters": {
-        "ecosystem_oriented": 0.07500000000000001
-      },
-      "cluster_means": {
-        "survival_focused": 0.07500000000000001,
-        "stability_seeking": 0.15000000000000002,
-        "achievement_oriented": 0.11249999999999999,
-        "care_oriented": 0.11249999999999999,
-        "knowledge_oriented": 0.1875,
-        "governance_oriented": 0.11249999999999999,
-        "sovereignty_order_oriented": 0.07500000000000001,
-        "expression_oriented": 0.1875,
-        "ecosystem_oriented": 0.07500000000000001
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.004218749999999997
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
-      "title": "Two children and police officer killed by man in New Jersey",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-      "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8333333333333334,
-      "central_tendency": 0.1437090761780709,
-      "contestedness": 0.08168303260033007,
-      "impact": 0.0,
-      "top_clusters": {
-        "sovereignty_order_oriented": -0.0199041804089993,
-        "survival_focused": -0.02920892494929006
-      },
-      "bottom_clusters": {
-        "expression_oriented": -0.31727515874588447
-      },
-      "cluster_means": {
-        "survival_focused": -0.02920892494929006,
-        "stability_seeking": -0.07127947602214216,
-        "achievement_oriented": -0.11089195754962013,
-        "care_oriented": -0.12322618699473234,
-        "knowledge_oriented": -0.2591713784264015,
-        "governance_oriented": -0.1080035258891867,
-        "sovereignty_order_oriented": -0.0199041804089993,
-        "expression_oriented": -0.31727515874588447,
-        "ecosystem_oriented": -0.23079698922209835
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
-      "title": "California officials vote to strip John Wayne's name from airport",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 1.6627808624920943,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.15305555555555556,
-      "contestedness": 0.0475,
-      "impact": 0.14250000000000002,
-      "top_clusters": {
-        "knowledge_oriented": 0.23750000000000002,
-        "expression_oriented": 0.23750000000000002
-      },
-      "bottom_clusters": {
-        "ecosystem_oriented": 0.09500000000000001
-      },
-      "cluster_means": {
-        "survival_focused": 0.09500000000000001,
-        "stability_seeking": 0.19000000000000003,
-        "achievement_oriented": 0.14250000000000002,
-        "care_oriented": 0.14250000000000002,
-        "knowledge_oriented": 0.23750000000000002,
-        "governance_oriented": 0.14250000000000002,
-        "sovereignty_order_oriented": 0.09500000000000001,
-        "expression_oriented": 0.23750000000000002,
-        "ecosystem_oriented": 0.09500000000000001
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0067687500000000005
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.5277777777777778,
-      "central_tendency": 0.1578097380007162,
-      "contestedness": 0.09866550158972051,
-      "impact": 0.0,
-      "top_clusters": {
-        "care_oriented": 0.16323956665284622,
-        "expression_oriented": 0.06082956472088281
-      },
-      "bottom_clusters": {
-        "achievement_oriented": -0.29917172175857776
-      },
-      "cluster_means": {
-        "survival_focused": -0.12158478884177534,
-        "stability_seeking": -0.10378245336478502,
-        "achievement_oriented": -0.29917172175857776,
-        "care_oriented": 0.16323956665284622,
-        "knowledge_oriented": -0.005116951775064507,
-        "governance_oriented": 0.05196312109371278,
-        "sovereignty_order_oriented": -0.16936815390195917,
-        "expression_oriented": 0.06082956472088281,
-        "ecosystem_oriented": 0.04145583874138343
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-      "title": "Chinese cuisine gains Unesco cultural heritage status",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
-      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
-      "title": "Ugandan music legend Jose Chameleone dies aged 47",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 1.0790148686915373,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.6111111111111112,
-      "central_tendency": 0.11981515650138913,
-      "contestedness": 0.059736551945127364,
-      "impact": 0.0825,
-      "top_clusters": {
-        "expression_oriented": 0.11658496732026144,
-        "knowledge_oriented": 0.08247782847890486
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.2511157634701796
-      },
-      "cluster_means": {
-        "survival_focused": -0.2511157634701796,
-        "stability_seeking": -0.11867094492961339,
-        "achievement_oriented": -0.06615843448963654,
-        "care_oriented": -0.06198665977361671,
-        "knowledge_oriented": 0.08247782847890486,
-        "governance_oriented": -0.04913885637622219,
-        "sovereignty_order_oriented": -0.2142274331158296,
-        "expression_oriented": 0.11658496732026144,
-        "ecosystem_oriented": -0.0022501078284893512
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.004928265535473008
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
-      "title": "MLB lockout begins after failure to agree deal",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.2942202062059578,
-      "contestedness": 0.027310348584827393,
-      "impact": 0.0,
-      "top_clusters": {
-        "care_oriented": -0.20040301449962797,
-        "expression_oriented": -0.24758011416061265
-      },
-      "bottom_clusters": {
-        "achievement_oriented": -0.3783369757886267
-      },
-      "cluster_means": {
-        "survival_focused": -0.27451502419381657,
-        "stability_seeking": -0.29821490545817464,
-        "achievement_oriented": -0.3783369757886267,
-        "care_oriented": -0.20040301449962797,
-        "knowledge_oriented": -0.31181489475511115,
-        "governance_oriented": -0.3397340952714296,
-        "sovereignty_order_oriented": -0.32552525404300203,
-        "expression_oriented": -0.24758011416061265,
-        "ecosystem_oriented": -0.27185757768321933
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 0.2354680963516661,
-      "category": "niche_concern",
       "polarity": 1,
       "sign_agreement": 1.0,
       "central_tendency": 0.08861111111111114,
@@ -960,188 +996,6 @@
       "contest_raw": 0.00226875
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 3.4307972261141804,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.7222222222222222,
-      "central_tendency": 0.24397323341266278,
-      "contestedness": 0.14961106348927605,
-      "impact": 0.0825,
-      "top_clusters": {
-        "expression_oriented": 0.20461564867932605,
-        "knowledge_oriented": 0.16408738336339196
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.37939780405314816
-      },
-      "cluster_means": {
-        "survival_focused": -0.37939780405314816,
-        "stability_seeking": -0.23621164719351245,
-        "achievement_oriented": -0.0163439047693624,
-        "care_oriented": -0.2357376634226371,
-        "knowledge_oriented": 0.16408738336339196,
-        "governance_oriented": -0.21085571939692704,
-        "sovereignty_order_oriented": -0.336344174570492,
-        "expression_oriented": 0.20461564867932605,
-        "ecosystem_oriented": -0.06124465590765098
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.012342912737865275
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.23118436180276833,
-      "contestedness": 0.03742173121143205,
-      "impact": 0.0,
-      "top_clusters": {
-        "ecosystem_oriented": -0.14276178550557744,
-        "governance_oriented": -0.1645266725271029
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.3353246884194696
-      },
-      "cluster_means": {
-        "survival_focused": -0.3353246884194696,
-        "stability_seeking": -0.26433629229356514,
-        "achievement_oriented": -0.25955039203925667,
-        "care_oriented": -0.19118780796071927,
-        "knowledge_oriented": -0.2269145610821331,
-        "governance_oriented": -0.1645266725271029,
-        "sovereignty_order_oriented": -0.28305393120300215,
-        "expression_oriented": -0.21300312519408854,
-        "ecosystem_oriented": -0.14276178550557744
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    }
-  ],
-  "selected_priorities": [
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.9722222222222222,
-      "central_tendency": 0.24163394389549403,
-      "contestedness": 0.05073824424516707,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.13725016819187635,
-        "care_oriented": -0.19053299907772886
-      },
-      "bottom_clusters": {
-        "sovereignty_order_oriented": -0.3190695471304037
-      },
-      "cluster_means": {
-        "survival_focused": -0.25179697145547986,
-        "stability_seeking": -0.2617156313506726,
-        "achievement_oriented": -0.2565547259302827,
-        "care_oriented": -0.19053299907772886,
-        "knowledge_oriented": -0.2010587272103128,
-        "governance_oriented": -0.3136843418604117,
-        "sovereignty_order_oriented": -0.3190695471304037,
-        "expression_oriented": -0.13725016819187635,
-        "ecosystem_oriented": -0.22894642188724662
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
       "signal_id": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
       "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
       "source": "",
@@ -1149,7 +1003,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
+      "contest_score": -0.4108076413859045,
       "category": "background_noise",
       "polarity": 1,
       "sign_agreement": 1.0,
@@ -1178,50 +1032,160 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 0.8539702950125172,
-      "category": "niche_concern",
-      "polarity": 1,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 0,
       "sign_agreement": 1.0,
-      "central_tendency": 0.12083333333333335,
-      "contestedness": 0.03749999999999998,
-      "impact": 0.11249999999999999,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
       "top_clusters": {
-        "knowledge_oriented": 0.1875,
-        "expression_oriented": 0.1875
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
       },
       "bottom_clusters": {
-        "ecosystem_oriented": 0.07500000000000001
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    }
+  ],
+  "selected_priorities": [
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 3.255078510454304,
+      "category": "niche_concern",
+      "polarity": 1,
+      "sign_agreement": 0.5555555555555556,
+      "central_tendency": 0.1366489661089504,
+      "contestedness": 0.11773912062564522,
+      "impact": 0.1875,
+      "top_clusters": {
+        "expression_oriented": 0.2461730598346114,
+        "knowledge_oriented": 0.1918702180399428
+      },
+      "bottom_clusters": {
+        "sovereignty_order_oriented": -0.10540093502865704
+      },
+      "cluster_means": {
+        "survival_focused": -0.0894068385208895,
+        "stability_seeking": -0.08050559756566164,
+        "achievement_oriented": 0.03723352305998358,
+        "care_oriented": 0.08971448841348584,
+        "knowledge_oriented": 0.1918702180399428,
+        "governance_oriented": 0.013748959774658495,
+        "sovereignty_order_oriented": -0.10540093502865704,
+        "expression_oriented": 0.2461730598346114,
+        "ecosystem_oriented": 0.10326156984859874
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.022076085117308478
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 0.9392572041448605,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.5555555555555556,
+      "central_tendency": 0.16964594154236706,
+      "contestedness": 0.09854708143511287,
+      "impact": 0.0825,
+      "top_clusters": {
+        "expression_oriented": 0.3086730598346114,
+        "knowledge_oriented": 0.2543702180399428
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.2219068385208895
+      },
+      "cluster_means": {
+        "survival_focused": -0.2219068385208895,
+        "stability_seeking": -0.08300559756566162,
+        "achievement_oriented": 0.044733523059983585,
+        "care_oriented": -0.015285511586514151,
+        "knowledge_oriented": 0.2543702180399428,
+        "governance_oriented": -0.016251040225341493,
+        "sovereignty_order_oriented": -0.20040093502865708,
+        "expression_oriented": 0.3086730598346114,
+        "ecosystem_oriented": 0.08326156984859873
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.008130134218396812
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.10416666666666669,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "governance_oriented": 0.1875,
+        "stability_seeking": 0.15000000000000002
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.07500000000000001
       },
       "cluster_means": {
         "survival_focused": 0.07500000000000001,
         "stability_seeking": 0.15000000000000002,
-        "achievement_oriented": 0.11249999999999999,
-        "care_oriented": 0.11249999999999999,
-        "knowledge_oriented": 0.1875,
-        "governance_oriented": 0.11249999999999999,
+        "achievement_oriented": 0.07500000000000001,
+        "care_oriented": 0.07500000000000001,
+        "knowledge_oriented": 0.11249999999999999,
+        "governance_oriented": 0.1875,
         "sovereignty_order_oriented": 0.07500000000000001,
-        "expression_oriented": 0.1875,
+        "expression_oriented": 0.11249999999999999,
         "ecosystem_oriented": 0.07500000000000001
       },
       "priority_raw": 0.0,
-      "contest_raw": 0.004218749999999997
+      "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "signal_id": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "title": "China seeks to regulate relationships between humans and robots",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
+      "contest_score": -0.4108076413859045,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1250,14 +1214,14 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
-      "title": "Two children and police officer killed by man in New Jersey",
+      "signal_id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
+      "contest_score": -0.4108076413859045,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.8055555555555556,
@@ -1286,86 +1250,14 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "signal_id": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-      "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8333333333333334,
-      "central_tendency": 0.1437090761780709,
-      "contestedness": 0.08168303260033007,
-      "impact": 0.0,
-      "top_clusters": {
-        "sovereignty_order_oriented": -0.0199041804089993,
-        "survival_focused": -0.02920892494929006
-      },
-      "bottom_clusters": {
-        "expression_oriented": -0.31727515874588447
-      },
-      "cluster_means": {
-        "survival_focused": -0.02920892494929006,
-        "stability_seeking": -0.07127947602214216,
-        "achievement_oriented": -0.11089195754962013,
-        "care_oriented": -0.12322618699473234,
-        "knowledge_oriented": -0.2591713784264015,
-        "governance_oriented": -0.1080035258891867,
-        "sovereignty_order_oriented": -0.0199041804089993,
-        "expression_oriented": -0.31727515874588447,
-        "ecosystem_oriented": -0.23079698922209835
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
+      "contest_score": -0.4108076413859045,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1394,14 +1286,122 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.14018010945856496,
+      "contestedness": 0.04044881460096436,
+      "impact": 0.0,
+      "top_clusters": {
+        "care_oriented": 0.220452151836123,
+        "governance_oriented": 0.19460467917158558
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.061077427829345984
+      },
+      "cluster_means": {
+        "survival_focused": 0.1574909655322586,
+        "stability_seeking": 0.15320604962785087,
+        "achievement_oriented": 0.061077427829345984,
+        "care_oriented": 0.220452151836123,
+        "knowledge_oriented": 0.09028283467655088,
+        "governance_oriented": 0.19460467917158558,
+        "sovereignty_order_oriented": 0.13594323954183493,
+        "expression_oriented": 0.10405741115528536,
+        "ecosystem_oriented": 0.14450622575624972
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 2.412652608069831,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.3298526502267215,
+      "contestedness": 0.050379167565059946,
+      "impact": 0.3375,
+      "top_clusters": {
+        "care_oriented": 0.4217011481871025,
+        "expression_oriented": 0.37958809251435
+      },
+      "bottom_clusters": {
+        "stability_seeking": 0.26066534736395175
+      },
+      "cluster_means": {
+        "survival_focused": 0.32920892494929005,
+        "stability_seeking": 0.26066534736395175,
+        "achievement_oriented": 0.3733919575496201,
+        "care_oriented": 0.4217011481871025,
+        "knowledge_oriented": 0.3593923895610379,
+        "governance_oriented": 0.2953878161508807,
+        "sovereignty_order_oriented": 0.2763264980871726,
+        "expression_oriented": 0.37958809251435,
+        "ecosystem_oriented": 0.2730116776770881
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.017002969053207733
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.18836832797074693,
+      "contestedness": 0.12160104914221664,
+      "impact": 0.0,
+      "top_clusters": {
+        "achievement_oriented": -0.0067226890756302525,
+        "sovereignty_order_oriented": -0.026933430107213597
+      },
+      "bottom_clusters": {
+        "care_oriented": -0.36044485287377237
+      },
+      "cluster_means": {
+        "survival_focused": -0.0878713410271565,
+        "stability_seeking": -0.1329324010030939,
+        "achievement_oriented": -0.0067226890756302525,
+        "care_oriented": -0.36044485287377237,
+        "knowledge_oriented": -0.21566677756497182,
+        "governance_oriented": -0.22768254334152985,
+        "sovereignty_order_oriented": -0.026933430107213597,
+        "expression_oriented": -0.2765802174431826,
+        "ecosystem_oriented": -0.33726782670718847
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1438,235 +1438,257 @@
   },
   "root_causes": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
       "rank": 1,
-      "target": "Rubio warns Ukraine war risks spreading into other countries",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "name": "Rubio warns Ukraine war risks spreading into other countries",
-      "root_cause": "Rubio warns Ukraine war risks spreading into other countries",
-      "severity": "low",
-      "category": "background_noise",
+      "target": "Tech companies issue urgent call for advanced security over AI threat",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "name": "Tech companies issue urgent call for advanced security over AI threat",
+      "root_cause": "Tech companies issue urgent call for advanced security over AI threat",
+      "severity": "moderate",
+      "category": "niche_concern",
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "contestedness": 0.08723655194512736,
-      "mood": "↘ negative",
-      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
+      "contest_score": 3.255078510454304,
+      "contestedness": 0.11773912062564522,
+      "mood": "↔ mixed",
+      "rationale": "Classified as Niche Concern with ↔ mixed ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "Rubio warns Ukraine war risks spreading into other countries"
+        "Tech companies issue urgent call for advanced security over AI threat"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around Rubio warns Ukraine war risks spreading into other countries is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to Rubio warns Ukraine war risks spreading into other countries fade or reverse without spillover."
+      "prediction": "Momentum around Tech companies issue urgent call for advanced security over AI threat is likely to compound if current conditions hold.",
+      "falsification": "Signals tied to Tech companies issue urgent call for advanced security over AI threat fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
       "rank": 2,
-      "target": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "name": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "root_cause": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "target": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "name": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "root_cause": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
-      "contestedness": 0.05073824424516707,
-      "mood": "↘ negative",
-      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, care_oriented.",
+      "contest_score": 0.9392572041448605,
+      "contestedness": 0.09854708143511287,
+      "mood": "↔ mixed",
+      "rationale": "Classified as Background Noise with ↔ mixed ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town"
+        "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town fade or reverse without spillover."
+      "prediction": "Pressure around Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
       "rank": 3,
-      "target": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "name": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "root_cause": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "target": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "name": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "root_cause": "Ethiopia backs plans for Prime Minister Abiy to become president",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
+      "contest_score": -0.4108076413859045,
       "contestedness": 0.0,
       "mood": "↗ positive",
       "rationale": "Classified as Background Noise with ↗ positive ensemble direction and strongest pull from governance_oriented, stability_seeking.",
       "signal_count": 1,
       "signals": [
-        "US considering new Arctic strategy that would push allies to ramp up security spending"
+        "Ethiopia backs plans for Prime Minister Abiy to become president"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Momentum around US considering new Arctic strategy that would push allies to ramp up security spending is likely to compound if current conditions hold.",
-      "falsification": "Signals tied to US considering new Arctic strategy that would push allies to ramp up security spending fade or reverse without spillover."
+      "prediction": "Momentum around Ethiopia backs plans for Prime Minister Abiy to become president is likely to compound if current conditions hold.",
+      "falsification": "Signals tied to Ethiopia backs plans for Prime Minister Abiy to become president fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
       "rank": 4,
-      "target": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "name": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "root_cause": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "severity": "moderate",
-      "category": "niche_concern",
-      "priority_score": 0.0,
-      "contest_score": 0.8539702950125172,
-      "contestedness": 0.03749999999999998,
-      "mood": "↗ positive",
-      "rationale": "Classified as Niche Concern with ↗ positive ensemble direction and strongest pull from knowledge_oriented, expression_oriented.",
-      "signal_count": 1,
-      "signals": [
-        "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea"
-      ],
-      "timeline": "1-4 weeks",
-      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Momentum around EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea is likely to compound if current conditions hold.",
-      "falsification": "Signals tied to EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea fade or reverse without spillover."
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "rank": 5,
-      "target": "North Korea and China pledged closer ties in Kim's first state visit",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "name": "North Korea and China pledged closer ties in Kim's first state visit",
-      "root_cause": "North Korea and China pledged closer ties in Kim's first state visit",
+      "target": "China seeks to regulate relationships between humans and robots",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "name": "China seeks to regulate relationships between humans and robots",
+      "root_cause": "China seeks to regulate relationships between humans and robots",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.484135423244133,
+      "contest_score": -0.4108076413859045,
       "contestedness": 0.0,
       "mood": "→ flat",
       "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
       "signal_count": 1,
       "signals": [
-        "North Korea and China pledged closer ties in Kim's first state visit"
+        "China seeks to regulate relationships between humans and robots"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "North Korea and China pledged closer ties in Kim's first state visit is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to North Korea and China pledged closer ties in Kim's first state visit fade or reverse without spillover."
+      "prediction": "China seeks to regulate relationships between humans and robots is likely to remain unstable until clearer directional evidence appears.",
+      "falsification": "Signals tied to China seeks to regulate relationships between humans and robots fade or reverse without spillover."
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "rank": 5,
+      "target": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "name": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "root_cause": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "severity": "low",
+      "category": "background_noise",
+      "priority_score": 0.0,
+      "contest_score": -0.4108076413859045,
+      "contestedness": 0.08723655194512736,
+      "mood": "↘ negative",
+      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
+      "signal_count": 1,
+      "signals": [
+        "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
+      ],
+      "timeline": "1-4 weeks",
+      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
+      "prediction": "Pressure around Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv fade or reverse without spillover."
     }
   ],
   "predictions": [
     {
-      "root_cause": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "prediction": "Momentum around EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea is likely to compound if current conditions hold.",
+      "root_cause": "Tech companies issue urgent call for advanced security over AI threat",
+      "prediction": "Momentum around Tech companies issue urgent call for advanced security over AI threat is likely to compound if current conditions hold.",
       "timeline": "4-8 weeks",
-      "falsification": "Signals tied to EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea fade or reverse without downstream spillover.",
+      "falsification": "Signals tied to Tech companies issue urgent call for advanced security over AI threat fade or reverse without downstream spillover.",
       "severity": "medium"
+    },
+    {
+      "root_cause": "Record-breaking El Niño pushes global temperatures to new heights",
+      "prediction": "Momentum around Record-breaking El Niño pushes global temperatures to new heights is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "falsification": "Signals tied to Record-breaking El Niño pushes global temperatures to new heights fade or reverse without downstream spillover.",
+      "severity": "high"
     }
   ],
-  "narrative": "Today reads as cautious 🟡: the ensemble sees Rubio warns Ukraine war risks spreading into other countries as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
+  "narrative": "Today reads as cautious 🟡: the ensemble sees Tech companies issue urgent call for advanced security over AI threat as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
   "noise_filtered": [
+    "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+    "Ethiopia backs plans for Prime Minister Abiy to become president",
+    "China seeks to regulate relationships between humans and robots",
+    "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+    "Race to form new Israeli governing coalition hit by ultimatum",
+    "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+    "Modi's bills to dramatically expand parliament cleared by lawmakers",
+    "Norway ousts Nobel Peace Prize chair in rare move",
+    "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+    "Nepal confirms thousands more deaths from August floods",
+    "Bolivian ex-army chief found guilty of armed uprising in 2024",
+    "Botswana investigates deaths of over 40 elephants after water pump failure",
+    "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
     "Rubio warns Ukraine war risks spreading into other countries",
-    "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+    "Trump condemns decision to strip John Wayne's name from California airport",
     "US considering new Arctic strategy that would push allies to ramp up security spending",
-    "North Korea and China pledged closer ties in Kim's first state visit",
-    "Two children and police officer killed by man in New Jersey",
-    "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-    "Paraguay's ex-first lady arrested in wake of bank collapse",
-    "China tested a new space-based weapon, Pentagon says",
-    "Several injured in fire at Central African Republic facility housing US-deported migrants",
-    "California officials vote to strip John Wayne's name from airport",
-    "UK to sanction 'Russia's answer' to Starlink satellite system",
-    "Chinese cuisine gains Unesco cultural heritage status",
-    "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-    "Ugandan music legend Jose Chameleone dies aged 47",
-    "MLB lockout begins after failure to agree deal",
-    "Mass trial of more than 560 alleged gang members begins in El Salvador",
-    "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-    "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'"
+    "Chile judge frees French athletes held after posing at off-bounds geoglyph"
   ],
-  "matured_predictions": [],
+  "matured_predictions": [
+    {
+      "id": "042a108a6af32952",
+      "created_at": "2026-11-20",
+      "root_cause": "Dozens missing after boat carrying migrants sinks off Senegal's coast",
+      "prediction": "Momentum around Dozens missing after boat carrying migrants sinks off Senegal's coast is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-04",
+      "falsification": "Signals tied to Dozens missing after boat carrying migrants sinks off Senegal's coast fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-03T20:29:03.624369+00:00",
+      "evidence_used": [
+        "- BBC World: Senegal families mourn after more than 100 dead in migrant boat tragedy (https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: What we know about the Senegal migrant boat tragedy (https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: 'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died' (https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack (https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Nepal confirms thousands more deaths from August floods (https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss)"
+      ]
+    }
+  ],
   "delta": {
     "is_first_run": false,
-    "new_convergent": [],
+    "new_convergent": [
+      "Record-breaking El Niño pushes global temperatures to new heights"
+    ],
     "new_contested": [],
     "removed_priorities": [
       {
-        "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+        "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+        "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+        "title": "North Korea and China pledged closer ties in Kim's first state visit",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Estonia's border shutdown with Russia poses dilemma for families",
+        "title": "Two children and police officer killed by man in New Jersey",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+        "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+        "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+        "title": "China tested a new space-based weapon, Pentagon says",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+        "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+        "title": "California officials vote to strip John Wayne's name from airport",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+        "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+        "title": "Chinese cuisine gains Unesco cultural heritage status",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+        "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Who are Spain's People's Party and what do they stand for?",
+        "title": "Ugandan music legend Jose Chameleone dies aged 47",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+        "title": "MLB lockout begins after failure to agree deal",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Spain's far right eyeing role in power for first time in 51 years",
+        "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Watch: Flight aborts landing at LAX due to earthquake",
+        "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+        "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "What Spain's election means for Europe",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+        "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       }
     ],
@@ -1674,12 +1696,16 @@
     "priority_score_changes": [],
     "mood_shift": "",
     "structural_shifts": [
-      "niche_concern: 0 → 2"
+      "convergent_priority: 0 → 1",
+      "niche_concern: 2 → 1"
     ],
-    "continuing_priorities": [],
-    "new_stories": 20,
-    "carried_stories": 0,
+    "continuing_priorities": [
+      "Rubio warns Ukraine war risks spreading into other countries",
+      "US considering new Arctic strategy that would push allies to ramp up security spending"
+    ],
+    "new_stories": 18,
+    "carried_stories": 2,
     "total_stories": 20,
-    "summary": "20 priorities dropped: Los Angeles braces for 'life-threatening' storms and flash floods (No longer in today's news feed — story left the RSS cycle); Nvidia's Huang faces national security questions from Congress over alleged China spy (No longer in today's news feed — story left the RSS cycle); US judge pauses planned firing squad execution of Fort Hood attacker (No longer in today's news feed — story left the RSS cycle); Estonia's border shutdown with Russia poses dilemma for families (No longer in today's news feed — story left the RSS cycle); Pakistan asks Netflix to block Indian content in tit-for-tat move (No longer in today's news feed — story left the RSS cycle); New Israeli government is opportunity for reset, Unrwa chief tells BBC (No longer in today's news feed — story left the RSS cycle); Rihanna speaks about 'terrifying' drive-by shooting at her home for first time (No longer in today's news feed — story left the RSS cycle); Eight people arrested in Australia for allegedly assisting fugitive who gunned down police (No longer in today's news feed — story left the RSS cycle); Bodies of woman and two children found in Sydney a day after husband drowned while fishing (No longer in today's news feed — story left the RSS cycle); Ex-president Duterte pleads not guilty as his crimes against humanity trial opens (No longer in today's news feed — story left the RSS cycle); Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks (No longer in today's news feed — story left the RSS cycle); Why is ex-Philippines president Rodrigo Duterte on trial at the ICC? (No longer in today's news feed — story left the RSS cycle); Who are Spain's People's Party and what do they stand for? (No longer in today's news feed — story left the RSS cycle); Will Kim Jong Un's visit to China set up Trump meeting? (No longer in today's news feed — story left the RSS cycle); Spain's far right eyeing role in power for first time in 51 years (No longer in today's news feed — story left the RSS cycle); Watch: Flight aborts landing at LAX due to earthquake (No longer in today's news feed — story left the RSS cycle); The retired Israeli generals protecting Palestinians from West Bank settler attacks (No longer in today's news feed — story left the RSS cycle); What Spain's election means for Europe (No longer in today's news feed — story left the RSS cycle); How gaming chip maker Nvidia became an AI giant worth trillions – in charts (No longer in today's news feed — story left the RSS cycle); 'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso (No longer in today's news feed — story left the RSS cycle) · Structural shifts: niche_concern: 0 → 2 · Signal freshness: 20 new, 0 carried, 20 total"
+    "summary": "1 new convergent priorities emerged: Record-breaking El Niño pushes global temperatures to new heights · 18 priorities dropped: South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town (No longer in today's news feed — story left the RSS cycle); EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea (No longer in today's news feed — story left the RSS cycle); North Korea and China pledged closer ties in Kim's first state visit (No longer in today's news feed — story left the RSS cycle); Two children and police officer killed by man in New Jersey (No longer in today's news feed — story left the RSS cycle); Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96 (No longer in today's news feed — story left the RSS cycle); Paraguay's ex-first lady arrested in wake of bank collapse (No longer in today's news feed — story left the RSS cycle); China tested a new space-based weapon, Pentagon says (No longer in today's news feed — story left the RSS cycle); Several injured in fire at Central African Republic facility housing US-deported migrants (No longer in today's news feed — story left the RSS cycle); California officials vote to strip John Wayne's name from airport (No longer in today's news feed — story left the RSS cycle); UK to sanction 'Russia's answer' to Starlink satellite system (No longer in today's news feed — story left the RSS cycle); Chinese cuisine gains Unesco cultural heritage status (No longer in today's news feed — story left the RSS cycle); Chinese man to be charged with murder after pushing woman onto Tokyo train tracks (No longer in today's news feed — story left the RSS cycle); Ugandan music legend Jose Chameleone dies aged 47 (No longer in today's news feed — story left the RSS cycle); MLB lockout begins after failure to agree deal (No longer in today's news feed — story left the RSS cycle); More than 220 migrants die after boat capsizes off Mauritania, official says (No longer in today's news feed — story left the RSS cycle); Mass trial of more than 560 alleged gang members begins in El Salvador (No longer in today's news feed — story left the RSS cycle); UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict (No longer in today's news feed — story left the RSS cycle); Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts' (No longer in today's news feed — story left the RSS cycle) · Structural shifts: convergent_priority: 0 → 1; niche_concern: 2 → 1 · Signal freshness: 18 new, 2 carried, 20 total"
   }
 }
