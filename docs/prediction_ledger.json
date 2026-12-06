@@ -204,9 +204,16 @@
       "maturity_date": "2026-12-06",
       "falsification": "Signals tied to Man convicted of starting Palisades fire in Los Angeles fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-06T01:34:18.617552+00:00",
+      "evidence_used": [
+        "- BBC World: Luigi Mangione's lawyers ask for 25-year maximum prison sentence (https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Highway tunnel fire in China kills 26, state media reports (https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss)",
+        "- Al Jazeera: As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? (https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss)",
+        "- Al Jazeera: Man United fans block team bus, delaying Coventry match (https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss)",
+        "- Al Jazeera: Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence (https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss)"
+      ]
     },
     {
       "id": "5ffcd8e8e85b35ca",
@@ -217,9 +224,16 @@
       "maturity_date": "2026-12-06",
       "falsification": "Signals tied to FBI reportedly investigating apparent hack of its criminal database fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-06T01:34:19.184911+00:00",
+      "evidence_used": [
+        "- BBC World: Greece tax site temporarily taken offline over cyber-attack (https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss)",
+        "- ABC Australia: NFL, Players Association investigating quarterback's blood clot (https://www.abc.net.au/news/2026-12-05/nfl-pa-investigating-eagles-quarterback-jalen-hurts-blood-clot/107465204)",
+        "- BBC World: Hezbollah says it is launching political movement to defend its existence (https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Cuba condemns plane dropping leaflets over 'violation' of its airspace (https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss)",
+        "- Al Jazeera: Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut (https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss)"
+      ]
     },
     {
       "id": "042a108a6af32952",
@@ -2697,5 +2711,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-05T02:21:50.313573+00:00"
+  "last_updated": "2026-12-06T01:34:17.991562+00:00"
 }
