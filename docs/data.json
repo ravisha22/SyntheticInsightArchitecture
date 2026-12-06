@@ -1,28 +1,133 @@
 {
-  "report_date": "2026-12-05",
-  "generated_at": "2026-12-05T02:21:50.315516+00:00",
+  "report_date": "2026-12-06",
+  "generated_at": "2026-12-06T01:34:19.186515+00:00",
   "story_count": 20,
   "stories": [
     {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "body": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "body": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 18:19:52 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 21:48:29 GMT"
     },
     {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "body": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "body": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 21:13:36 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 23:09:51 GMT"
+    },
+    {
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "body": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 10:04:08 GMT"
+    },
+    {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "body": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 20:46:13 GMT"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "body": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 19:04:15 GMT"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "body": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 18:55:01 GMT"
+    },
+    {
+      "title": "Trump renames California forest after film star John Wayne",
+      "body": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 16:59:38 GMT"
+    },
+    {
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "body": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 20:16:36 GMT"
+    },
+    {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "body": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 06:05:38 GMT"
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "body": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 15:55:50 GMT"
     },
     {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "body": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 22:26:29 GMT"
+      "published": "Sat, 05 Dec 2026 03:48:08 GMT"
+    },
+    {
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "body": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 03:44:06 GMT"
+    },
+    {
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "body": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 22:59:01 GMT"
+    },
+    {
+      "title": "Meet the face behind a viral AI chatbot",
+      "body": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 06:56:25 GMT"
+    },
+    {
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "body": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 14:19:25 GMT"
+    },
+    {
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "body": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 23:00:13 GMT"
+    },
+    {
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "body": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 00:11:33 GMT"
+    },
+    {
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "body": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 08:54:40 GMT"
     },
     {
       "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
@@ -32,116 +137,11 @@
       "published": "Fri, 04 Dec 2026 19:02:19 GMT"
     },
     {
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "body": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "body": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 18:34:47 GMT"
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "body": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 21:14:42 GMT"
-    },
-    {
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "body": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 14:55:25 GMT"
-    },
-    {
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "body": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 20:54:46 GMT"
-    },
-    {
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "body": "Economists had expected the economy to add 90,000 in the month.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 14:59:42 GMT"
-    },
-    {
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "body": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 21:55:57 GMT"
-    },
-    {
-      "title": "Number of billionaires hits record high, banking giant says",
-      "body": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 01:51:56 GMT"
-    },
-    {
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "body": "Economic and educational opportunities remain key drivers of migration in several African countries.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 09:59:28 GMT"
-    },
-    {
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "body": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 21:32:30 GMT"
-    },
-    {
-      "title": "Remains of another 21 infants found at former mother-and-baby home",
-      "body": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 13:37:02 GMT"
-    },
-    {
-      "title": "Wall Street to launch all-night share trading",
-      "body": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 13:26:00 GMT"
-    },
-    {
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "body": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 01:32:05 GMT"
-    },
-    {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "body": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 02:00:24 GMT"
-    },
-    {
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "body": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 16:52:39 GMT"
-    },
-    {
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "body": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 01:41:18 GMT"
-    },
-    {
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "body": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 00:19:25 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 06:02:51 GMT"
     }
   ],
   "signals": [
@@ -149,34 +149,184 @@
       "number": 1,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "body": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "body": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 18:19:52 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 21:48:29 GMT"
     },
     {
       "number": 2,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "body": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "body": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 21:13:36 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 23:09:51 GMT"
     },
     {
       "number": 3,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "body": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 10:04:08 GMT"
+    },
+    {
+      "number": 4,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "body": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 20:46:13 GMT"
+    },
+    {
+      "number": 5,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "body": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 19:04:15 GMT"
+    },
+    {
+      "number": 6,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "body": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 18:55:01 GMT"
+    },
+    {
+      "number": 7,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Trump renames California forest after film star John Wayne",
+      "body": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 16:59:38 GMT"
+    },
+    {
+      "number": 8,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "body": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 20:16:36 GMT"
+    },
+    {
+      "number": 9,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "body": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 06:05:38 GMT"
+    },
+    {
+      "number": 10,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "body": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 15:55:50 GMT"
+    },
+    {
+      "number": 11,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "body": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
       "labels": [],
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 22:26:29 GMT"
+      "published": "Sat, 05 Dec 2026 03:48:08 GMT"
     },
     {
-      "number": 4,
+      "number": 12,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "body": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 03:44:06 GMT"
+    },
+    {
+      "number": 13,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "body": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 22:59:01 GMT"
+    },
+    {
+      "number": 14,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Meet the face behind a viral AI chatbot",
+      "body": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 06:56:25 GMT"
+    },
+    {
+      "number": 15,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "body": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 14:19:25 GMT"
+    },
+    {
+      "number": 16,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "body": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 23:00:13 GMT"
+    },
+    {
+      "number": 17,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "body": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 00:11:33 GMT"
+    },
+    {
+      "number": 18,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "body": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 08:54:40 GMT"
+    },
+    {
+      "number": 19,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
@@ -186,608 +336,26 @@
       "published": "Fri, 04 Dec 2026 19:02:19 GMT"
     },
     {
-      "number": 5,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "body": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 18:34:47 GMT"
-    },
-    {
-      "number": 6,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "body": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 21:14:42 GMT"
-    },
-    {
-      "number": 7,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "body": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 14:55:25 GMT"
-    },
-    {
-      "number": 8,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "body": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 20:54:46 GMT"
-    },
-    {
-      "number": 9,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "body": "Economists had expected the economy to add 90,000 in the month.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 14:59:42 GMT"
-    },
-    {
-      "number": 10,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "body": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 21:55:57 GMT"
-    },
-    {
-      "number": 11,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "body": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 01:51:56 GMT"
-    },
-    {
-      "number": 12,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "body": "Economic and educational opportunities remain key drivers of migration in several African countries.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 09:59:28 GMT"
-    },
-    {
-      "number": 13,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "body": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 21:32:30 GMT"
-    },
-    {
-      "number": 14,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Remains of another 21 infants found at former mother-and-baby home",
-      "body": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 13:37:02 GMT"
-    },
-    {
-      "number": 15,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Wall Street to launch all-night share trading",
-      "body": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 13:26:00 GMT"
-    },
-    {
-      "number": 16,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "body": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 01:32:05 GMT"
-    },
-    {
-      "number": 17,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "body": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 02:00:24 GMT"
-    },
-    {
-      "number": 18,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "body": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 16:52:39 GMT"
-    },
-    {
-      "number": 19,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "body": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 01:41:18 GMT"
-    },
-    {
       "number": 20,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "body": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "body": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 00:19:25 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 06:02:51 GMT"
     }
   ],
   "priorities": [
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "title": "US military executes Fort Hood attacker by firing squad",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 3.400211798174782,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.6666666666666666,
-      "central_tendency": 0.15574962179354512,
-      "contestedness": 0.0750550264703937,
-      "impact": 0.25,
-      "top_clusters": {
-        "expression_oriented": 0.33191491328899775,
-        "knowledge_oriented": 0.2982339960237032
-      },
-      "bottom_clusters": {
-        "sovereignty_order_oriented": -0.07777172620323122
-      },
-      "cluster_means": {
-        "survival_focused": -0.07089771073184283,
-        "stability_seeking": 0.04032832917788869,
-        "achievement_oriented": 0.14062381536870744,
-        "care_oriented": 0.11538335564828238,
-        "knowledge_oriented": 0.2982339960237032,
-        "governance_oriented": 0.08941089703479575,
-        "sovereignty_order_oriented": -0.07777172620323122,
-        "expression_oriented": 0.33191491328899775,
-        "ecosystem_oriented": 0.11566104796748335
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.018763756617598423
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 0.11352396154410713,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.5,
-      "central_tendency": 0.10254180239138716,
-      "contestedness": 0.020480421886585613,
-      "impact": 0.15000000000000002,
-      "top_clusters": {
-        "expression_oriented": 0.09158496732026142,
-        "knowledge_oriented": 0.05747782847890484
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.19361576347017956
-      },
-      "cluster_means": {
-        "survival_focused": -0.19361576347017956,
-        "stability_seeking": -0.11617094492961341,
-        "achievement_oriented": 0.03884156551036344,
-        "care_oriented": 0.043013340226383284,
-        "knowledge_oriented": 0.05747782847890484,
-        "governance_oriented": 0.018361143623777828,
-        "sovereignty_order_oriented": -0.1567274331158296,
-        "expression_oriented": 0.09158496732026142,
-        "ecosystem_oriented": 0.055249892171510634
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0030720632829878422
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.10416666666666669,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "governance_oriented": 0.1875,
-        "stability_seeking": 0.15000000000000002
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.07500000000000001
-      },
-      "cluster_means": {
-        "survival_focused": 0.07500000000000001,
-        "stability_seeking": 0.15000000000000002,
-        "achievement_oriented": 0.07500000000000001,
-        "care_oriented": 0.07500000000000001,
-        "knowledge_oriented": 0.11249999999999999,
-        "governance_oriented": 0.1875,
-        "sovereignty_order_oriented": 0.07500000000000001,
-        "expression_oriented": 0.11249999999999999,
-        "ecosystem_oriented": 0.07500000000000001
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.8333333333333334,
-      "central_tendency": 0.18257299595115792,
-      "contestedness": 0.09941371164347021,
-      "impact": 0.0,
-      "top_clusters": {
-        "achievement_oriented": 0.3602491495879237,
-        "sovereignty_order_oriented": 0.3053113934437941
-      },
-      "bottom_clusters": {
-        "expression_oriented": 0.043227846434402556
-      },
-      "cluster_means": {
-        "survival_focused": 0.2790757543740339,
-        "stability_seeking": 0.25698850299263587,
-        "achievement_oriented": 0.3602491495879237,
-        "care_oriented": 0.057212585183276765,
-        "knowledge_oriented": 0.09539978645161537,
-        "governance_oriented": 0.14264155807787277,
-        "sovereignty_order_oriented": 0.3053113934437941,
-        "expression_oriented": 0.043227846434402556,
-        "ecosystem_oriented": 0.1030503870148663
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 1.240008341021998,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.6666666666666666,
-      "central_tendency": 0.08708019404971516,
-      "contestedness": 0.06145642241466172,
-      "impact": 0.1375,
-      "top_clusters": {
-        "survival_focused": 0.10829107505070995,
-        "sovereignty_order_oriented": 0.09617350191282747
-      },
-      "bottom_clusters": {
-        "expression_oriented": -0.13708809251434995
-      },
-      "cluster_means": {
-        "survival_focused": 0.10829107505070995,
-        "stability_seeking": 0.04683465263604823,
-        "achievement_oriented": -0.05589195754962013,
-        "care_oriented": 0.09079885181289746,
-        "knowledge_oriented": -0.11689238956103794,
-        "governance_oriented": 0.04961218384911931,
-        "sovereignty_order_oriented": 0.09617350191282747,
-        "expression_oriented": -0.13708809251434995,
-        "ecosystem_oriented": -0.03051167767708808
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.008450258082015986
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 1.1996986303110502,
-      "category": "convergent_priority",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.2072080357510228,
-      "contestedness": 0.0579495206964841,
-      "impact": 0.14250000000000002,
-      "top_clusters": {
-        "knowledge_oriented": 0.3482561675447984,
-        "expression_oriented": 0.34782994596873634
-      },
-      "bottom_clusters": {
-        "sovereignty_order_oriented": 0.10145570691259838
-      },
-      "cluster_means": {
-        "survival_focused": 0.11771805273833673,
-        "stability_seeking": 0.22649927410750206,
-        "achievement_oriented": 0.26428224985834403,
-        "care_oriented": 0.1523700154218991,
-        "knowledge_oriented": 0.3482561675447984,
-        "governance_oriented": 0.16854975341101797,
-        "sovereignty_order_oriented": 0.10145570691259838,
-        "expression_oriented": 0.34782994596873634,
-        "ecosystem_oriented": 0.1379111557959727
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.008257806699248985
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
+      "contest_score": -0.38892615924461976,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.8055555555555556,
@@ -816,412 +384,50 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 0.26206595169138935,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.08555555555555558,
-      "contestedness": 0.027499999999999997,
-      "impact": 0.1375,
-      "top_clusters": {
-        "survival_focused": 0.1375,
-        "care_oriented": 0.1375
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.05500000000000001
-      },
-      "cluster_means": {
-        "survival_focused": 0.1375,
-        "stability_seeking": 0.0825,
-        "achievement_oriented": 0.05500000000000001,
-        "care_oriented": 0.1375,
-        "knowledge_oriented": 0.05500000000000001,
-        "governance_oriented": 0.0825,
-        "sovereignty_order_oriented": 0.11000000000000001,
-        "expression_oriented": 0.05500000000000001,
-        "ecosystem_oriented": 0.05500000000000001
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.00378125
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "title": "Wall Street to launch all-night share trading",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.6388888888888888,
-      "central_tendency": 0.08467432250569262,
-      "contestedness": 0.06419080936251757,
-      "impact": 0.0,
-      "top_clusters": {
-        "governance_oriented": 0.1546121838491193,
-        "stability_seeking": 0.11433465263604826
-      },
-      "bottom_clusters": {
-        "expression_oriented": -0.07958809251434998
-      },
-      "cluster_means": {
-        "survival_focused": 0.04579107505070995,
-        "stability_seeking": 0.11433465263604826,
-        "achievement_oriented": -0.035891957549620115,
-        "care_oriented": 0.028298851812897458,
-        "knowledge_oriented": -0.05939238956103796,
-        "governance_oriented": 0.1546121838491193,
-        "sovereignty_order_oriented": 0.061173501912827465,
-        "expression_oriented": -0.07958809251434998,
-        "ecosystem_oriented": -0.010511677677088079
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.8611111111111112,
-      "central_tendency": 0.1052574456337209,
-      "contestedness": 0.061849952136534006,
-      "impact": 0.0,
-      "top_clusters": {
-        "governance_oriented": 0.18204548548418947,
-        "ecosystem_oriented": 0.17169631405875727
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.05431879201469969
-      },
-      "cluster_means": {
-        "survival_focused": -0.05431879201469969,
-        "stability_seeking": 0.03304468642105923,
-        "achievement_oriented": 0.10789629144064616,
-        "care_oriented": 0.04604633930411216,
-        "knowledge_oriented": 0.14603655568921764,
-        "governance_oriented": 0.18204548548418947,
-        "sovereignty_order_oriented": 0.049842114014574064,
-        "expression_oriented": 0.11633513551213778,
-        "ecosystem_oriented": 0.17169631405875727
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.75,
-      "central_tendency": 0.08323298169126934,
-      "contestedness": 0.032874650099930014,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": 0.19208809251434994,
-        "knowledge_oriented": 0.17189238956103794
-      },
-      "bottom_clusters": {
-        "sovereignty_order_oriented": 0.01382649808717254
-      },
-      "cluster_means": {
-        "survival_focused": 0.02920892494929006,
-        "stability_seeking": 0.035665347363951765,
-        "achievement_oriented": 0.11089195754962013,
-        "care_oriented": 0.046701148187102554,
-        "knowledge_oriented": 0.17189238956103794,
-        "governance_oriented": 0.0328878161508807,
-        "sovereignty_order_oriented": 0.01382649808717254,
-        "expression_oriented": 0.19208809251434994,
-        "ecosystem_oriented": 0.08551167767708809
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 1.203538784331541,
-      "category": "contested_priority",
-      "polarity": 1,
-      "sign_agreement": 0.5277777777777778,
-      "central_tendency": 0.1135646315141925,
-      "contestedness": 0.07523764378382705,
-      "impact": 0.11000000000000001,
-      "top_clusters": {
-        "sovereignty_order_oriented": 0.08971779500022911,
-        "survival_focused": 0.08557302231237324
-      },
-      "bottom_clusters": {
-        "knowledge_oriented": -0.17264855710583626
-      },
-      "cluster_means": {
-        "survival_focused": 0.08557302231237324,
-        "stability_seeking": 0.01033537852854619,
-        "achievement_oriented": -0.15017420740796408,
-        "care_oriented": 0.025928836390998352,
-        "knowledge_oriented": -0.17264855710583626,
-        "governance_oriented": -0.00393756956189863,
-        "sovereignty_order_oriented": 0.08971779500022911,
-        "expression_oriented": -0.16491803848308628,
-        "ecosystem_oriented": 0.03657716652693922
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.008276140816220977
-    }
-  ],
-  "selected_priorities": [
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 3.400211798174782,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.6666666666666666,
-      "central_tendency": 0.15574962179354512,
-      "contestedness": 0.0750550264703937,
-      "impact": 0.25,
-      "top_clusters": {
-        "expression_oriented": 0.33191491328899775,
-        "knowledge_oriented": 0.2982339960237032
-      },
-      "bottom_clusters": {
-        "sovereignty_order_oriented": -0.07777172620323122
-      },
-      "cluster_means": {
-        "survival_focused": -0.07089771073184283,
-        "stability_seeking": 0.04032832917788869,
-        "achievement_oriented": 0.14062381536870744,
-        "care_oriented": 0.11538335564828238,
-        "knowledge_oriented": 0.2982339960237032,
-        "governance_oriented": 0.08941089703479575,
-        "sovereignty_order_oriented": -0.07777172620323122,
-        "expression_oriented": 0.33191491328899775,
-        "ecosystem_oriented": 0.11566104796748335
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.018763756617598423
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 0.11352396154410713,
+      "contest_score": -0.38892615924461976,
       "category": "background_noise",
       "polarity": -1,
-      "sign_agreement": 0.5,
-      "central_tendency": 0.10254180239138716,
-      "contestedness": 0.020480421886585613,
-      "impact": 0.15000000000000002,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
       "top_clusters": {
-        "expression_oriented": 0.09158496732026142,
-        "knowledge_oriented": 0.05747782847890484
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
       },
       "bottom_clusters": {
-        "survival_focused": -0.19361576347017956
+        "survival_focused": -0.30611576347017955
       },
       "cluster_means": {
-        "survival_focused": -0.19361576347017956,
-        "stability_seeking": -0.11617094492961341,
-        "achievement_oriented": 0.03884156551036344,
-        "care_oriented": 0.043013340226383284,
-        "knowledge_oriented": 0.05747782847890484,
-        "governance_oriented": 0.018361143623777828,
-        "sovereignty_order_oriented": -0.1567274331158296,
-        "expression_oriented": 0.09158496732026142,
-        "ecosystem_oriented": 0.055249892171510634
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
       },
       "priority_raw": 0.0,
-      "contest_raw": 0.0030720632829878422
+      "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
+      "contest_score": -0.38892615924461976,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1250,14 +456,14 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "signal_id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
+      "contest_score": -0.38892615924461976,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1286,14 +492,86 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "signal_id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.22772060046493564,
+      "contestedness": 0.09140832666114718,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.36111576347017954,
+        "stability_seeking": 0.3386709449296134
+      },
+      "bottom_clusters": {
+        "expression_oriented": 0.10341503267973856
+      },
+      "cluster_means": {
+        "survival_focused": 0.36111576347017954,
+        "stability_seeking": 0.3386709449296134,
+        "achievement_oriented": 0.20365843448963655,
+        "care_oriented": 0.19948665977361674,
+        "knowledge_oriented": 0.13752217152109514,
+        "governance_oriented": 0.2691388563762222,
+        "sovereignty_order_oriented": 0.3242274331158296,
+        "expression_oriented": 0.10341503267973856,
+        "ecosystem_oriented": 0.11225010782848938
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.14018010945856496,
+      "contestedness": 0.04044881460096436,
+      "impact": 0.0,
+      "top_clusters": {
+        "care_oriented": 0.220452151836123,
+        "governance_oriented": 0.19460467917158558
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.061077427829345984
+      },
+      "cluster_means": {
+        "survival_focused": 0.1574909655322586,
+        "stability_seeking": 0.15320604962785087,
+        "achievement_oriented": 0.061077427829345984,
+        "care_oriented": 0.220452151836123,
+        "knowledge_oriented": 0.09028283467655088,
+        "governance_oriented": 0.19460467917158558,
+        "sovereignty_order_oriented": 0.13594323954183493,
+        "expression_oriented": 0.10405741115528536,
+        "ecosystem_oriented": 0.14450622575624972
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump renames California forest after film star John Wayne",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1320,16 +598,88 @@
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 0.7471272426215284,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.6111111111111112,
+      "central_tendency": 0.11981515650138913,
+      "contestedness": 0.059736551945127364,
+      "impact": 0.0825,
+      "top_clusters": {
+        "expression_oriented": 0.11658496732026144,
+        "knowledge_oriented": 0.08247782847890486
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.2511157634701796
+      },
+      "cluster_means": {
+        "survival_focused": -0.2511157634701796,
+        "stability_seeking": -0.11867094492961339,
+        "achievement_oriented": -0.06615843448963654,
+        "care_oriented": -0.06198665977361671,
+        "knowledge_oriented": 0.08247782847890486,
+        "governance_oriented": -0.04913885637622219,
+        "sovereignty_order_oriented": -0.2142274331158296,
+        "expression_oriented": 0.11658496732026144,
+        "ecosystem_oriented": -0.0022501078284893512
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.004928265535473008
     },
     {
       "signal_id": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
+      "contest_score": -0.38892615924461976,
       "category": "background_noise",
       "polarity": 1,
       "sign_agreement": 1.0,
@@ -1358,50 +708,14 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.8333333333333334,
-      "central_tendency": 0.18257299595115792,
-      "contestedness": 0.09941371164347021,
-      "impact": 0.0,
-      "top_clusters": {
-        "achievement_oriented": 0.3602491495879237,
-        "sovereignty_order_oriented": 0.3053113934437941
-      },
-      "bottom_clusters": {
-        "expression_oriented": 0.043227846434402556
-      },
-      "cluster_means": {
-        "survival_focused": 0.2790757543740339,
-        "stability_seeking": 0.25698850299263587,
-        "achievement_oriented": 0.3602491495879237,
-        "care_oriented": 0.057212585183276765,
-        "knowledge_oriented": 0.09539978645161537,
-        "governance_oriented": 0.14264155807787277,
-        "sovereignty_order_oriented": 0.3053113934437941,
-        "expression_oriented": 0.043227846434402556,
-        "ecosystem_oriented": 0.1030503870148663
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
+      "contest_score": -0.38892615924461976,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1428,241 +742,954 @@
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "title": "Meet the face behind a viral AI chatbot",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 3.9245491037742664,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.6388888888888888,
+      "central_tendency": 0.14091598060760213,
+      "contestedness": 0.08505502647039376,
+      "impact": 0.22000000000000003,
+      "top_clusters": {
+        "expression_oriented": 0.28191491328899776,
+        "knowledge_oriented": 0.24823399602370322
+      },
+      "bottom_clusters": {
+        "sovereignty_order_oriented": -0.0977717262032312
+      },
+      "cluster_means": {
+        "survival_focused": -0.09089771073184284,
+        "stability_seeking": 0.0003283291778886574,
+        "achievement_oriented": 0.11062381536870747,
+        "care_oriented": 0.08538335564828242,
+        "knowledge_oriented": 0.24823399602370322,
+        "governance_oriented": 0.059410897034795754,
+        "sovereignty_order_oriented": -0.0977717262032312,
+        "expression_oriented": 0.28191491328899776,
+        "ecosystem_oriented": 0.09566104796748334
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.01871210582348663
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.07638888888888891,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "governance_oriented": 0.1375,
+        "stability_seeking": 0.11000000000000001
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.05500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.05500000000000001,
+        "stability_seeking": 0.11000000000000001,
+        "achievement_oriented": 0.05500000000000001,
+        "care_oriented": 0.05500000000000001,
+        "knowledge_oriented": 0.0825,
+        "governance_oriented": 0.1375,
+        "sovereignty_order_oriented": 0.05500000000000001,
+        "expression_oriented": 0.0825,
+        "ecosystem_oriented": 0.05500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 1.2319027965767886,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.1166666666666667,
+      "contestedness": 0.03749999999999998,
+      "impact": 0.1875,
+      "top_clusters": {
+        "survival_focused": 0.1875,
+        "care_oriented": 0.1875
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.07500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.1875,
+        "stability_seeking": 0.11249999999999999,
+        "achievement_oriented": 0.07500000000000001,
+        "care_oriented": 0.1875,
+        "knowledge_oriented": 0.07500000000000001,
+        "governance_oriented": 0.11249999999999999,
+        "sovereignty_order_oriented": 0.15000000000000002,
+        "expression_oriented": 0.07500000000000001,
+        "ecosystem_oriented": 0.07500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.007031249999999996
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 0.3192394049413322,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.5,
+      "central_tendency": 0.10254180239138716,
+      "contestedness": 0.020480421886585613,
+      "impact": 0.15000000000000002,
+      "top_clusters": {
+        "expression_oriented": 0.09158496732026142,
+        "knowledge_oriented": 0.05747782847890484
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.19361576347017956
+      },
+      "cluster_means": {
+        "survival_focused": -0.19361576347017956,
+        "stability_seeking": -0.11617094492961341,
+        "achievement_oriented": 0.03884156551036344,
+        "care_oriented": 0.043013340226383284,
+        "knowledge_oriented": 0.05747782847890484,
+        "governance_oriented": 0.018361143623777828,
+        "sovereignty_order_oriented": -0.1567274331158296,
+        "expression_oriented": 0.09158496732026142,
+        "ecosystem_oriented": 0.055249892171510634
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0030720632829878422
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.39296565547154083,
+      "contestedness": 0.11901663070418328,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.1581652008716149,
+        "knowledge_oriented": -0.25608089873140794
+      },
+      "bottom_clusters": {
+        "sovereignty_order_oriented": -0.5882969802462332
+      },
+      "cluster_means": {
+        "survival_focused": -0.5579127349256594,
+        "stability_seeking": -0.49038657628028604,
+        "achievement_oriented": -0.4052131604199193,
+        "care_oriented": -0.33501965885134555,
+        "knowledge_oriented": -0.25608089873140794,
+        "governance_oriented": -0.4453231982366339,
+        "sovereignty_order_oriented": -0.5882969802462332,
+        "expression_oriented": -0.1581652008716149,
+        "ecosystem_oriented": -0.286196529715736
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    }
+  ],
+  "selected_priorities": [
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.22772060046493564,
+      "contestedness": 0.09140832666114718,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.36111576347017954,
+        "stability_seeking": 0.3386709449296134
+      },
+      "bottom_clusters": {
+        "expression_oriented": 0.10341503267973856
+      },
+      "cluster_means": {
+        "survival_focused": 0.36111576347017954,
+        "stability_seeking": 0.3386709449296134,
+        "achievement_oriented": 0.20365843448963655,
+        "care_oriented": 0.19948665977361674,
+        "knowledge_oriented": 0.13752217152109514,
+        "governance_oriented": 0.2691388563762222,
+        "sovereignty_order_oriented": 0.3242274331158296,
+        "expression_oriented": 0.10341503267973856,
+        "ecosystem_oriented": 0.11225010782848938
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.14018010945856496,
+      "contestedness": 0.04044881460096436,
+      "impact": 0.0,
+      "top_clusters": {
+        "care_oriented": 0.220452151836123,
+        "governance_oriented": 0.19460467917158558
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.061077427829345984
+      },
+      "cluster_means": {
+        "survival_focused": 0.1574909655322586,
+        "stability_seeking": 0.15320604962785087,
+        "achievement_oriented": 0.061077427829345984,
+        "care_oriented": 0.220452151836123,
+        "knowledge_oriented": 0.09028283467655088,
+        "governance_oriented": 0.19460467917158558,
+        "sovereignty_order_oriented": 0.13594323954183493,
+        "expression_oriented": 0.10405741115528536,
+        "ecosystem_oriented": 0.14450622575624972
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump renames California forest after film star John Wayne",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 0.7471272426215284,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.6111111111111112,
+      "central_tendency": 0.11981515650138913,
+      "contestedness": 0.059736551945127364,
+      "impact": 0.0825,
+      "top_clusters": {
+        "expression_oriented": 0.11658496732026144,
+        "knowledge_oriented": 0.08247782847890486
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.2511157634701796
+      },
+      "cluster_means": {
+        "survival_focused": -0.2511157634701796,
+        "stability_seeking": -0.11867094492961339,
+        "achievement_oriented": -0.06615843448963654,
+        "care_oriented": -0.06198665977361671,
+        "knowledge_oriented": 0.08247782847890486,
+        "governance_oriented": -0.04913885637622219,
+        "sovereignty_order_oriented": -0.2142274331158296,
+        "expression_oriented": 0.11658496732026144,
+        "ecosystem_oriented": -0.0022501078284893512
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.004928265535473008
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.10416666666666669,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "governance_oriented": 0.1875,
+        "stability_seeking": 0.15000000000000002
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.07500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.07500000000000001,
+        "stability_seeking": 0.15000000000000002,
+        "achievement_oriented": 0.07500000000000001,
+        "care_oriented": 0.07500000000000001,
+        "knowledge_oriented": 0.11249999999999999,
+        "governance_oriented": 0.1875,
+        "sovereignty_order_oriented": 0.07500000000000001,
+        "expression_oriented": 0.11249999999999999,
+        "ecosystem_oriented": 0.07500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
     }
   ],
   "mood": {
     "score": 0.0,
     "label": "cautious",
-    "contested_share": 0.05,
+    "contested_share": 0.0,
     "emoji": "🟡"
   },
   "root_causes": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "rank": 1,
-      "target": "Five killed in explosion at Russian nuclear centre, officials say",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "name": "Five killed in explosion at Russian nuclear centre, officials say",
-      "root_cause": "Five killed in explosion at Russian nuclear centre, officials say",
+      "target": "US military executes Fort Hood attacker by firing squad",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "name": "US military executes Fort Hood attacker by firing squad",
+      "root_cause": "US military executes Fort Hood attacker by firing squad",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": 3.400211798174782,
-      "contestedness": 0.0750550264703937,
-      "mood": "↗ positive",
-      "rationale": "Classified as Background Noise with ↗ positive ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
+      "contest_score": -0.38892615924461976,
+      "contestedness": 0.08723655194512736,
+      "mood": "↘ negative",
+      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "Five killed in explosion at Russian nuclear centre, officials say"
+        "US military executes Fort Hood attacker by firing squad"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Momentum around Five killed in explosion at Russian nuclear centre, officials say is likely to compound if current conditions hold.",
-      "falsification": "Signals tied to Five killed in explosion at Russian nuclear centre, officials say fade or reverse without spillover."
+      "prediction": "Pressure around US military executes Fort Hood attacker by firing squad is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to US military executes Fort Hood attacker by firing squad fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "rank": 2,
-      "target": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "name": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "root_cause": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "target": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "name": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "root_cause": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
-      "contestedness": 0.0,
-      "mood": "→ flat",
-      "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
+      "contest_score": -0.38892615924461976,
+      "contestedness": 0.08723655194512736,
+      "mood": "↘ negative",
+      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress"
+        "Three foreigners among eight killed in militant attack on Pakistan mine"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress fade or reverse without spillover."
+      "prediction": "Pressure around Three foreigners among eight killed in militant attack on Pakistan mine is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Three foreigners among eight killed in militant attack on Pakistan mine fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
       "rank": 3,
-      "target": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "name": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "root_cause": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "target": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "name": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "root_cause": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
+      "contest_score": -0.38892615924461976,
       "contestedness": 0.0,
       "mood": "→ flat",
       "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
       "signal_count": 1,
       "signals": [
-        "Ex-Trump adviser John Bolton jailed for mishandling classified material"
+        "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Ex-Trump adviser John Bolton jailed for mishandling classified material is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to Ex-Trump adviser John Bolton jailed for mishandling classified material fade or reverse without spillover."
+      "prediction": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz? is likely to remain unstable until clearer directional evidence appears.",
+      "falsification": "Signals tied to From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz? fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "rank": 4,
-      "target": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "name": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "root_cause": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "target": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "name": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "root_cause": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": 0.11352396154410713,
-      "contestedness": 0.020480421886585613,
-      "mood": "↔ mixed",
-      "rationale": "Classified as Background Noise with ↔ mixed ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
-      "signal_count": 1,
-      "signals": [
-        "She spent millions on her ex-husband and his family - then they brutally killed her"
-      ],
-      "timeline": "1-4 weeks",
-      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around She spent millions on her ex-husband and his family - then they brutally killed her is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to She spent millions on her ex-husband and his family - then they brutally killed her fade or reverse without spillover."
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "rank": 5,
-      "target": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "name": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "root_cause": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "severity": "low",
-      "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": -0.529931961933919,
+      "contest_score": -0.38892615924461976,
       "contestedness": 0.0,
       "mood": "→ flat",
       "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
       "signal_count": 1,
       "signals": [
-        "Russia's claims of Burnham-Macron call 'a new low', say UK and France"
+        "Luigi Mangione's lawyers ask for 25-year maximum prison sentence"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Russia's claims of Burnham-Macron call 'a new low', say UK and France is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to Russia's claims of Burnham-Macron call 'a new low', say UK and France fade or reverse without spillover."
+      "prediction": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence is likely to remain unstable until clearer directional evidence appears.",
+      "falsification": "Signals tied to Luigi Mangione's lawyers ask for 25-year maximum prison sentence fade or reverse without spillover."
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "rank": 5,
+      "target": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "name": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "root_cause": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "severity": "low",
+      "category": "background_noise",
+      "priority_score": 0.0,
+      "contest_score": -0.38892615924461976,
+      "contestedness": 0.09140832666114718,
+      "mood": "↗ positive",
+      "rationale": "Classified as Background Noise with ↗ positive ensemble direction and strongest pull from survival_focused, stability_seeking.",
+      "signal_count": 1,
+      "signals": [
+        "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+      ],
+      "timeline": "1-4 weeks",
+      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
+      "prediction": "Momentum around Pilot rescued after US fighter jet downed in Strait of Hormuz is likely to compound if current conditions hold.",
+      "falsification": "Signals tied to Pilot rescued after US fighter jet downed in Strait of Hormuz fade or reverse without spillover."
     }
   ],
   "predictions": [],
-  "narrative": "Today reads as cautious 🟡: the ensemble sees Five killed in explosion at Russian nuclear centre, officials say as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
+  "narrative": "Today reads as cautious 🟡: the ensemble sees US military executes Fort Hood attacker by firing squad as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
   "noise_filtered": [
-    "Five killed in explosion at Russian nuclear centre, officials say",
-    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "US military executes Fort Hood attacker by firing squad",
+    "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+    "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+    "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "Hezbollah says it is launching political movement to defend its existence",
+    "Trump renames California forest after film star John Wayne",
+    "Greece tax site temporarily taken offline over cyber-attack",
+    "Highway tunnel fire in China kills 26, state media reports",
+    "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
     "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "Watch: What we know about attack on Pakistan mine",
+    "Meet the face behind a viral AI chatbot",
+    "What we know about deadly accident at Russian nuclear centre",
+    "Why are Cubans scavenging for goods on a beach?",
+    "The air in our city is now so toxic, we limit our three-year-old's time outside",
+    "'There's no way to prepare': The Americans who have witnessed firing squad executions",
     "She spent millions on her ex-husband and his family - then they brutally killed her",
-    "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-    "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "Botswana Star diamond set for world tour before it is cut up and auctioned",
-    "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-    "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-    "Trump posthumously pardons jazz legend Billie Holiday",
-    "Number of billionaires hits record high, banking giant says",
-    "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-    "Remains of another 21 infants found at former mother-and-baby home",
-    "Wall Street to launch all-night share trading",
-    "Second US judge blocks Trump's plan to build giant arch",
-    "US Supreme Court will not stop Fort Hood attacker's execution",
-    "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-    "Carney abandons 2030 climate target as his major projects bill advances"
+    "New questions raised by BBC investigation into couple's limoncello poisoning deaths"
   ],
-  "matured_predictions": [],
+  "matured_predictions": [
+    {
+      "id": "727628ec93fa141c",
+      "created_at": "2026-11-22",
+      "root_cause": "Man convicted of starting Palisades fire in Los Angeles",
+      "prediction": "Pressure around Man convicted of starting Palisades fire in Los Angeles is likely to intensify or spill over without intervention.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-06",
+      "falsification": "Signals tied to Man convicted of starting Palisades fire in Los Angeles fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-06T01:34:18.617552+00:00",
+      "evidence_used": [
+        "- BBC World: Luigi Mangione's lawyers ask for 25-year maximum prison sentence (https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Highway tunnel fire in China kills 26, state media reports (https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss)",
+        "- Al Jazeera: As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? (https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss)",
+        "- Al Jazeera: Man United fans block team bus, delaying Coventry match (https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss)",
+        "- Al Jazeera: Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence (https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss)"
+      ]
+    },
+    {
+      "id": "5ffcd8e8e85b35ca",
+      "created_at": "2026-11-22",
+      "root_cause": "FBI reportedly investigating apparent hack of its criminal database",
+      "prediction": "Momentum around FBI reportedly investigating apparent hack of its criminal database is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-06",
+      "falsification": "Signals tied to FBI reportedly investigating apparent hack of its criminal database fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-06T01:34:19.184911+00:00",
+      "evidence_used": [
+        "- BBC World: Greece tax site temporarily taken offline over cyber-attack (https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss)",
+        "- ABC Australia: NFL, Players Association investigating quarterback's blood clot (https://www.abc.net.au/news/2026-12-05/nfl-pa-investigating-eagles-quarterback-jalen-hurts-blood-clot/107465204)",
+        "- BBC World: Hezbollah says it is launching political movement to defend its existence (https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Cuba condemns plane dropping leaflets over 'violation' of its airspace (https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss)",
+        "- Al Jazeera: Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut (https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss)"
+      ]
+    }
+  ],
   "delta": {
     "is_first_run": false,
-    "new_convergent": [
-      "Young Africans increasingly keen to study and work in China, report shows"
-    ],
-    "new_contested": [
-      "New York City to ban fast e-bikes after fatal crashes"
-    ],
+    "new_convergent": [],
+    "new_contested": [],
     "removed_priorities": [
       {
-        "title": "Tech companies issue urgent call for advanced security over AI threat",
+        "title": "Five killed in explosion at Russian nuclear centre, officials say",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+        "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "China seeks to regulate relationships between humans and robots",
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Race to form new Israeli governing coalition hit by ultimatum",
+        "title": "Trump posthumously pardons jazz legend Billie Holiday",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Record-breaking El Niño pushes global temperatures to new heights",
+        "title": "Number of billionaires hits record high, banking giant says",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+        "title": "Young Africans increasingly keen to study and work in China, report shows",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+        "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Norway ousts Nobel Peace Prize chair in rare move",
+        "title": "Remains of another 21 infants found at former mother-and-baby home",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+        "title": "Wall Street to launch all-night share trading",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Nepal confirms thousands more deaths from August floods",
+        "title": "Second US judge blocks Trump's plan to build giant arch",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+        "title": "US Supreme Court will not stop Fort Hood attacker's execution",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+        "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+        "title": "Carney abandons 2030 climate target as his major projects bill advances",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Rubio warns Ukraine war risks spreading into other countries",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "Trump condemns decision to strip John Wayne's name from California airport",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+        "title": "New York City to ban fast e-bikes after fatal crashes",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       }
     ],
@@ -1670,13 +1697,17 @@
     "priority_score_changes": [],
     "mood_shift": "",
     "structural_shifts": [
-      "contested_priority: 0 → 1",
-      "niche_concern: 1 → 0"
+      "convergent_priority: 1 → 0",
+      "contested_priority: 1 → 0"
     ],
-    "continuing_priorities": [],
-    "new_stories": 20,
-    "carried_stories": 0,
+    "continuing_priorities": [
+      "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "She spent millions on her ex-husband and his family - then they brutally killed her"
+    ],
+    "new_stories": 18,
+    "carried_stories": 2,
     "total_stories": 20,
-    "summary": "1 new convergent priorities emerged: Young Africans increasingly keen to study and work in China, report shows · 1 new contested priorities emerged: New York City to ban fast e-bikes after fatal crashes · 20 priorities dropped: Tech companies issue urgent call for advanced security over AI threat (No longer in today's news feed — story left the RSS cycle); Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack (No longer in today's news feed — story left the RSS cycle); Ethiopia backs plans for Prime Minister Abiy to become president (No longer in today's news feed — story left the RSS cycle); China seeks to regulate relationships between humans and robots (No longer in today's news feed — story left the RSS cycle); Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv (No longer in today's news feed — story left the RSS cycle); 'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died' (No longer in today's news feed — story left the RSS cycle); Race to form new Israeli governing coalition hit by ultimatum (No longer in today's news feed — story left the RSS cycle); Record-breaking El Niño pushes global temperatures to new heights (No longer in today's news feed — story left the RSS cycle); Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding (No longer in today's news feed — story left the RSS cycle); Modi's bills to dramatically expand parliament cleared by lawmakers (No longer in today's news feed — story left the RSS cycle); Norway ousts Nobel Peace Prize chair in rare move (No longer in today's news feed — story left the RSS cycle); Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs (No longer in today's news feed — story left the RSS cycle); Nepal confirms thousands more deaths from August floods (No longer in today's news feed — story left the RSS cycle); Bolivian ex-army chief found guilty of armed uprising in 2024 (No longer in today's news feed — story left the RSS cycle); Botswana investigates deaths of over 40 elephants after water pump failure (No longer in today's news feed — story left the RSS cycle); Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments (No longer in today's news feed — story left the RSS cycle); Rubio warns Ukraine war risks spreading into other countries (No longer in today's news feed — story left the RSS cycle); Trump condemns decision to strip John Wayne's name from California airport (No longer in today's news feed — story left the RSS cycle); US considering new Arctic strategy that would push allies to ramp up security spending (No longer in today's news feed — story left the RSS cycle); Chile judge frees French athletes held after posing at off-bounds geoglyph (No longer in today's news feed — story left the RSS cycle) · Structural shifts: contested_priority: 0 → 1; niche_concern: 1 → 0 · Signal freshness: 20 new, 0 carried, 20 total"
+    "summary": "17 priorities dropped: Five killed in explosion at Russian nuclear centre, officials say (No longer in today's news feed — story left the RSS cycle); Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress (No longer in today's news feed — story left the RSS cycle); Russia's claims of Burnham-Macron call 'a new low', say UK and France (No longer in today's news feed — story left the RSS cycle); Nvidia shares tumble and US markets slide on ongoing AI concerns (No longer in today's news feed — story left the RSS cycle); Botswana Star diamond set for world tour before it is cut up and auctioned (No longer in today's news feed — story left the RSS cycle); Surprise 6,000 fall in US jobs in November ahead of Fed rate decision (No longer in today's news feed — story left the RSS cycle); Trump posthumously pardons jazz legend Billie Holiday (No longer in today's news feed — story left the RSS cycle); Number of billionaires hits record high, banking giant says (No longer in today's news feed — story left the RSS cycle); Young Africans increasingly keen to study and work in China, report shows (No longer in today's news feed — story left the RSS cycle); BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms (No longer in today's news feed — story left the RSS cycle); Remains of another 21 infants found at former mother-and-baby home (No longer in today's news feed — story left the RSS cycle); Wall Street to launch all-night share trading (No longer in today's news feed — story left the RSS cycle); Second US judge blocks Trump's plan to build giant arch (No longer in today's news feed — story left the RSS cycle); US Supreme Court will not stop Fort Hood attacker's execution (No longer in today's news feed — story left the RSS cycle); From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria (No longer in today's news feed — story left the RSS cycle); Carney abandons 2030 climate target as his major projects bill advances (No longer in today's news feed — story left the RSS cycle); New York City to ban fast e-bikes after fatal crashes (No longer in today's news feed — story left the RSS cycle) · Structural shifts: convergent_priority: 1 → 0; contested_priority: 1 → 0 · Signal freshness: 18 new, 2 carried, 20 total"
   }
 }
