@@ -1,49 +1,133 @@
 {
-  "report_date": "2026-12-07",
-  "generated_at": "2026-12-07T01:48:04.005441+00:00",
+  "report_date": "2026-12-08",
+  "generated_at": "2026-12-08T06:42:00.037040+00:00",
   "story_count": 20,
   "stories": [
     {
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "body": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "body": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 01:32:32 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 05:53:15 GMT"
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "body": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 03:23:34 GMT"
+    },
+    {
+      "title": "North Koreans told to use app to donate for warships",
+      "body": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 04:19:33 GMT"
+    },
+    {
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "body": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 13:10:26 GMT"
+    },
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "body": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 21:16:30 GMT"
+    },
+    {
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "body": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 17:08:23 GMT"
+    },
+    {
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "body": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 20:59:09 GMT"
+    },
+    {
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "body": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:28:46 GMT"
+    },
+    {
+      "title": "Former South African football star found murdered in Johannesburg",
+      "body": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 17:16:57 GMT"
+    },
+    {
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "body": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 14:50:45 GMT"
+    },
+    {
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "body": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 13:43:25 GMT"
+    },
+    {
+      "title": "One of last WW2 Navajo Code Talkers dies",
+      "body": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:16:10 GMT"
+    },
+    {
+      "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+      "body": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:52:38 GMT"
+    },
+    {
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "body": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 10:47:52 GMT"
     },
     {
       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
       "body": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 00:45:21 GMT"
+      "published": "Mon, 07 Dec 2026 10:49:32 GMT"
     },
     {
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "body": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "body": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 13:04:25 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:52:50 GMT"
     },
     {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "body": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "body": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 18:02:44 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:56:44 GMT"
     },
     {
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "body": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "body": "The threat has been contained but it will likely add more pressure to a struggling port network.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 16:45:33 GMT"
-    },
-    {
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "body": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 12:17:02 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 08:37:10 GMT"
     },
     {
       "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
@@ -53,95 +137,11 @@
       "published": "Sun, 06 Dec 2026 16:45:42 GMT"
     },
     {
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "body": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "body": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 17:18:09 GMT"
-    },
-    {
-      "title": "Gambian president wins third term in tight election",
-      "body": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 18:53:33 GMT"
-    },
-    {
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "body": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 17:18:08 GMT"
-    },
-    {
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "body": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 12:09:52 GMT"
-    },
-    {
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "body": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 14:08:35 GMT"
-    },
-    {
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "body": "Police identified the surfer as 22-year-old Phillip Davies.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 13:24:41 GMT"
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "body": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 03:21:21 GMT"
-    },
-    {
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "body": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 10:51:18 GMT"
-    },
-    {
-      "title": "'Cutting contact with my family was devastating, but I found peace'",
-      "body": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 08:58:29 GMT"
-    },
-    {
-      "title": "Runner hurt in Colombia crash improving, say team",
-      "body": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 19:42:03 GMT"
-    },
-    {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "body": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 20:46:13 GMT"
-    },
-    {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "body": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 21:48:29 GMT"
-    },
-    {
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "body": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 10:04:08 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:11:22 GMT"
     }
   ],
   "signals": [
@@ -149,64 +149,184 @@
       "number": 1,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "body": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "body": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 01:32:32 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 05:53:15 GMT"
     },
     {
       "number": 2,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "body": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 03:23:34 GMT"
+    },
+    {
+      "number": 3,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "North Koreans told to use app to donate for warships",
+      "body": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 04:19:33 GMT"
+    },
+    {
+      "number": 4,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "body": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 13:10:26 GMT"
+    },
+    {
+      "number": 5,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "body": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 21:16:30 GMT"
+    },
+    {
+      "number": 6,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "body": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 17:08:23 GMT"
+    },
+    {
+      "number": 7,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "body": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 20:59:09 GMT"
+    },
+    {
+      "number": 8,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "body": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:28:46 GMT"
+    },
+    {
+      "number": 9,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Former South African football star found murdered in Johannesburg",
+      "body": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 17:16:57 GMT"
+    },
+    {
+      "number": 10,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "body": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 14:50:45 GMT"
+    },
+    {
+      "number": 11,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "body": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 13:43:25 GMT"
+    },
+    {
+      "number": 12,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "One of last WW2 Navajo Code Talkers dies",
+      "body": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:16:10 GMT"
+    },
+    {
+      "number": 13,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+      "body": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:52:38 GMT"
+    },
+    {
+      "number": 14,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "body": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 10:47:52 GMT"
+    },
+    {
+      "number": 15,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
       "body": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
       "labels": [],
       "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 00:45:21 GMT"
+      "published": "Mon, 07 Dec 2026 10:49:32 GMT"
     },
     {
-      "number": 3,
+      "number": 16,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "body": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "body": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 13:04:25 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:52:50 GMT"
     },
     {
-      "number": 4,
+      "number": 17,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "body": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "body": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 18:02:44 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:56:44 GMT"
     },
     {
-      "number": 5,
+      "number": 18,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "body": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "body": "The threat has been contained but it will likely add more pressure to a struggling port network.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 16:45:33 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 08:37:10 GMT"
     },
     {
-      "number": 6,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "body": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 12:17:02 GMT"
-    },
-    {
-      "number": 7,
+      "number": 19,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
@@ -216,146 +336,494 @@
       "published": "Sun, 06 Dec 2026 16:45:42 GMT"
     },
     {
-      "number": 8,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "body": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 17:18:09 GMT"
-    },
-    {
-      "number": 9,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Gambian president wins third term in tight election",
-      "body": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 18:53:33 GMT"
-    },
-    {
-      "number": 10,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "body": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 17:18:08 GMT"
-    },
-    {
-      "number": 11,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "body": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 12:09:52 GMT"
-    },
-    {
-      "number": 12,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "body": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 14:08:35 GMT"
-    },
-    {
-      "number": 13,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "body": "Police identified the surfer as 22-year-old Phillip Davies.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 13:24:41 GMT"
-    },
-    {
-      "number": 14,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "body": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 03:21:21 GMT"
-    },
-    {
-      "number": 15,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "body": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 10:51:18 GMT"
-    },
-    {
-      "number": 16,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "'Cutting contact with my family was devastating, but I found peace'",
-      "body": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 08:58:29 GMT"
-    },
-    {
-      "number": 17,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Runner hurt in Colombia crash improving, say team",
-      "body": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 19:42:03 GMT"
-    },
-    {
-      "number": 18,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "body": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 20:46:13 GMT"
-    },
-    {
-      "number": 19,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "body": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 21:48:29 GMT"
-    },
-    {
       "number": 20,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "body": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "body": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 10:04:08 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:11:22 GMT"
     }
   ],
   "priorities": [
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "title": "Eisenkot says he's ready to form Israeli government",
+      "signal_id": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": 4.192534966499347,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.41946026308276024,
+      "contestedness": 0.20712716962346528,
+      "impact": 0.1375,
+      "top_clusters": {
+        "survival_focused": 0.7226915178442135,
+        "sovereignty_order_oriented": 0.6845388265596237
+      },
+      "bottom_clusters": {
+        "expression_oriented": 0.11914287911414112
+      },
+      "cluster_means": {
+        "survival_focused": 0.7226915178442135,
+        "stability_seeking": 0.5681594479222493,
+        "achievement_oriented": 0.5639075840775603,
+        "care_oriented": 0.3391992449568935,
+        "knowledge_oriented": 0.2054219579727105,
+        "governance_oriented": 0.356780414454095,
+        "sovereignty_order_oriented": 0.6845388265596237,
+        "expression_oriented": 0.11914287911414112,
+        "ecosystem_oriented": 0.21530049484335564
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.02847998582322648
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 0.23766357184801354,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.21011312810843089,
+      "contestedness": 0.028673682391575805,
+      "impact": 0.1375,
+      "top_clusters": {
+        "care_oriented": 0.42141981406614254,
+        "ecosystem_oriented": 0.24698251516217817
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.06172268907563026
+      },
+      "cluster_means": {
+        "survival_focused": 0.22537134102715653,
+        "stability_seeking": 0.1798182723449035,
+        "achievement_oriented": 0.06172268907563026,
+        "care_oriented": 0.42141981406614254,
+        "knowledge_oriented": 0.18338778869960828,
+        "governance_oriented": 0.2350668336032239,
+        "sovereignty_order_oriented": 0.13085574778538686,
+        "expression_oriented": 0.20639315121164808,
+        "ecosystem_oriented": 0.24698251516217817
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.003942631328841674
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "title": "North Koreans told to use app to donate for warships",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 0.5040467154340837,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.5555555555555556,
+      "central_tendency": 0.11965127503578087,
+      "contestedness": 0.04973655194512738,
+      "impact": 0.11249999999999999,
+      "top_clusters": {
+        "expression_oriented": 0.16658496732026143,
+        "knowledge_oriented": 0.13247782847890485
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.23111576347017956
+      },
+      "cluster_means": {
+        "survival_focused": -0.23111576347017956,
+        "stability_seeking": -0.07867094492961338,
+        "achievement_oriented": -0.036158434489636564,
+        "care_oriented": -0.03198665977361673,
+        "knowledge_oriented": 0.13247782847890485,
+        "governance_oriented": -0.019138856376222205,
+        "sovereignty_order_oriented": -0.19422743311582957,
+        "expression_oriented": 0.16658496732026143,
+        "ecosystem_oriented": 0.017749892171510653
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.00559536209382683
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.10416666666666669,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "governance_oriented": 0.1875,
+        "stability_seeking": 0.15000000000000002
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.07500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.07500000000000001,
+        "stability_seeking": 0.15000000000000002,
+        "achievement_oriented": 0.07500000000000001,
+        "care_oriented": 0.07500000000000001,
+        "knowledge_oriented": 0.11249999999999999,
+        "governance_oriented": 0.1875,
+        "sovereignty_order_oriented": 0.07500000000000001,
+        "expression_oriented": 0.11249999999999999,
+        "ecosystem_oriented": 0.07500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.032128568416815474,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.08861111111111114,
+      "contestedness": 0.027499999999999997,
+      "impact": 0.0825,
+      "top_clusters": {
+        "knowledge_oriented": 0.1375,
+        "expression_oriented": 0.1375
+      },
+      "bottom_clusters": {
+        "ecosystem_oriented": 0.05500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.05500000000000001,
+        "stability_seeking": 0.11000000000000001,
+        "achievement_oriented": 0.0825,
+        "care_oriented": 0.0825,
+        "knowledge_oriented": 0.1375,
+        "governance_oriented": 0.0825,
+        "sovereignty_order_oriented": 0.05500000000000001,
+        "expression_oriented": 0.1375,
+        "ecosystem_oriented": 0.05500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.00226875
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.12713678061876238,
+      "contestedness": 0.040516447672451786,
+      "impact": 0.0,
+      "top_clusters": {
+        "care_oriented": 0.28391981406614253,
+        "ecosystem_oriented": 0.19198251516217818
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0067226890756302525
+      },
+      "cluster_means": {
+        "survival_focused": 0.0878713410271565,
+        "stability_seeking": 0.09731827234490348,
+        "achievement_oriented": 0.0067226890756302525,
+        "care_oriented": 0.28391981406614253,
+        "knowledge_oriented": 0.1283877886996083,
+        "governance_oriented": 0.15256683360322387,
+        "sovereignty_order_oriented": 0.02085574778538683,
+        "expression_oriented": 0.15139315121164806,
+        "ecosystem_oriented": 0.19198251516217818
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.10416666666666669,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "governance_oriented": 0.1875,
+        "stability_seeking": 0.15000000000000002
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.07500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.07500000000000001,
+        "stability_seeking": 0.15000000000000002,
+        "achievement_oriented": 0.07500000000000001,
+        "care_oriented": 0.07500000000000001,
+        "knowledge_oriented": 0.11249999999999999,
+        "governance_oriented": 0.1875,
+        "sovereignty_order_oriented": 0.07500000000000001,
+        "expression_oriented": 0.11249999999999999,
+        "ecosystem_oriented": 0.07500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+      "title": "Former South African football star found murdered in Johannesburg",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 0.08976197576917316,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.10694444444444445,
+      "contestedness": 0.02750000000000001,
+      "impact": 0.11000000000000001,
+      "top_clusters": {
+        "ecosystem_oriented": 0.165,
+        "survival_focused": 0.1375
+      },
+      "bottom_clusters": {
+        "governance_oriented": 0.05500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.1375,
+        "stability_seeking": 0.0825,
+        "achievement_oriented": 0.0825,
+        "care_oriented": 0.0825,
+        "knowledge_oriented": 0.11000000000000001,
+        "governance_oriented": 0.05500000000000001,
+        "sovereignty_order_oriented": 0.11000000000000001,
+        "expression_oriented": 0.1375,
+        "ecosystem_oriented": 0.165
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0030250000000000016
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+      "title": "One of last WW2 Navajo Code Talkers dies",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.07638888888888891,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "governance_oriented": 0.1375,
+        "stability_seeking": 0.11000000000000001
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.05500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.05500000000000001,
+        "stability_seeking": 0.11000000000000001,
+        "achievement_oriented": 0.05500000000000001,
+        "care_oriented": 0.05500000000000001,
+        "knowledge_oriented": 0.0825,
+        "governance_oriented": 0.1375,
+        "sovereignty_order_oriented": 0.05500000000000001,
+        "expression_oriented": 0.0825,
+        "ecosystem_oriented": 0.05500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+      "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -391,7 +859,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": -0.3978002009747805,
       "category": "background_noise",
       "polarity": 1,
       "sign_agreement": 0.8055555555555556,
@@ -420,50 +888,86 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "signal_id": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": -0.032128568416815474,
       "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.08861111111111114,
+      "contestedness": 0.027499999999999997,
+      "impact": 0.0825,
       "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
+        "knowledge_oriented": 0.1375,
+        "expression_oriented": 0.1375
       },
       "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
+        "ecosystem_oriented": 0.05500000000000001
       },
       "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
+        "survival_focused": 0.05500000000000001,
+        "stability_seeking": 0.11000000000000001,
+        "achievement_oriented": 0.0825,
+        "care_oriented": 0.0825,
+        "knowledge_oriented": 0.1375,
+        "governance_oriented": 0.0825,
+        "sovereignty_order_oriented": 0.05500000000000001,
+        "expression_oriented": 0.1375,
+        "ecosystem_oriented": 0.05500000000000001
       },
       "priority_raw": 0.0,
-      "contest_raw": 0.0
+      "contest_raw": 0.00226875
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": 0.21165251995516124,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.08555555555555558,
+      "contestedness": 0.027499999999999997,
+      "impact": 0.1375,
+      "top_clusters": {
+        "survival_focused": 0.1375,
+        "care_oriented": 0.1375
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.05500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.1375,
+        "stability_seeking": 0.0825,
+        "achievement_oriented": 0.05500000000000001,
+        "care_oriented": 0.1375,
+        "knowledge_oriented": 0.05500000000000001,
+        "governance_oriented": 0.0825,
+        "sovereignty_order_oriented": 0.11000000000000001,
+        "expression_oriented": 0.05500000000000001,
+        "ecosystem_oriented": 0.05500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.00378125
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -487,78 +991,6 @@
         "sovereignty_order_oriented": 0.0,
         "expression_oriented": 0.0,
         "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
@@ -571,7 +1003,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": -0.3978002009747805,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -600,469 +1032,37 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "signal_id": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "title": "Gambian president wins third term in tight election",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 3.991956687441204,
+      "contest_score": -0.3978002009747805,
       "category": "background_noise",
       "polarity": -1,
-      "sign_agreement": 0.5833333333333334,
-      "central_tendency": 0.11441040440174054,
-      "contestedness": 0.09306899862619306,
-      "impact": 0.11000000000000001,
-      "top_clusters": {
-        "expression_oriented": 0.11658496732026144,
-        "ecosystem_oriented": 0.10774989217151064
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.16861576347017954
-      },
-      "cluster_means": {
-        "survival_focused": -0.16861576347017954,
-        "stability_seeking": -0.14617094492961336,
-        "achievement_oriented": -0.06615843448963654,
-        "care_oriented": -0.06198665977361671,
-        "knowledge_oriented": 0.05497782847890487,
-        "governance_oriented": -0.0766388563762222,
-        "sovereignty_order_oriented": -0.1592274331158296,
-        "expression_oriented": 0.11658496732026144,
-        "ecosystem_oriented": 0.10774989217151064
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.010237589848881238
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
+      "sign_agreement": 0.6666666666666666,
+      "central_tendency": 0.17196942243036786,
+      "contestedness": 0.1260470814351129,
       "impact": 0.0,
       "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
+        "expression_oriented": 0.1711730598346114,
+        "knowledge_oriented": 0.11687021803994281
       },
       "bottom_clusters": {
-        "achievement_oriented": 0.0
+        "survival_focused": -0.2769068385208895
       },
       "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.9722222222222222,
-      "central_tendency": 0.2915118210346118,
-      "contestedness": 0.11650767322882524,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.12497244383502393,
-        "knowledge_oriented": -0.14530500619764602
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.46360672900243816
-      },
-      "cluster_means": {
-        "survival_focused": -0.46360672900243816,
-        "stability_seeking": -0.38187699455746427,
-        "achievement_oriented": -0.20973586231898253,
-        "care_oriented": -0.36493881160973973,
-        "knowledge_oriented": -0.14530500619764602,
-        "governance_oriented": -0.3262435355478078,
-        "sovereignty_order_oriented": -0.40517067265766454,
-        "expression_oriented": -0.12497244383502393,
-        "ecosystem_oriented": -0.2017563335847391
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-      "title": "'Cutting contact with my family was devastating, but I found peace'",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.30611576347017955,
-        "sovereignty_order_oriented": 0.2692274331158296
-      },
-      "bottom_clusters": {
-        "expression_oriented": 0.020915032679738564
-      },
-      "cluster_means": {
-        "survival_focused": 0.30611576347017955,
-        "stability_seeking": 0.22867094492961337,
-        "achievement_oriented": 0.14865843448963656,
-        "care_oriented": 0.14448665977361672,
-        "knowledge_oriented": 0.05502217152109515,
-        "governance_oriented": 0.1316388563762222,
-        "sovereignty_order_oriented": 0.2692274331158296,
-        "expression_oriented": 0.020915032679738564,
-        "ecosystem_oriented": 0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-      "title": "Runner hurt in Colombia crash improving, say team",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 1.5379798206512545,
-      "category": "convergent_priority",
-      "polarity": 1,
-      "sign_agreement": 0.8888888888888888,
-      "central_tendency": 0.1889347723387562,
-      "contestedness": 0.05326006744268752,
-      "impact": 0.0825,
-      "top_clusters": {
-        "care_oriented": 0.29308213641422387,
-        "governance_oriented": 0.25105492576056765
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.021795177971002
-      },
-      "cluster_means": {
-        "survival_focused": 0.1897729127939219,
-        "stability_seeking": 0.22670677552034882,
-        "achievement_oriented": 0.021795177971002,
-        "care_oriented": 0.29308213641422387,
-        "knowledge_oriented": 0.11702666713175255,
-        "governance_oriented": 0.25105492576056765,
-        "sovereignty_order_oriented": 0.18448753262923656,
-        "expression_oriented": 0.13122746518654904,
-        "ecosystem_oriented": 0.15659506996027703
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0043939555640217206
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
+        "survival_focused": -0.2769068385208895,
+        "stability_seeking": -0.19300559756566163,
+        "achievement_oriented": -0.03776647694001642,
+        "care_oriented": -0.09778551158651416,
+        "knowledge_oriented": 0.11687021803994281,
+        "governance_oriented": -0.0987510402253415,
+        "sovereignty_order_oriented": -0.255400935028657,
+        "expression_oriented": 0.1711730598346114,
+        "ecosystem_oriented": 0.02826156984859873
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
@@ -1070,14 +1070,194 @@
   ],
   "selected_priorities": [
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "title": "Eisenkot says he's ready to form Israeli government",
+      "signal_id": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": 4.192534966499347,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.41946026308276024,
+      "contestedness": 0.20712716962346528,
+      "impact": 0.1375,
+      "top_clusters": {
+        "survival_focused": 0.7226915178442135,
+        "sovereignty_order_oriented": 0.6845388265596237
+      },
+      "bottom_clusters": {
+        "expression_oriented": 0.11914287911414112
+      },
+      "cluster_means": {
+        "survival_focused": 0.7226915178442135,
+        "stability_seeking": 0.5681594479222493,
+        "achievement_oriented": 0.5639075840775603,
+        "care_oriented": 0.3391992449568935,
+        "knowledge_oriented": 0.2054219579727105,
+        "governance_oriented": 0.356780414454095,
+        "sovereignty_order_oriented": 0.6845388265596237,
+        "expression_oriented": 0.11914287911414112,
+        "ecosystem_oriented": 0.21530049484335564
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.02847998582322648
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 0.23766357184801354,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.21011312810843089,
+      "contestedness": 0.028673682391575805,
+      "impact": 0.1375,
+      "top_clusters": {
+        "care_oriented": 0.42141981406614254,
+        "ecosystem_oriented": 0.24698251516217817
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.06172268907563026
+      },
+      "cluster_means": {
+        "survival_focused": 0.22537134102715653,
+        "stability_seeking": 0.1798182723449035,
+        "achievement_oriented": 0.06172268907563026,
+        "care_oriented": 0.42141981406614254,
+        "knowledge_oriented": 0.18338778869960828,
+        "governance_oriented": 0.2350668336032239,
+        "sovereignty_order_oriented": 0.13085574778538686,
+        "expression_oriented": 0.20639315121164808,
+        "ecosystem_oriented": 0.24698251516217817
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.003942631328841674
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "title": "North Koreans told to use app to donate for warships",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 0.5040467154340837,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.5555555555555556,
+      "central_tendency": 0.11965127503578087,
+      "contestedness": 0.04973655194512738,
+      "impact": 0.11249999999999999,
+      "top_clusters": {
+        "expression_oriented": 0.16658496732026143,
+        "knowledge_oriented": 0.13247782847890485
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.23111576347017956
+      },
+      "cluster_means": {
+        "survival_focused": -0.23111576347017956,
+        "stability_seeking": -0.07867094492961338,
+        "achievement_oriented": -0.036158434489636564,
+        "care_oriented": -0.03198665977361673,
+        "knowledge_oriented": 0.13247782847890485,
+        "governance_oriented": -0.019138856376222205,
+        "sovereignty_order_oriented": -0.19422743311582957,
+        "expression_oriented": 0.16658496732026143,
+        "ecosystem_oriented": 0.017749892171510653
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.00559536209382683
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.10416666666666669,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "governance_oriented": 0.1875,
+        "stability_seeking": 0.15000000000000002
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.07500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.07500000000000001,
+        "stability_seeking": 0.15000000000000002,
+        "achievement_oriented": 0.07500000000000001,
+        "care_oriented": 0.07500000000000001,
+        "knowledge_oriented": 0.11249999999999999,
+        "governance_oriented": 0.1875,
+        "sovereignty_order_oriented": 0.07500000000000001,
+        "expression_oriented": 0.11249999999999999,
+        "ecosystem_oriented": 0.07500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.032128568416815474,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.08861111111111114,
+      "contestedness": 0.027499999999999997,
+      "impact": 0.0825,
+      "top_clusters": {
+        "knowledge_oriented": 0.1375,
+        "expression_oriented": 0.1375
+      },
+      "bottom_clusters": {
+        "ecosystem_oriented": 0.05500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.05500000000000001,
+        "stability_seeking": 0.11000000000000001,
+        "achievement_oriented": 0.0825,
+        "care_oriented": 0.0825,
+        "knowledge_oriented": 0.1375,
+        "governance_oriented": 0.0825,
+        "sovereignty_order_oriented": 0.05500000000000001,
+        "expression_oriented": 0.1375,
+        "ecosystem_oriented": 0.05500000000000001
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.00226875
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.3978002009747805,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1106,86 +1286,86 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": -0.3978002009747805,
       "category": "background_noise",
       "polarity": 1,
       "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
+      "central_tendency": 0.12713678061876238,
+      "contestedness": 0.040516447672451786,
       "impact": 0.0,
       "top_clusters": {
-        "survival_focused": 0.30611576347017955,
-        "sovereignty_order_oriented": 0.2692274331158296
+        "care_oriented": 0.28391981406614253,
+        "ecosystem_oriented": 0.19198251516217818
       },
       "bottom_clusters": {
-        "expression_oriented": 0.020915032679738564
+        "achievement_oriented": 0.0067226890756302525
       },
       "cluster_means": {
-        "survival_focused": 0.30611576347017955,
-        "stability_seeking": 0.22867094492961337,
-        "achievement_oriented": 0.14865843448963656,
-        "care_oriented": 0.14448665977361672,
-        "knowledge_oriented": 0.05502217152109515,
-        "governance_oriented": 0.1316388563762222,
-        "sovereignty_order_oriented": 0.2692274331158296,
-        "expression_oriented": 0.020915032679738564,
-        "ecosystem_oriented": 0.057250107828489355
+        "survival_focused": 0.0878713410271565,
+        "stability_seeking": 0.09731827234490348,
+        "achievement_oriented": 0.0067226890756302525,
+        "care_oriented": 0.28391981406614253,
+        "knowledge_oriented": 0.1283877886996083,
+        "governance_oriented": 0.15256683360322387,
+        "sovereignty_order_oriented": 0.02085574778538683,
+        "expression_oriented": 0.15139315121164806,
+        "ecosystem_oriented": 0.19198251516217818
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": -0.3978002009747805,
       "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.10416666666666669,
+      "contestedness": 0.0,
       "impact": 0.0,
       "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
+        "governance_oriented": 0.1875,
+        "stability_seeking": 0.15000000000000002
       },
       "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
+        "achievement_oriented": 0.07500000000000001
       },
       "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
+        "survival_focused": 0.07500000000000001,
+        "stability_seeking": 0.15000000000000002,
+        "achievement_oriented": 0.07500000000000001,
+        "care_oriented": 0.07500000000000001,
+        "knowledge_oriented": 0.11249999999999999,
+        "governance_oriented": 0.1875,
+        "sovereignty_order_oriented": 0.07500000000000001,
+        "expression_oriented": 0.11249999999999999,
+        "ecosystem_oriented": 0.07500000000000001
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "signal_id": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+      "title": "Former South African football star found murdered in Johannesburg",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": -0.3978002009747805,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1214,86 +1394,14 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": -0.3978002009747805,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1320,114 +1428,6 @@
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "title": "Gambian president wins third term in tight election",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 3.991956687441204,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.5833333333333334,
-      "central_tendency": 0.11441040440174054,
-      "contestedness": 0.09306899862619306,
-      "impact": 0.11000000000000001,
-      "top_clusters": {
-        "expression_oriented": 0.11658496732026144,
-        "ecosystem_oriented": 0.10774989217151064
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.16861576347017954
-      },
-      "cluster_means": {
-        "survival_focused": -0.16861576347017954,
-        "stability_seeking": -0.14617094492961336,
-        "achievement_oriented": -0.06615843448963654,
-        "care_oriented": -0.06198665977361671,
-        "knowledge_oriented": 0.05497782847890487,
-        "governance_oriented": -0.0766388563762222,
-        "sovereignty_order_oriented": -0.1592274331158296,
-        "expression_oriented": 0.11658496732026144,
-        "ecosystem_oriented": 0.10774989217151064
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.010237589848881238
     }
   ],
   "mood": {
@@ -1438,214 +1438,237 @@
   },
   "root_causes": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
       "rank": 1,
-      "target": "Eisenkot says he's ready to form Israeli government",
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "name": "Eisenkot says he's ready to form Israeli government",
-      "root_cause": "Eisenkot says he's ready to form Israeli government",
-      "severity": "low",
-      "category": "background_noise",
+      "target": "Two years after Assad, optimism gives way to realism in Syria",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "name": "Two years after Assad, optimism gives way to realism in Syria",
+      "root_cause": "Two years after Assad, optimism gives way to realism in Syria",
+      "severity": "high",
+      "category": "convergent_priority",
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "contestedness": 0.0,
-      "mood": "→ flat",
-      "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
-      "signal_count": 1,
-      "signals": [
-        "Eisenkot says he's ready to form Israeli government"
-      ],
-      "timeline": "1-4 weeks",
-      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Eisenkot says he's ready to form Israeli government is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to Eisenkot says he's ready to form Israeli government fade or reverse without spillover."
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "rank": 2,
-      "target": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "name": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "root_cause": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "severity": "low",
-      "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "contestedness": 0.08723655194512736,
+      "contest_score": 4.192534966499347,
+      "contestedness": 0.20712716962346528,
       "mood": "↗ positive",
-      "rationale": "Classified as Background Noise with ↗ positive ensemble direction and strongest pull from survival_focused, sovereignty_order_oriented.",
+      "rationale": "Classified as Convergent Priority with ↗ positive ensemble direction and strongest pull from survival_focused, sovereignty_order_oriented.",
       "signal_count": 1,
       "signals": [
-        "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says"
+        "Two years after Assad, optimism gives way to realism in Syria"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Momentum around Fighter jet downed near Hormuz was 'friendly fire' incident, US military says is likely to compound if current conditions hold.",
-      "falsification": "Signals tied to Fighter jet downed near Hormuz was 'friendly fire' incident, US military says fade or reverse without spillover."
+      "prediction": "Momentum around Two years after Assad, optimism gives way to realism in Syria is likely to compound if current conditions hold.",
+      "falsification": "Signals tied to Two years after Assad, optimism gives way to realism in Syria fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "rank": 2,
+      "target": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "name": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "root_cause": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "severity": "high",
+      "category": "convergent_priority",
+      "priority_score": 0.0,
+      "contest_score": 0.23766357184801354,
+      "contestedness": 0.028673682391575805,
+      "mood": "↗ positive",
+      "rationale": "Classified as Convergent Priority with ↗ positive ensemble direction and strongest pull from care_oriented, ecosystem_oriented.",
+      "signal_count": 1,
+      "signals": [
+        "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down"
+      ],
+      "timeline": "1-4 weeks",
+      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
+      "prediction": "Momentum around Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down is likely to compound if current conditions hold.",
+      "falsification": "Signals tied to Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down fade or reverse without spillover."
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
       "rank": 3,
-      "target": "One year on from Bondi Beach shooting, Australia remembers",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "name": "One year on from Bondi Beach shooting, Australia remembers",
-      "root_cause": "One year on from Bondi Beach shooting, Australia remembers",
+      "target": "North Koreans told to use app to donate for warships",
+      "title": "North Koreans told to use app to donate for warships",
+      "name": "North Koreans told to use app to donate for warships",
+      "root_cause": "North Koreans told to use app to donate for warships",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "contestedness": 0.08723655194512736,
-      "mood": "↘ negative",
-      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
+      "contest_score": 0.5040467154340837,
+      "contestedness": 0.04973655194512738,
+      "mood": "↔ mixed",
+      "rationale": "Classified as Background Noise with ↔ mixed ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "One year on from Bondi Beach shooting, Australia remembers"
+        "North Koreans told to use app to donate for warships"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around One year on from Bondi Beach shooting, Australia remembers is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to One year on from Bondi Beach shooting, Australia remembers fade or reverse without spillover."
+      "prediction": "Pressure around North Koreans told to use app to donate for warships is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to North Koreans told to use app to donate for warships fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
       "rank": 4,
-      "target": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "name": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "root_cause": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "target": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "name": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "root_cause": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
+      "contest_score": -0.3978002009747805,
       "contestedness": 0.0,
-      "mood": "→ flat",
-      "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
+      "mood": "↗ positive",
+      "rationale": "Classified as Background Noise with ↗ positive ensemble direction and strongest pull from governance_oriented, stability_seeking.",
       "signal_count": 1,
       "signals": [
-        "Democratic Senate leader Chuck Schumer will not seek re-election in 2028"
+        "Eisenkot's plan could make him Israel's next PM - but it's a gamble"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028 is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to Democratic Senate leader Chuck Schumer will not seek re-election in 2028 fade or reverse without spillover."
+      "prediction": "Momentum around Eisenkot's plan could make him Israel's next PM - but it's a gamble is likely to compound if current conditions hold.",
+      "falsification": "Signals tied to Eisenkot's plan could make him Israel's next PM - but it's a gamble fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
       "rank": 5,
-      "target": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "name": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "root_cause": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "target": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "name": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "root_cause": "Nvidia shares fall further as Huang's affair delays financial filing",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.3072186948940254,
-      "contestedness": 0.08723655194512736,
-      "mood": "↘ negative",
-      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
+      "contest_score": -0.032128568416815474,
+      "contestedness": 0.027499999999999997,
+      "mood": "↗ positive",
+      "rationale": "Classified as Background Noise with ↗ positive ensemble direction and strongest pull from knowledge_oriented, expression_oriented.",
       "signal_count": 1,
       "signals": [
-        "New Yorkers march to honour immigrant chef killed in subway attack"
+        "Nvidia shares fall further as Huang's affair delays financial filing"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around New Yorkers march to honour immigrant chef killed in subway attack is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to New Yorkers march to honour immigrant chef killed in subway attack fade or reverse without spillover."
+      "prediction": "Momentum around Nvidia shares fall further as Huang's affair delays financial filing is likely to compound if current conditions hold.",
+      "falsification": "Signals tied to Nvidia shares fall further as Huang's affair delays financial filing fade or reverse without spillover."
     }
   ],
-  "predictions": [],
-  "narrative": "Today reads as cautious 🟡: the ensemble sees Eisenkot says he's ready to form Israeli government as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
+  "predictions": [
+    {
+      "root_cause": "Two years after Assad, optimism gives way to realism in Syria",
+      "prediction": "Momentum around Two years after Assad, optimism gives way to realism in Syria is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "falsification": "Signals tied to Two years after Assad, optimism gives way to realism in Syria fade or reverse without downstream spillover.",
+      "severity": "high"
+    },
+    {
+      "root_cause": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "prediction": "Momentum around Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "falsification": "Signals tied to Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down fade or reverse without downstream spillover.",
+      "severity": "high"
+    }
+  ],
+  "narrative": "Today reads as cautious 🟡: the ensemble sees Two years after Assad, optimism gives way to realism in Syria as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
   "noise_filtered": [
-    "Eisenkot says he's ready to form Israeli government",
+    "North Koreans told to use app to donate for warships",
+    "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+    "Nvidia shares fall further as Huang's affair delays financial filing",
+    "Belgian murderer swaps clothes with daughter to escape prison",
+    "White House uses $300m in settlement funds for Trump's DC projects",
+    "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+    "Former South African football star found murdered in Johannesburg",
+    "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+    "New stained-glass windows unveiled in Notre-Dame Cathedral",
+    "One of last WW2 Navajo Code Talkers dies",
+    "Germany's 'White Tiger' online predator sentenced to over nine years",
+    "OpenAI boss says US government wants closer ties with AI firms over security risks",
     "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-    "One year on from Bondi Beach shooting, Australia remembers",
-    "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-    "New Yorkers march to honour immigrant chef killed in subway attack",
-    "Hamas military chief killed in overnight Gaza strike",
+    "Nigeria declared free of Ebola after 42-day monitoring period",
+    "New 23-hour-a-day Wall Street trading kicks off",
+    "South Africa's ports face fresh disruption after cyber threat",
     "Iran says women can ride motorcycles - but only if they wear a hijab",
-    "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-    "Gambian president wins third term in tight election",
-    "Dozens killed in attacks in Nigerian plateau, local group says",
-    "Chicago Med star Marlyne Barrett dies aged 48",
-    "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-    "Surfer dies in shark attack in eastern Australia",
-    "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-    "'Cutting contact with my family was devastating, but I found peace'",
-    "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-    "US military executes Fort Hood attacker by firing squad",
-    "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?"
+    "Pakistan accuses India's spy agency of masterminding copper mine attack"
   ],
   "matured_predictions": [],
   "delta": {
     "is_first_run": false,
     "new_convergent": [
-      "Runner hurt in Colombia crash improving, say team"
+      "Two years after Assad, optimism gives way to realism in Syria",
+      "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down"
     ],
     "new_contested": [],
     "removed_priorities": [
       {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "title": "Eisenkot says he's ready to form Israeli government",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Hezbollah says it is launching political movement to defend its existence",
+        "title": "One year on from Bondi Beach shooting, Australia remembers",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Trump renames California forest after film star John Wayne",
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Greece tax site temporarily taken offline over cyber-attack",
+        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Highway tunnel fire in China kills 26, state media reports",
+        "title": "Hamas military chief killed in overnight Gaza strike",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+        "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "title": "Gambian president wins third term in tight election",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+        "title": "Dozens killed in attacks in Nigerian plateau, local group says",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Watch: What we know about attack on Pakistan mine",
+        "title": "Chicago Med star Marlyne Barrett dies aged 48",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Meet the face behind a viral AI chatbot",
+        "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "What we know about deadly accident at Russian nuclear centre",
+        "title": "Surfer dies in shark attack in eastern Australia",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Why are Cubans scavenging for goods on a beach?",
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+        "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+        "title": "'Cutting contact with my family was devastating, but I found peace'",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+        "title": "Runner hurt in Colombia crash improving, say team",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+        "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+        "reason": "No longer in today's news feed — story left the RSS cycle"
+      },
+      {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "reason": "No longer in today's news feed — story left the RSS cycle"
+      },
+      {
+        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       }
     ],
@@ -1653,17 +1676,15 @@
     "priority_score_changes": [],
     "mood_shift": "",
     "structural_shifts": [
-      "convergent_priority: 0 → 1"
+      "convergent_priority: 1 → 2"
     ],
     "continuing_priorities": [
-      "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "US military executes Fort Hood attacker by firing squad",
-      "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?"
+      "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "Iran says women can ride motorcycles - but only if they wear a hijab"
     ],
-    "new_stories": 16,
-    "carried_stories": 4,
+    "new_stories": 18,
+    "carried_stories": 2,
     "total_stories": 20,
-    "summary": "1 new convergent priorities emerged: Runner hurt in Colombia crash improving, say team · 16 priorities dropped: Pilot rescued after US fighter jet downed in Strait of Hormuz (No longer in today's news feed — story left the RSS cycle); Hezbollah says it is launching political movement to defend its existence (No longer in today's news feed — story left the RSS cycle); Trump renames California forest after film star John Wayne (No longer in today's news feed — story left the RSS cycle); Greece tax site temporarily taken offline over cyber-attack (No longer in today's news feed — story left the RSS cycle); Highway tunnel fire in China kills 26, state media reports (No longer in today's news feed — story left the RSS cycle); Cuba condemns plane dropping leaflets over 'violation' of its airspace (No longer in today's news feed — story left the RSS cycle); Ex-Trump adviser John Bolton jailed for mishandling classified material (No longer in today's news feed — story left the RSS cycle); Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony (No longer in today's news feed — story left the RSS cycle); Watch: What we know about attack on Pakistan mine (No longer in today's news feed — story left the RSS cycle); Meet the face behind a viral AI chatbot (No longer in today's news feed — story left the RSS cycle); What we know about deadly accident at Russian nuclear centre (No longer in today's news feed — story left the RSS cycle); Why are Cubans scavenging for goods on a beach? (No longer in today's news feed — story left the RSS cycle); The air in our city is now so toxic, we limit our three-year-old's time outside (No longer in today's news feed — story left the RSS cycle); 'There's no way to prepare': The Americans who have witnessed firing squad executions (No longer in today's news feed — story left the RSS cycle); She spent millions on her ex-husband and his family - then they brutally killed her (No longer in today's news feed — story left the RSS cycle); New questions raised by BBC investigation into couple's limoncello poisoning deaths (No longer in today's news feed — story left the RSS cycle) · Structural shifts: convergent_priority: 0 → 1 · Signal freshness: 16 new, 4 carried, 20 total"
+    "summary": "2 new convergent priorities emerged: Two years after Assad, optimism gives way to realism in Syria, Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down · 18 priorities dropped: Eisenkot says he's ready to form Israeli government (No longer in today's news feed — story left the RSS cycle); One year on from Bondi Beach shooting, Australia remembers (No longer in today's news feed — story left the RSS cycle); Democratic Senate leader Chuck Schumer will not seek re-election in 2028 (No longer in today's news feed — story left the RSS cycle); New Yorkers march to honour immigrant chef killed in subway attack (No longer in today's news feed — story left the RSS cycle); Hamas military chief killed in overnight Gaza strike (No longer in today's news feed — story left the RSS cycle); French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival (No longer in today's news feed — story left the RSS cycle); Gambian president wins third term in tight election (No longer in today's news feed — story left the RSS cycle); Dozens killed in attacks in Nigerian plateau, local group says (No longer in today's news feed — story left the RSS cycle); Chicago Med star Marlyne Barrett dies aged 48 (No longer in today's news feed — story left the RSS cycle); Violence in DR Congo is worsening Ebola outbreak, warns WHO chief (No longer in today's news feed — story left the RSS cycle); Surfer dies in shark attack in eastern Australia (No longer in today's news feed — story left the RSS cycle); Three foreigners among eight killed in militant attack on Pakistan mine (No longer in today's news feed — story left the RSS cycle); Crowds gather on Bondi Beach to mark anniversary of mass shooting (No longer in today's news feed — story left the RSS cycle); 'Cutting contact with my family was devastating, but I found peace' (No longer in today's news feed — story left the RSS cycle); Runner hurt in Colombia crash improving, say team (No longer in today's news feed — story left the RSS cycle); Luigi Mangione's lawyers ask for 25-year maximum prison sentence (No longer in today's news feed — story left the RSS cycle); US military executes Fort Hood attacker by firing squad (No longer in today's news feed — story left the RSS cycle); From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz? (No longer in today's news feed — story left the RSS cycle) · Structural shifts: convergent_priority: 1 → 2 · Signal freshness: 18 new, 2 carried, 20 total"
   }
 }
