@@ -131,6 +131,32 @@
       "validated_at": null
     },
     {
+      "id": "43564f2597287c51",
+      "created_at": "2026-12-08",
+      "root_cause": "Two years after Assad, optimism gives way to realism in Syria",
+      "prediction": "Momentum around Two years after Assad, optimism gives way to realism in Syria is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-22",
+      "falsification": "Signals tied to Two years after Assad, optimism gives way to realism in Syria fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
+      "id": "1523c710cf9422c8",
+      "created_at": "2026-12-08",
+      "root_cause": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "prediction": "Momentum around Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-22",
+      "falsification": "Signals tied to Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
       "id": "16b64f899e79f406",
       "created_at": "2026-12-04",
       "root_cause": "Record-breaking El Niño pushes global temperatures to new heights",
@@ -2711,5 +2737,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-07T01:48:04.003865+00:00"
+  "last_updated": "2026-12-08T06:42:00.035455+00:00"
 }
