@@ -131,6 +131,19 @@
       "validated_at": null
     },
     {
+      "id": "d9c5702433c9f756",
+      "created_at": "2026-12-09",
+      "root_cause": "Two years after Assad, optimism gives way to realism in Syria",
+      "prediction": "Momentum around Two years after Assad, optimism gives way to realism in Syria is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-23",
+      "falsification": "Signals tied to Two years after Assad, optimism gives way to realism in Syria fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
       "id": "43564f2597287c51",
       "created_at": "2026-12-08",
       "root_cause": "Two years after Assad, optimism gives way to realism in Syria",
@@ -217,9 +230,16 @@
       "maturity_date": "2026-12-09",
       "falsification": "Signals tied to DR Congo says military aircraft missing as rebels claim to shoot down plane fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-09T04:38:10.181296+00:00",
+      "evidence_used": [
+        "- Al Jazeera: Brazilian crime boss expelled by Bolivia after hospital shootout (https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss)",
+        "- Al Jazeera: US says Iran’s economic collapse in ‘acceleration phase’ (https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss)",
+        "- ABC Australia: West Coast Eagles veteran out for 2027, stands down as co-captain (https://www.abc.net.au/news/2026-12-07/liam-duggan-out-for-2027-afl-stands-down-as-eagles-co-captain/107469916)",
+        "- BBC World: World on borrowed time with AI safety, Microsoft warns (https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Batman and Daredevil comic book author Frank Miller dies at 69 (https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)"
+      ]
     },
     {
       "id": "727628ec93fa141c",
@@ -2737,5 +2757,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-08T06:42:00.035455+00:00"
+  "last_updated": "2026-12-09T04:38:09.541483+00:00"
 }
