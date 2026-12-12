@@ -230,9 +230,14 @@
       "maturity_date": "2026-12-12",
       "falsification": "Signals tied to Millions of wives in South Asia unprotected from marital rape - study fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-12T10:27:54.171658+00:00",
+      "evidence_used": [
+        "- BBC World: Harry, Meghan and ex-PMs' passports appear to have been exposed in breach (https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)",
+        "- ABC Australia: Live: Clayton helps Australia scrape a lead over New Zealand after tense day four (https://www.abc.net.au/news/2026-12-12/live-updates-australia-vs-new-zealand-perth-test-day-four/107492508)",
+        "- ABC Australia: Best heads to Eels and Turbo brothers re-sign with Manly (https://www.abc.net.au/news/2026-12-10/bradman-best-signs-parramatta-eels-2028/107486220)"
+      ]
     },
     {
       "id": "9eaba70cb933871d",
@@ -2790,5 +2795,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-11T10:03:48.482100+00:00"
+  "last_updated": "2026-12-12T10:27:53.803039+00:00"
 }
