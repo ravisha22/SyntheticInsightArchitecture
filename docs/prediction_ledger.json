@@ -157,6 +157,45 @@
       "validated_at": null
     },
     {
+      "id": "a92793fefd95e75e",
+      "created_at": "2026-12-14",
+      "root_cause": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "prediction": "Pressure around Serbia explosion death toll rises to 14 as thousands still displaced is likely to intensify or spill over without intervention.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-28",
+      "falsification": "Signals tied to Serbia explosion death toll rises to 14 as thousands still displaced fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
+      "id": "9ae61a77c7135c27",
+      "created_at": "2026-12-14",
+      "root_cause": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "prediction": "Momentum around The hunt for missing flight MH370 is back on - but will finding it solve the mystery? is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-28",
+      "falsification": "Signals tied to The hunt for missing flight MH370 is back on - but will finding it solve the mystery? fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
+      "id": "8beaa4e3dede80ab",
+      "created_at": "2026-12-14",
+      "root_cause": "Burnham will call out Putin if he joins G20 via video",
+      "prediction": "Momentum around Burnham will call out Putin if he joins G20 via video is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-28",
+      "falsification": "Signals tied to Burnham will call out Putin if he joins G20 via video fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
       "id": "d9c5702433c9f756",
       "created_at": "2026-12-09",
       "root_cause": "Two years after Assad, optimism gives way to realism in Syria",
@@ -217,9 +256,16 @@
       "maturity_date": "2026-12-14",
       "falsification": "Signals tied to Israeli leadership rivals discuss differences but no more talks planned, reports say fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-14T08:57:09.870985+00:00",
+      "evidence_used": [
+        "- Al Jazeera: Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week (https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss)",
+        "- BBC World: Trump to host new Israeli PM in Florida next week (https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss)",
+        "- Al Jazeera: Israeli teens confronted after spitting at Armenian monastery (https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss)",
+        "- ABC Australia: Spinner Rocchiccioli's Test summer ends in injury heartbreak (https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548)",
+        "- ABC Australia: Australia and New Zealand emerge from Perth bruised but unbeaten (https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302)"
+      ]
     },
     {
       "id": "89652a4329481683",
@@ -2795,5 +2841,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-13T08:26:05.930084+00:00"
+  "last_updated": "2026-12-14T08:57:09.406996+00:00"
 }
