@@ -157,6 +157,19 @@
       "validated_at": null
     },
     {
+      "id": "4191fca4c83e4723",
+      "created_at": "2026-12-16",
+      "root_cause": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "prediction": "Momentum around Europe votes for programme to send astronauts to space without Nasa or SpaceX is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2026-12-30",
+      "falsification": "Signals tied to Europe votes for programme to send astronauts to space without Nasa or SpaceX fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
       "id": "a92793fefd95e75e",
       "created_at": "2026-12-14",
       "root_cause": "Serbia explosion death toll rises to 14 as thousands still displaced",
@@ -2841,5 +2854,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-15T14:56:22.653489+00:00"
+  "last_updated": "2026-12-16T09:09:21.754547+00:00"
 }
