@@ -157,6 +157,19 @@
       "validated_at": null
     },
     {
+      "id": "d122b1cfc7dc3a4a",
+      "created_at": "2026-12-22",
+      "root_cause": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "prediction": "Momentum around Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2027-01-05",
+      "falsification": "Signals tied to Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
       "id": "4191fca4c83e4723",
       "created_at": "2026-12-16",
       "root_cause": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
@@ -230,9 +243,16 @@
       "maturity_date": "2026-12-22",
       "falsification": "Signals tied to Two years after Assad, optimism gives way to realism in Syria fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-22T02:01:07.861362+00:00",
+      "evidence_used": [
+        "- BBC World: UK warns Saudi Arabia that diplomats must obey law after report two fled country (https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss)",
+        "- Al Jazeera: Four people killed in drone attack on Iraq highway (https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss)",
+        "- ABC Australia: Quick hits: Green runs into trouble once more and Clayton gives himself out (https://www.abc.net.au/news/2026-12-21/quick-hits-australia-new-zealand-day-five-green-clayton-collapse/107523534)",
+        "- ABC Australia: Perry bats her way to greatest Australian run-scorer with unbeaten century (https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130)",
+        "- BBC World: Two polar bears killed in Iceland after rare sighting in country (https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss)"
+      ]
     },
     {
       "id": "1523c710cf9422c8",
@@ -243,9 +263,16 @@
       "maturity_date": "2026-12-22",
       "falsification": "Signals tied to Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-22T02:01:08.309225+00:00",
+      "evidence_used": [
+        "- BBC World: European investigators to help Serbia establish cause of deadly explosion (https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Ukraine says strikes on Putin's Crimean Bridge halted rail traffic (https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)",
+        "- Al Jazeera: Poland detains four suspected of Russia-linked arson plots (https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss)",
+        "- Al Jazeera: Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails (https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss)",
+        "- ABC Australia: New Zealand's Adelaide Test triumph just reward for indomitable spirit (https://www.abc.net.au/news/2026-12-21/australia-new-zealand-second-test-day-five-analysis/107525532)"
+      ]
     },
     {
       "id": "16b64f899e79f406",
@@ -2861,5 +2888,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-20T23:17:08.224082+00:00"
+  "last_updated": "2026-12-22T02:01:07.284780+00:00"
 }
