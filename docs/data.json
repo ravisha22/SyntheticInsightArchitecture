@@ -1,14 +1,105 @@
 {
-  "report_date": "2026-12-23",
-  "generated_at": "2026-12-23T00:16:37.060798+00:00",
+  "report_date": "2026-12-24",
+  "generated_at": "2026-12-24T00:06:27.783439+00:00",
   "story_count": 20,
   "stories": [
     {
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "body": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "body": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 18:43:15 GMT"
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "body": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 23:54:02 GMT"
+    },
+    {
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "body": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 23:35:36 GMT"
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "body": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 16:02:19 GMT"
+    },
+    {
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "body": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 16:56:28 GMT"
+    },
+    {
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "body": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 12:36:17 GMT"
+    },
+    {
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "body": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 08:03:46 GMT"
+    },
+    {
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "body": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 16:54:36 GMT"
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "body": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 15:26:37 GMT"
+    },
+    {
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "body": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 11:09:01 GMT"
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "body": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 23:41:27 GMT"
+      "published": "Wed, 23 Dec 2026 10:54:54 GMT"
+    },
+    {
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "body": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 10:18:51 GMT"
+    },
+    {
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "body": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 01:18:57 GMT"
+    },
+    {
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "body": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 08:04:26 GMT"
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
@@ -18,39 +109,18 @@
       "published": "Tue, 22 Dec 2026 20:13:34 GMT"
     },
     {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "body": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "body": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 20:04:03 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 00:23:56 GMT"
     },
     {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "body": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "body": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 21:32:03 GMT"
-    },
-    {
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "body": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 17:58:06 GMT"
-    },
-    {
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "body": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 14:38:28 GMT"
-    },
-    {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "body": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:57:35 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 03:03:02 GMT"
     },
     {
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -67,81 +137,11 @@
       "published": "Tue, 22 Dec 2026 16:41:08 GMT"
     },
     {
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "body": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "body": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 17:11:51 GMT"
-    },
-    {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "body": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:47:13 GMT"
-    },
-    {
-      "title": "India bans foreigners from joining anti-government protests",
-      "body": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 07:46:08 GMT"
-    },
-    {
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "body": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 18:05:19 GMT"
-    },
-    {
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "body": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 09:11:43 GMT"
-    },
-    {
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "body": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 11:56:42 GMT"
-    },
-    {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "body": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 17:38:10 GMT"
-    },
-    {
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "body": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 17:38:19 GMT"
-    },
-    {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "body": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 02:55:57 GMT"
-    },
-    {
-      "title": "Inside the fight to stop Ebola spreading in DR Congo",
-      "body": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 07:35:32 GMT"
-    },
-    {
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "body": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 22:13:31 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 20:04:03 GMT"
     }
   ],
   "signals": [
@@ -149,14 +149,144 @@
       "number": 1,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "body": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "body": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 23:41:27 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 18:43:15 GMT"
     },
     {
       "number": 2,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "body": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 23:54:02 GMT"
+    },
+    {
+      "number": 3,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "body": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 23:35:36 GMT"
+    },
+    {
+      "number": 4,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "body": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 16:02:19 GMT"
+    },
+    {
+      "number": 5,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "body": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 16:56:28 GMT"
+    },
+    {
+      "number": 6,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "body": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 12:36:17 GMT"
+    },
+    {
+      "number": 7,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "body": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 08:03:46 GMT"
+    },
+    {
+      "number": 8,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "body": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 16:54:36 GMT"
+    },
+    {
+      "number": 9,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "body": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 15:26:37 GMT"
+    },
+    {
+      "number": 10,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "body": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 11:09:01 GMT"
+    },
+    {
+      "number": 11,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "body": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 10:54:54 GMT"
+    },
+    {
+      "number": 12,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "body": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 10:18:51 GMT"
+    },
+    {
+      "number": 13,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "body": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 01:18:57 GMT"
+    },
+    {
+      "number": 14,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "body": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 08:04:26 GMT"
+    },
+    {
+      "number": 15,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "SpaceX makes historic double catch of Starship rocket",
@@ -166,57 +296,27 @@
       "published": "Tue, 22 Dec 2026 20:13:34 GMT"
     },
     {
-      "number": 3,
+      "number": 16,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "body": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "body": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 20:04:03 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 00:23:56 GMT"
     },
     {
-      "number": 4,
+      "number": 17,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "body": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "body": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 21:32:03 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 03:03:02 GMT"
     },
     {
-      "number": 5,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "body": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 17:58:06 GMT"
-    },
-    {
-      "number": 6,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "body": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 14:38:28 GMT"
-    },
-    {
-      "number": 7,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "body": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:57:35 GMT"
-    },
-    {
-      "number": 8,
+      "number": 18,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -226,7 +326,7 @@
       "published": "Tue, 22 Dec 2026 22:17:03 GMT"
     },
     {
-      "number": 9,
+      "number": 19,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
@@ -236,126 +336,98 @@
       "published": "Tue, 22 Dec 2026 16:41:08 GMT"
     },
     {
-      "number": 10,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "body": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 17:11:51 GMT"
-    },
-    {
-      "number": 11,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "body": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 12:47:13 GMT"
-    },
-    {
-      "number": 12,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "India bans foreigners from joining anti-government protests",
-      "body": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 07:46:08 GMT"
-    },
-    {
-      "number": 13,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "body": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 18:05:19 GMT"
-    },
-    {
-      "number": 14,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "body": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 09:11:43 GMT"
-    },
-    {
-      "number": 15,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "body": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 11:56:42 GMT"
-    },
-    {
-      "number": 16,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "body": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 17:38:10 GMT"
-    },
-    {
-      "number": 17,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "body": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 17:38:19 GMT"
-    },
-    {
-      "number": 18,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "body": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 02:55:57 GMT"
-    },
-    {
-      "number": 19,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Inside the fight to stop Ebola spreading in DR Congo",
-      "body": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 07:35:32 GMT"
-    },
-    {
       "number": 20,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "body": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "body": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 22:13:31 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 20:04:03 GMT"
     }
   ],
   "priorities": [
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": 4.358898943540674,
+      "contest_score": 2.4406117368108213,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.22083333333333338,
+      "contestedness": 0.03750000000000003,
+      "impact": 0.1875,
+      "top_clusters": {
+        "governance_oriented": 0.3,
+        "survival_focused": 0.2625
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.15000000000000002
+      },
+      "cluster_means": {
+        "survival_focused": 0.2625,
+        "stability_seeking": 0.2625,
+        "achievement_oriented": 0.15000000000000002,
+        "care_oriented": 0.2625,
+        "knowledge_oriented": 0.1875,
+        "governance_oriented": 0.3,
+        "sovereignty_order_oriented": 0.22500000000000003,
+        "expression_oriented": 0.1875,
+        "ecosystem_oriented": 0.15000000000000002
+      },
+      "priority_raw": 0.031054687500000004,
+      "contest_raw": 0.007031250000000006
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.09079902694562808,
+      "contestedness": 0.05234193116707642,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.012549019607843138,
+        "knowledge_oriented": -0.03301330291265709
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.18366945808210774
+      },
+      "cluster_means": {
+        "survival_focused": -0.18366945808210774,
+        "stability_seeking": -0.137202566957768,
+        "achievement_oriented": -0.08919506069378193,
+        "care_oriented": -0.08669199586417004,
+        "knowledge_oriented": -0.03301330291265709,
+        "governance_oriented": -0.07898331382573331,
+        "sovereignty_order_oriented": -0.16153645986949777,
+        "expression_oriented": -0.012549019607843138,
+        "ecosystem_oriented": -0.03435006469709361
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -384,554 +456,194 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "title": "SpaceX makes historic double catch of Starship rocket",
+      "signal_id": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.21256325892803138,
+      "contestedness": 0.058096131624891634,
+      "impact": 0.0,
+      "top_clusters": {
+        "knowledge_oriented": -0.14230116038645868,
+        "expression_oriented": -0.14610209891127307
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.2642850735878038,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.22101169858124647,
+        "knowledge_oriented": -0.14230116038645868,
+        "governance_oriented": -0.2067545661145282,
+        "sovereignty_order_oriented": -0.27530511543765634,
+        "expression_oriented": -0.14610209891127307,
+        "ecosystem_oriented": -0.20253541937349961
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "category": "background_noise",
       "polarity": 1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.2647376820114403,
+      "contestedness": 0.08596441894567347,
       "impact": 0.0,
       "top_clusters": {
-        "survival_focused": 0.30611576347017955,
-        "sovereignty_order_oriented": 0.2692274331158296
+        "care_oriented": 0.5043719659022655,
+        "governance_oriented": 0.3471715127748094
       },
       "bottom_clusters": {
-        "expression_oriented": 0.020915032679738564
+        "achievement_oriented": 0.06780011690497624
       },
       "cluster_means": {
-        "survival_focused": 0.30611576347017955,
-        "stability_seeking": 0.22867094492961337,
-        "achievement_oriented": 0.14865843448963656,
-        "care_oriented": 0.14448665977361672,
-        "knowledge_oriented": 0.05502217152109515,
-        "governance_oriented": 0.1316388563762222,
-        "sovereignty_order_oriented": 0.2692274331158296,
-        "expression_oriented": 0.020915032679738564,
-        "ecosystem_oriented": 0.057250107828489355
+        "survival_focused": 0.2453623065594151,
+        "stability_seeking": 0.25052432197275437,
+        "achievement_oriented": 0.06780011690497624,
+        "care_oriented": 0.5043719659022655,
+        "knowledge_oriented": 0.21867062337615917,
+        "governance_oriented": 0.3471715127748094,
+        "sovereignty_order_oriented": 0.15679898732722175,
+        "expression_oriented": 0.2554505623669334,
+        "ecosystem_oriented": 0.33648874091842784
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "title": "What we know about Ukraine's new ballistic missile",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.0756658557880234,
-      "contestedness": 0.04361827597256368,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.010457516339869282,
-        "knowledge_oriented": -0.027511085760547574
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.15305788173508977
-      },
-      "cluster_means": {
-        "survival_focused": -0.15305788173508977,
-        "stability_seeking": -0.11433547246480669,
-        "achievement_oriented": -0.07432921724481828,
-        "care_oriented": -0.07224332988680836,
-        "knowledge_oriented": -0.027511085760547574,
-        "governance_oriented": -0.0658194281881111,
-        "sovereignty_order_oriented": -0.1346137165579148,
-        "expression_oriented": -0.010457516339869282,
-        "ecosystem_oriented": -0.028625053914244677
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
+      "priority_score": -0.22941573387056177,
+      "contest_score": 1.8537951187045703,
+      "category": "convergent_priority",
       "polarity": 1,
       "sign_agreement": 1.0,
-      "central_tendency": 0.3199203762372121,
-      "contestedness": 0.03195728199160186,
-      "impact": 0.0,
+      "central_tendency": 0.23994282268715786,
+      "contestedness": 0.06857162709387815,
+      "impact": 0.0825,
       "top_clusters": {
-        "knowledge_oriented": 0.37295111677135073,
-        "achievement_oriented": 0.36744668347990284
+        "survival_focused": 0.36111576347017954,
+        "stability_seeking": 0.3386709449296134
       },
       "bottom_clusters": {
-        "care_oriented": 0.23723414726483144
+        "ecosystem_oriented": 0.11225010782848938
       },
       "cluster_means": {
-        "survival_focused": 0.2810058964047699,
-        "stability_seeking": 0.29738097871462443,
-        "achievement_oriented": 0.36744668347990284,
-        "care_oriented": 0.23723414726483144,
-        "knowledge_oriented": 0.37295111677135073,
-        "governance_oriented": 0.3465721580112924,
-        "sovereignty_order_oriented": 0.3328960452175762,
-        "expression_oriented": 0.3293382607062263,
-        "ecosystem_oriented": 0.31445809956433474
+        "survival_focused": 0.36111576347017954,
+        "stability_seeking": 0.3386709449296134,
+        "achievement_oriented": 0.23115843448963658,
+        "care_oriented": 0.22698665977361673,
+        "knowledge_oriented": 0.19252217152109516,
+        "governance_oriented": 0.21413885637622218,
+        "sovereignty_order_oriented": 0.3242274331158296,
+        "expression_oriented": 0.15841503267973858,
+        "ecosystem_oriented": 0.11225010782848938
       },
       "priority_raw": 0.0,
-      "contest_raw": 0.0
+      "contest_raw": 0.005657159235244948
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "title": "India bans foreigners from joining anti-government protests",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
+      "polarity": 1,
       "sign_agreement": 0.75,
-      "central_tendency": 0.08323298169126934,
-      "contestedness": 0.032874650099930014,
+      "central_tendency": 0.027744327230423117,
+      "contestedness": 0.01095821669997667,
       "impact": 0.0,
       "top_clusters": {
-        "sovereignty_order_oriented": -0.01382649808717254,
-        "survival_focused": -0.02920892494929006
+        "expression_oriented": 0.06402936417144998,
+        "knowledge_oriented": 0.05729746318701265
       },
       "bottom_clusters": {
-        "expression_oriented": -0.19208809251434994
+        "sovereignty_order_oriented": 0.004608832695724181
       },
       "cluster_means": {
-        "survival_focused": -0.02920892494929006,
-        "stability_seeking": -0.035665347363951765,
-        "achievement_oriented": -0.11089195754962013,
-        "care_oriented": -0.046701148187102554,
-        "knowledge_oriented": -0.17189238956103794,
-        "governance_oriented": -0.0328878161508807,
-        "sovereignty_order_oriented": -0.01382649808717254,
-        "expression_oriented": -0.19208809251434994,
-        "ecosystem_oriented": -0.08551167767708809
+        "survival_focused": 0.00973630831643002,
+        "stability_seeking": 0.011888449121317257,
+        "achievement_oriented": 0.03696398584987338,
+        "care_oriented": 0.015567049395700852,
+        "knowledge_oriented": 0.05729746318701265,
+        "governance_oriented": 0.0109626053836269,
+        "sovereignty_order_oriented": 0.004608832695724181,
+        "expression_oriented": 0.06402936417144998,
+        "ecosystem_oriented": 0.02850389255902936
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.23118436180276833,
-      "contestedness": 0.03742173121143205,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.3353246884194696,
-        "sovereignty_order_oriented": 0.28305393120300215
-      },
-      "bottom_clusters": {
-        "ecosystem_oriented": 0.14276178550557744
-      },
-      "cluster_means": {
-        "survival_focused": 0.3353246884194696,
-        "stability_seeking": 0.26433629229356514,
-        "achievement_oriented": 0.25955039203925667,
-        "care_oriented": 0.19118780796071927,
-        "knowledge_oriented": 0.2269145610821331,
-        "governance_oriented": 0.1645266725271029,
-        "sovereignty_order_oriented": 0.28305393120300215,
-        "expression_oriented": 0.21300312519408854,
-        "ecosystem_oriented": 0.14276178550557744
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 4.358898943540673,
+      "priority_score": -0.22941573387056177,
+      "contest_score": 1.5425151459180797,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.6111111111111112,
@@ -960,50 +672,14 @@
       "contest_raw": 0.004928265535473008
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "title": "US passes bill to ban prediction market bets on death and war",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.23118436180276833,
-      "contestedness": 0.03742173121143205,
-      "impact": 0.0,
-      "top_clusters": {
-        "ecosystem_oriented": -0.14276178550557744,
-        "governance_oriented": -0.1645266725271029
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.3353246884194696
-      },
-      "cluster_means": {
-        "survival_focused": -0.3353246884194696,
-        "stability_seeking": -0.26433629229356514,
-        "achievement_oriented": -0.25955039203925667,
-        "care_oriented": -0.19118780796071927,
-        "knowledge_oriented": -0.2269145610821331,
-        "governance_oriented": -0.1645266725271029,
-        "sovereignty_order_oriented": -0.28305393120300215,
-        "expression_oriented": -0.21300312519408854,
-        "ecosystem_oriented": -0.14276178550557744
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-      "title": "Inside the fight to stop Ebola spreading in DR Congo",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.8055555555555556,
@@ -1032,52 +708,14 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    }
-  ],
-  "selected_priorities": [
-    {
       "signal_id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1106,14 +744,122 @@
       "contest_raw": 0.0
     },
     {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.21256325892803138,
+      "contestedness": 0.058096131624891634,
+      "impact": 0.0,
+      "top_clusters": {
+        "knowledge_oriented": -0.14230116038645868,
+        "expression_oriented": -0.14610209891127307
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.2642850735878038,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.22101169858124647,
+        "knowledge_oriented": -0.14230116038645868,
+        "governance_oriented": -0.2067545661145282,
+        "sovereignty_order_oriented": -0.27530511543765634,
+        "expression_oriented": -0.14610209891127307,
+        "ecosystem_oriented": -0.20253541937349961
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.75,
+      "central_tendency": 0.08323298169126934,
+      "contestedness": 0.032874650099930014,
+      "impact": 0.0,
+      "top_clusters": {
+        "sovereignty_order_oriented": -0.01382649808717254,
+        "survival_focused": -0.02920892494929006
+      },
+      "bottom_clusters": {
+        "expression_oriented": -0.19208809251434994
+      },
+      "cluster_means": {
+        "survival_focused": -0.02920892494929006,
+        "stability_seeking": -0.035665347363951765,
+        "achievement_oriented": -0.11089195754962013,
+        "care_oriented": -0.046701148187102554,
+        "knowledge_oriented": -0.17189238956103794,
+        "governance_oriented": -0.0328878161508807,
+        "sovereignty_order_oriented": -0.01382649808717254,
+        "expression_oriented": -0.19208809251434994,
+        "ecosystem_oriented": -0.08551167767708809
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": 1.5425151459180797,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.6111111111111112,
+      "central_tendency": 0.11981515650138913,
+      "contestedness": 0.059736551945127364,
+      "impact": 0.0825,
+      "top_clusters": {
+        "expression_oriented": 0.11658496732026144,
+        "knowledge_oriented": 0.08247782847890486
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.2511157634701796
+      },
+      "cluster_means": {
+        "survival_focused": -0.2511157634701796,
+        "stability_seeking": -0.11867094492961339,
+        "achievement_oriented": -0.06615843448963654,
+        "care_oriented": -0.06198665977361671,
+        "knowledge_oriented": 0.08247782847890486,
+        "governance_oriented": -0.04913885637622219,
+        "sovereignty_order_oriented": -0.2142274331158296,
+        "expression_oriented": 0.11658496732026144,
+        "ecosystem_oriented": -0.0022501078284893512
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.004928265535473008
+    },
+    {
       "signal_id": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
       "title": "SpaceX makes historic double catch of Starship rocket",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "category": "background_noise",
       "polarity": 1,
       "sign_agreement": 0.8055555555555556,
@@ -1142,184 +888,76 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "title": "What we know about Ukraine's new ballistic missile",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
       "impact": 0.0,
       "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
       },
       "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
+        "achievement_oriented": 0.0
       },
       "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": 1.0526728482285352,
       "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.0756658557880234,
-      "contestedness": 0.04361827597256368,
-      "impact": 0.0,
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.08555555555555558,
+      "contestedness": 0.027499999999999997,
+      "impact": 0.1375,
       "top_clusters": {
-        "expression_oriented": -0.010457516339869282,
-        "knowledge_oriented": -0.027511085760547574
+        "survival_focused": 0.1375,
+        "care_oriented": 0.1375
       },
       "bottom_clusters": {
-        "survival_focused": -0.15305788173508977
+        "achievement_oriented": 0.05500000000000001
       },
       "cluster_means": {
-        "survival_focused": -0.15305788173508977,
-        "stability_seeking": -0.11433547246480669,
-        "achievement_oriented": -0.07432921724481828,
-        "care_oriented": -0.07224332988680836,
-        "knowledge_oriented": -0.027511085760547574,
-        "governance_oriented": -0.0658194281881111,
-        "sovereignty_order_oriented": -0.1346137165579148,
-        "expression_oriented": -0.010457516339869282,
-        "ecosystem_oriented": -0.028625053914244677
+        "survival_focused": 0.1375,
+        "stability_seeking": 0.0825,
+        "achievement_oriented": 0.05500000000000001,
+        "care_oriented": 0.1375,
+        "knowledge_oriented": 0.05500000000000001,
+        "governance_oriented": 0.0825,
+        "sovereignty_order_oriented": 0.11000000000000001,
+        "expression_oriented": 0.05500000000000001,
+        "ecosystem_oriented": 0.05500000000000001
       },
       "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
+      "contest_raw": 0.00378125
     },
     {
       "signal_id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
@@ -1328,8 +966,8 @@
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1364,8 +1002,8 @@
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "category": "background_noise",
       "polarity": 1,
       "sign_agreement": 1.0,
@@ -1394,14 +1032,376 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "signal_id": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "title": "What we know about Ukraine's new ballistic missile",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    }
+  ],
+  "selected_priorities": [
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 4.358898943540674,
+      "contest_score": 2.4406117368108213,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.22083333333333338,
+      "contestedness": 0.03750000000000003,
+      "impact": 0.1875,
+      "top_clusters": {
+        "governance_oriented": 0.3,
+        "survival_focused": 0.2625
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.15000000000000002
+      },
+      "cluster_means": {
+        "survival_focused": 0.2625,
+        "stability_seeking": 0.2625,
+        "achievement_oriented": 0.15000000000000002,
+        "care_oriented": 0.2625,
+        "knowledge_oriented": 0.1875,
+        "governance_oriented": 0.3,
+        "sovereignty_order_oriented": 0.22500000000000003,
+        "expression_oriented": 0.1875,
+        "ecosystem_oriented": 0.15000000000000002
+      },
+      "priority_raw": 0.031054687500000004,
+      "contest_raw": 0.007031250000000006
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.09079902694562808,
+      "contestedness": 0.05234193116707642,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.012549019607843138,
+        "knowledge_oriented": -0.03301330291265709
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.18366945808210774
+      },
+      "cluster_means": {
+        "survival_focused": -0.18366945808210774,
+        "stability_seeking": -0.137202566957768,
+        "achievement_oriented": -0.08919506069378193,
+        "care_oriented": -0.08669199586417004,
+        "knowledge_oriented": -0.03301330291265709,
+        "governance_oriented": -0.07898331382573331,
+        "sovereignty_order_oriented": -0.16153645986949777,
+        "expression_oriented": -0.012549019607843138,
+        "ecosystem_oriented": -0.03435006469709361
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.21256325892803138,
+      "contestedness": 0.058096131624891634,
+      "impact": 0.0,
+      "top_clusters": {
+        "knowledge_oriented": -0.14230116038645868,
+        "expression_oriented": -0.14610209891127307
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.2642850735878038,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.22101169858124647,
+        "knowledge_oriented": -0.14230116038645868,
+        "governance_oriented": -0.2067545661145282,
+        "sovereignty_order_oriented": -0.27530511543765634,
+        "expression_oriented": -0.14610209891127307,
+        "ecosystem_oriented": -0.20253541937349961
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.2647376820114403,
+      "contestedness": 0.08596441894567347,
+      "impact": 0.0,
+      "top_clusters": {
+        "care_oriented": 0.5043719659022655,
+        "governance_oriented": 0.3471715127748094
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.06780011690497624
+      },
+      "cluster_means": {
+        "survival_focused": 0.2453623065594151,
+        "stability_seeking": 0.25052432197275437,
+        "achievement_oriented": 0.06780011690497624,
+        "care_oriented": 0.5043719659022655,
+        "knowledge_oriented": 0.21867062337615917,
+        "governance_oriented": 0.3471715127748094,
+        "sovereignty_order_oriented": 0.15679898732722175,
+        "expression_oriented": 0.2554505623669334,
+        "ecosystem_oriented": 0.33648874091842784
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": 1.8537951187045703,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.23994282268715786,
+      "contestedness": 0.06857162709387815,
+      "impact": 0.0825,
+      "top_clusters": {
+        "survival_focused": 0.36111576347017954,
+        "stability_seeking": 0.3386709449296134
+      },
+      "bottom_clusters": {
+        "ecosystem_oriented": 0.11225010782848938
+      },
+      "cluster_means": {
+        "survival_focused": 0.36111576347017954,
+        "stability_seeking": 0.3386709449296134,
+        "achievement_oriented": 0.23115843448963658,
+        "care_oriented": 0.22698665977361673,
+        "knowledge_oriented": 0.19252217152109516,
+        "governance_oriented": 0.21413885637622218,
+        "sovereignty_order_oriented": 0.3242274331158296,
+        "expression_oriented": 0.15841503267973858,
+        "ecosystem_oriented": 0.11225010782848938
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.005657159235244948
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.75,
+      "central_tendency": 0.027744327230423117,
+      "contestedness": 0.01095821669997667,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": 0.06402936417144998,
+        "knowledge_oriented": 0.05729746318701265
+      },
+      "bottom_clusters": {
+        "sovereignty_order_oriented": 0.004608832695724181
+      },
+      "cluster_means": {
+        "survival_focused": 0.00973630831643002,
+        "stability_seeking": 0.011888449121317257,
+        "achievement_oriented": 0.03696398584987338,
+        "care_oriented": 0.015567049395700852,
+        "knowledge_oriented": 0.05729746318701265,
+        "governance_oriented": 0.0109626053836269,
+        "sovereignty_order_oriented": 0.004608832695724181,
+        "expression_oriented": 0.06402936417144998,
+        "ecosystem_oriented": 0.02850389255902936
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": 1.5425151459180797,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.6111111111111112,
+      "central_tendency": 0.11981515650138913,
+      "contestedness": 0.059736551945127364,
+      "impact": 0.0825,
+      "top_clusters": {
+        "expression_oriented": 0.11658496732026144,
+        "knowledge_oriented": 0.08247782847890486
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.2511157634701796
+      },
+      "cluster_means": {
+        "survival_focused": -0.2511157634701796,
+        "stability_seeking": -0.11867094492961339,
+        "achievement_oriented": -0.06615843448963654,
+        "care_oriented": -0.06198665977361671,
+        "knowledge_oriented": 0.08247782847890486,
+        "governance_oriented": -0.04913885637622219,
+        "sovereignty_order_oriented": -0.2142274331158296,
+        "expression_oriented": 0.11658496732026144,
+        "ecosystem_oriented": -0.0022501078284893512
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.004928265535473008
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.8055555555555556,
@@ -1431,253 +1431,232 @@
     }
   ],
   "mood": {
-    "score": 0.0,
+    "score": 3.282699858662142e-05,
     "label": "cautious",
     "contested_share": 0.0,
     "emoji": "🟡"
   },
   "root_causes": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "rank": 1,
-      "target": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "name": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "root_cause": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "target": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "name": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "root_cause": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "severity": "high",
+      "category": "convergent_priority",
+      "priority_score": 4.358898943540674,
+      "contest_score": 2.4406117368108213,
+      "contestedness": 0.03750000000000003,
+      "mood": "↗ positive",
+      "rationale": "Classified as Convergent Priority with ↗ positive ensemble direction and strongest pull from governance_oriented, survival_focused.",
+      "signal_count": 1,
+      "signals": [
+        "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
+      ],
+      "timeline": "1-4 weeks",
+      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
+      "prediction": "Momentum around No immediate plan for further military action in Iran, says Trump after Eisenkot meeting is likely to compound if current conditions hold.",
+      "falsification": "Signals tied to No immediate plan for further military action in Iran, says Trump after Eisenkot meeting fade or reverse without spillover."
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "rank": 2,
+      "target": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "name": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "root_cause": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "severity": "low",
       "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "contestedness": 0.05234193116707642,
+      "mood": "↘ negative",
+      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
+      "signal_count": 1,
+      "signals": [
+        "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches"
+      ],
+      "timeline": "1-4 weeks",
+      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
+      "prediction": "Pressure around Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches fade or reverse without spillover."
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "rank": 3,
+      "target": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "name": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "root_cause": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "severity": "low",
+      "category": "background_noise",
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "contestedness": 0.0,
       "mood": "→ flat",
       "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
       "signal_count": 1,
       "signals": [
-        "Trump confirms deal to sell historic building near White House to his library foundation"
+        "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Trump confirms deal to sell historic building near White House to his library foundation is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to Trump confirms deal to sell historic building near White House to his library foundation fade or reverse without spillover."
+      "prediction": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use is likely to remain unstable until clearer directional evidence appears.",
+      "falsification": "Signals tied to Musk's SpaceX says it restricted Starlink in Ukraine over drone use fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "rank": 2,
-      "target": "SpaceX makes historic double catch of Starship rocket",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "name": "SpaceX makes historic double catch of Starship rocket",
-      "root_cause": "SpaceX makes historic double catch of Starship rocket",
-      "severity": "low",
-      "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "contestedness": 0.08723655194512736,
-      "mood": "↗ positive",
-      "rationale": "Classified as Background Noise with ↗ positive ensemble direction and strongest pull from survival_focused, sovereignty_order_oriented.",
-      "signal_count": 1,
-      "signals": [
-        "SpaceX makes historic double catch of Starship rocket"
-      ],
-      "timeline": "1-4 weeks",
-      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Momentum around SpaceX makes historic double catch of Starship rocket is likely to compound if current conditions hold.",
-      "falsification": "Signals tied to SpaceX makes historic double catch of Starship rocket fade or reverse without spillover."
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "rank": 3,
-      "target": "What we know about Ukraine's new ballistic missile",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "name": "What we know about Ukraine's new ballistic missile",
-      "root_cause": "What we know about Ukraine's new ballistic missile",
-      "severity": "low",
-      "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "contestedness": 0.08723655194512736,
-      "mood": "↘ negative",
-      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
-      "signal_count": 1,
-      "signals": [
-        "What we know about Ukraine's new ballistic missile"
-      ],
-      "timeline": "1-4 weeks",
-      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around What we know about Ukraine's new ballistic missile is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to What we know about Ukraine's new ballistic missile fade or reverse without spillover."
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
       "rank": 4,
-      "target": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "name": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "root_cause": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "target": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "name": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "root_cause": "Severe weather sweeps across US on busiest travel day before Christmas",
       "severity": "low",
       "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
-      "contestedness": 0.04361827597256368,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
+      "contestedness": 0.058096131624891634,
       "mood": "↘ negative",
-      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
+      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from knowledge_oriented, expression_oriented.",
       "signal_count": 1,
       "signals": [
-        "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire"
+        "Severe weather sweeps across US on busiest travel day before Christmas"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire fade or reverse without spillover."
+      "prediction": "Pressure around Severe weather sweeps across US on busiest travel day before Christmas is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Severe weather sweeps across US on busiest travel day before Christmas fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "rank": 5,
-      "target": "Six members of Maradona's medical team guilty of contributing to his death",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "name": "Six members of Maradona's medical team guilty of contributing to his death",
-      "root_cause": "Six members of Maradona's medical team guilty of contributing to his death",
+      "target": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "name": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "root_cause": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "severity": "low",
       "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": -0.2294157338705617,
+      "priority_score": -0.22941573387056177,
+      "contest_score": -0.5621406663720058,
       "contestedness": 0.08723655194512736,
       "mood": "↘ negative",
       "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "Six members of Maradona's medical team guilty of contributing to his death"
+        "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around Six members of Maradona's medical team guilty of contributing to his death is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to Six members of Maradona's medical team guilty of contributing to his death fade or reverse without spillover."
+      "prediction": "Pressure around Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96 is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96 fade or reverse without spillover."
     }
   ],
-  "predictions": [],
-  "narrative": "Today reads as cautious 🟡: the ensemble sees Trump confirms deal to sell historic building near White House to his library foundation as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
+  "predictions": [
+    {
+      "root_cause": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "prediction": "Momentum around No immediate plan for further military action in Iran, says Trump after Eisenkot meeting is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "falsification": "Signals tied to No immediate plan for further military action in Iran, says Trump after Eisenkot meeting fade or reverse without downstream spillover.",
+      "severity": "high"
+    },
+    {
+      "root_cause": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "prediction": "Momentum around Anthropic's internal AI agents could cheat safety controls, report says is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "falsification": "Signals tied to Anthropic's internal AI agents could cheat safety controls, report says fade or reverse without downstream spillover.",
+      "severity": "high"
+    }
+  ],
+  "narrative": "Today reads as cautious 🟡: the ensemble sees No immediate plan for further military action in Iran, says Trump after Eisenkot meeting as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
   "noise_filtered": [
-    "Trump confirms deal to sell historic building near White House to his library foundation",
+    "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "Severe weather sweeps across US on busiest travel day before Christmas",
+    "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+    "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "Kenya declares itself free of Ebola after 42 days with no new cases",
+    "Trump confirms deal to sell historic property near White House to his library foundation",
+    "Dozens killed in second deadly mudslide in Peru in a week",
+    "India-Bangladesh tensions simmer as Hasina signals bid to return",
+    "UK renews calls for release of Jimmy Lai following reports he is in hospital",
     "SpaceX makes historic double catch of Starship rocket",
-    "What we know about Ukraine's new ballistic missile",
-    "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "Six members of Maradona's medical team guilty of contributing to his death",
-    "China and EU criticise US move to restrict AI chip exports",
-    "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+    "Somalia's national airline is back, but for how long can it stay airborne?",
+    "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
     "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
     "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-    "Houthis and Yemen government trade blame after strike kills 17",
-    "Iran blames US for deadly drone strike in Iraq",
-    "India bans foreigners from joining anti-government protests",
-    "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-    "Singapore jails man who punched passenger for reclining seat on flight",
-    "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-    "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-    "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "US passes bill to ban prediction market bets on death and war",
-    "Inside the fight to stop Ebola spreading in DR Congo",
-    "SpaceX successfully catches booster after Starship rocket launch"
+    "What we know about Ukraine's new ballistic missile"
   ],
-  "matured_predictions": [
-    {
-      "id": "d9c5702433c9f756",
-      "created_at": "2026-12-09",
-      "root_cause": "Two years after Assad, optimism gives way to realism in Syria",
-      "prediction": "Momentum around Two years after Assad, optimism gives way to realism in Syria is likely to compound if current conditions hold.",
-      "timeline": "1-2 weeks",
-      "maturity_date": "2026-12-23",
-      "falsification": "Signals tied to Two years after Assad, optimism gives way to realism in Syria fade or reverse without downstream spillover.",
-      "severity": "high",
-      "status": "validated",
-      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
-      "validated_at": "2026-12-23T00:16:37.058876+00:00",
-      "evidence_used": [
-        "- ABC Australia: Quick hits: Green runs into trouble once more and Clayton gives himself out (https://www.abc.net.au/news/2026-12-21/quick-hits-australia-new-zealand-day-five-green-clayton-collapse/107523534)",
-        "- ABC Australia: Perry bats her way to greatest Australian run-scorer with unbeaten century (https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130)",
-        "- BBC World: Emotional testimony and an apology: Inside Luigi Mangione’s sentencing (https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss)",
-        "- BBC World: 'I outgrew Canada': Some Africans are moving back home - but it's not always easy (https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss)",
-        "- Al Jazeera: At least 23 killed after a landslide in Peru sweeps vehicles into a river (https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss)"
-      ]
-    }
-  ],
+  "matured_predictions": [],
   "delta": {
     "is_first_run": false,
-    "new_convergent": [],
+    "new_convergent": [
+      "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "Anthropic's internal AI agents could cheat safety controls, report says"
+    ],
     "new_contested": [],
     "removed_priorities": [
       {
-        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "title": "Six members of Maradona's medical team guilty of contributing to his death",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "title": "China and EU criticise US move to restrict AI chip exports",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Two polar bears killed in Iceland after rare sighting in country",
+        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+        "title": "Houthis and Yemen government trade blame after strike kills 17",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Greenland's PM says plan made in case he was seized by US",
+        "title": "Iran blames US for deadly drone strike in Iraq",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Why Canada is asking citizens to keep cash on hand",
+        "title": "India bans foreigners from joining anti-government protests",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "European investigators to help Serbia establish cause of deadly explosion",
+        "title": "Singapore jails man who punched passenger for reclining seat on flight",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Four Seasons singer Frankie Valli dies aged 92",
+        "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+        "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+        "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+        "title": "US passes bill to ban prediction market bets on death and war",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+        "title": "Inside the fight to stop Ebola spreading in DR Congo",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+        "title": "SpaceX successfully catches booster after Starship rocket launch",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       }
     ],
@@ -1685,15 +1664,18 @@
     "priority_score_changes": [],
     "mood_shift": "",
     "structural_shifts": [
-      "convergent_priority: 1 → 0",
-      "niche_concern: 1 → 0"
+      "convergent_priority: 0 → 2"
     ],
     "continuing_priorities": [
-      "China and EU criticise US move to restrict AI chip exports"
+      "Trump confirms deal to sell historic property near White House to his library foundation",
+      "SpaceX makes historic double catch of Starship rocket",
+      "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "What we know about Ukraine's new ballistic missile"
     ],
-    "new_stories": 20,
-    "carried_stories": 0,
+    "new_stories": 16,
+    "carried_stories": 4,
     "total_stories": 20,
-    "summary": "19 priorities dropped: Ukrainians in 'tormented city' see life upended by Russian strikes (No longer in today's news feed — story left the RSS cycle); Large mosaic unearthed at school where Aristotle taught Alexander the Great (No longer in today's news feed — story left the RSS cycle); Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace (No longer in today's news feed — story left the RSS cycle); Two polar bears killed in Iceland after rare sighting in country (No longer in today's news feed — story left the RSS cycle); Drug-carrying drones leave India's Punjab gripped by fear and addiction (No longer in today's news feed — story left the RSS cycle); Greenland's PM says plan made in case he was seized by US (No longer in today's news feed — story left the RSS cycle); Why Canada is asking citizens to keep cash on hand (No longer in today's news feed — story left the RSS cycle); OpenAI shuts down AI model after it created virtual world for 'wedding' (No longer in today's news feed — story left the RSS cycle); European investigators to help Serbia establish cause of deadly explosion (No longer in today's news feed — story left the RSS cycle); Four Seasons singer Frankie Valli dies aged 92 (No longer in today's news feed — story left the RSS cycle); Ukraine says strikes on Putin's Crimean Bridge halted rail traffic (No longer in today's news feed — story left the RSS cycle); Aliens and Terminator actor Lance Henriksen dies at 86 (No longer in today's news feed — story left the RSS cycle); 'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge (No longer in today's news feed — story left the RSS cycle); Five children among 19 dead after flash flood engulfs Ecuadorean coastal town (No longer in today's news feed — story left the RSS cycle); One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027 (No longer in today's news feed — story left the RSS cycle); Twelve killed after lorry hits bus on highway in UAE's Sharjah (No longer in today's news feed — story left the RSS cycle); Thousands without power in northwest US as winter storm threatens Christmas travel (No longer in today's news feed — story left the RSS cycle); Tens of thousands of Hezbollah supporters stage mass protest in central Beirut (No longer in today's news feed — story left the RSS cycle); Equatorial Guinea president's son freed after repaying money for plane sale (No longer in today's news feed — story left the RSS cycle) · Structural shifts: convergent_priority: 1 → 0; niche_concern: 1 → 0 · Signal freshness: 20 new, 0 carried, 20 total"
+    "summary": "2 new convergent priorities emerged: No immediate plan for further military action in Iran, says Trump after Eisenkot meeting, Anthropic's internal AI agents could cheat safety controls, report says · 15 priorities dropped: Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire (No longer in today's news feed — story left the RSS cycle); Six members of Maradona's medical team guilty of contributing to his death (No longer in today's news feed — story left the RSS cycle); China and EU criticise US move to restrict AI chip exports (No longer in today's news feed — story left the RSS cycle); Serbia blast death toll rises to 20 as Russia continues to deny involvement (No longer in today's news feed — story left the RSS cycle); Houthis and Yemen government trade blame after strike kills 17 (No longer in today's news feed — story left the RSS cycle); Iran blames US for deadly drone strike in Iraq (No longer in today's news feed — story left the RSS cycle); India bans foreigners from joining anti-government protests (No longer in today's news feed — story left the RSS cycle); Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill (No longer in today's news feed — story left the RSS cycle); Singapore jails man who punched passenger for reclining seat on flight (No longer in today's news feed — story left the RSS cycle); US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims (No longer in today's news feed — story left the RSS cycle); Nigeria shuts border crossings after influx of Arabs expelled from Niger (No longer in today's news feed — story left the RSS cycle); Beirut port blast judge issues new arrest warrants for former senior officials (No longer in today's news feed — story left the RSS cycle); US passes bill to ban prediction market bets on death and war (No longer in today's news feed — story left the RSS cycle); Inside the fight to stop Ebola spreading in DR Congo (No longer in today's news feed — story left the RSS cycle); SpaceX successfully catches booster after Starship rocket launch (No longer in today's news feed — story left the RSS cycle) · Structural shifts: convergent_priority: 0 → 2 · Signal freshness: 16 new, 4 carried, 20 total"
   }
 }
