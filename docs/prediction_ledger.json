@@ -157,6 +157,19 @@
       "validated_at": null
     },
     {
+      "id": "6efa7f3d654289c2",
+      "created_at": "2026-12-25",
+      "root_cause": "Demand for cash jumps in Canada after cyber-attack warning",
+      "prediction": "Pressure around Demand for cash jumps in Canada after cyber-attack warning is likely to intensify or spill over without intervention.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2027-01-08",
+      "falsification": "Signals tied to Demand for cash jumps in Canada after cyber-attack warning fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
       "id": "6e5822aec7bb4544",
       "created_at": "2026-12-24",
       "root_cause": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -2921,5 +2934,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-24T00:06:27.781998+00:00"
+  "last_updated": "2026-12-25T00:00:11.702728+00:00"
 }
