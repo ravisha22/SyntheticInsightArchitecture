@@ -1,49 +1,112 @@
 {
-  "report_date": "2026-12-26",
-  "generated_at": "2026-12-25T23:49:32.637957+00:00",
+  "report_date": "2026-12-27",
+  "generated_at": "2026-12-26T23:29:25.405669+00:00",
   "story_count": 20,
   "stories": [
     {
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "body": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 21:38:10 GMT"
+    },
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "body": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 23:21:36 GMT"
+      "published": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
-      "title": "China warns of global economic chaos over US chip law",
-      "body": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "body": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 14:01:20 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 16:48:08 GMT"
     },
     {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "body": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "body": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 19:03:59 GMT"
+    },
+    {
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "body": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 23:19:31 GMT"
+    },
+    {
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "body": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 23:03:13 GMT"
+    },
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "body": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 16:14:23 GMT"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "body": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 20:45:16 GMT"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "body": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 15:19:58 GMT"
+    },
+    {
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "body": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 12:10:29 GMT"
+    },
+    {
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "body": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 05:10:00 GMT"
+    },
+    {
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "body": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 00:02:20 GMT"
+    },
+    {
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "body": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 21:01:04 GMT"
+    },
+    {
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "body": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 07:05:51 GMT"
+    },
+    {
+      "title": "US storm continues to disrupt holiday travel",
+      "body": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 21:15:05 GMT"
-    },
-    {
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "body": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 16:09:00 GMT"
-    },
-    {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "body": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 19:26:38 GMT"
-    },
-    {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "body": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 19:16:27 GMT"
+      "published": "Sat, 26 Dec 2026 15:12:08 GMT"
     },
     {
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -53,95 +116,32 @@
       "published": "Fri, 25 Dec 2026 00:22:28 GMT"
     },
     {
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "body": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "body": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 23:14:26 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 19:26:38 GMT"
     },
     {
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "body": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "body": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 20:54:43 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 17:42:42 GMT"
     },
     {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "body": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "title": "China warns of global economic chaos over US chip law",
+      "body": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 16:40:54 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 14:01:20 GMT"
     },
     {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "body": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "body": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 16:58:08 GMT"
-    },
-    {
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "body": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 23:45:25 GMT"
-    },
-    {
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "body": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 14:22:48 GMT"
-    },
-    {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "body": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 15:31:12 GMT"
-    },
-    {
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "body": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 19:53:56 GMT"
-    },
-    {
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "body": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 22:55:49 GMT"
-    },
-    {
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "body": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 17:33:06 GMT"
-    },
-    {
-      "title": "Why talk of US military action against Cuba is growing",
-      "body": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 19:30:36 GMT"
-    },
-    {
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "body": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 14:55:53 GMT"
-    },
-    {
-      "title": "The Nairobi roundabout home to 50 churches",
-      "body": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:09:13 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 16:09:00 GMT"
     }
   ],
   "signals": [
@@ -149,64 +149,154 @@
       "number": 1,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "body": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 23:21:36 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 21:38:10 GMT"
     },
     {
       "number": 2,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "China warns of global economic chaos over US chip law",
-      "body": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "body": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 14:01:20 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
       "number": 3,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "body": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "body": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 21:15:05 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 16:48:08 GMT"
     },
     {
       "number": 4,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "body": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "body": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 16:09:00 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 19:03:59 GMT"
     },
     {
       "number": 5,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "body": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "body": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 19:26:38 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 23:19:31 GMT"
     },
     {
       "number": 6,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "body": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "body": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 19:16:27 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 23:03:13 GMT"
     },
     {
       "number": 7,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "body": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 16:14:23 GMT"
+    },
+    {
+      "number": 8,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "body": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 20:45:16 GMT"
+    },
+    {
+      "number": 9,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "body": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 15:19:58 GMT"
+    },
+    {
+      "number": 10,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "body": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 12:10:29 GMT"
+    },
+    {
+      "number": 11,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "body": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 05:10:00 GMT"
+    },
+    {
+      "number": 12,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "body": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 00:02:20 GMT"
+    },
+    {
+      "number": 13,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "body": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 21:01:04 GMT"
+    },
+    {
+      "number": 14,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "body": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 07:05:51 GMT"
+    },
+    {
+      "number": 15,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "US storm continues to disrupt holiday travel",
+      "body": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 15:12:08 GMT"
+    },
+    {
+      "number": 16,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -216,254 +306,200 @@
       "published": "Fri, 25 Dec 2026 00:22:28 GMT"
     },
     {
-      "number": 8,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "body": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 23:14:26 GMT"
-    },
-    {
-      "number": 9,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "body": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 20:54:43 GMT"
-    },
-    {
-      "number": 10,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "body": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 16:40:54 GMT"
-    },
-    {
-      "number": 11,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "body": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 16:58:08 GMT"
-    },
-    {
-      "number": 12,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "body": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 23:45:25 GMT"
-    },
-    {
-      "number": 13,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "body": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 14:22:48 GMT"
-    },
-    {
-      "number": 14,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "body": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 15:31:12 GMT"
-    },
-    {
-      "number": 15,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "body": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 19:53:56 GMT"
-    },
-    {
-      "number": 16,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "body": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 22:55:49 GMT"
-    },
-    {
       "number": 17,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "body": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "body": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 17:33:06 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 19:26:38 GMT"
     },
     {
       "number": 18,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Why talk of US military action against Cuba is growing",
-      "body": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "body": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 19:30:36 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 17:42:42 GMT"
     },
     {
       "number": 19,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "body": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "title": "China warns of global economic chaos over US chip law",
+      "body": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 14:55:53 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 14:01:20 GMT"
     },
     {
       "number": 20,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "body": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "body": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:09:13 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 16:09:00 GMT"
     }
   ],
   "priorities": [
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 2.1040733582759827,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.6666666666666666,
-      "central_tendency": 0.16164291792003926,
-      "contestedness": 0.122787778197989,
-      "impact": 0.0825,
-      "top_clusters": {
-        "expression_oriented": 0.27494979609182235,
-        "care_oriented": 0.27009537421706475
-      },
-      "bottom_clusters": {
-        "sovereignty_order_oriented": -0.10362920762516623
-      },
-      "cluster_means": {
-        "survival_focused": -0.061205834619629876,
-        "stability_seeking": 0.054870975725161246,
-        "achievement_oriented": -0.009882933917460777,
-        "care_oriented": 0.27009537421706475,
-        "knowledge_oriented": 0.22920634101887816,
-        "governance_oriented": 0.14730759601907575,
-        "sovereignty_order_oriented": -0.10362920762516623,
-        "expression_oriented": 0.27494979609182235,
-        "ecosystem_oriented": 0.2088157766098519
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.010129991701334093
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "title": "China warns of global economic chaos over US chip law",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 0.14724411550810526,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
       "polarity": -1,
-      "sign_agreement": 0.5,
-      "central_tendency": 0.10254180239138716,
-      "contestedness": 0.020480421886585613,
-      "impact": 0.15000000000000002,
-      "top_clusters": {
-        "expression_oriented": 0.09158496732026142,
-        "knowledge_oriented": 0.05747782847890484
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.19361576347017956
-      },
-      "cluster_means": {
-        "survival_focused": -0.19361576347017956,
-        "stability_seeking": -0.11617094492961341,
-        "achievement_oriented": 0.03884156551036344,
-        "care_oriented": 0.043013340226383284,
-        "knowledge_oriented": 0.05747782847890484,
-        "governance_oriented": 0.018361143623777828,
-        "sovereignty_order_oriented": -0.1567274331158296,
-        "expression_oriented": 0.09158496732026142,
-        "ecosystem_oriented": 0.055249892171510634
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0030720632829878422
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
       "impact": 0.0,
       "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
       },
       "bottom_clusters": {
-        "achievement_oriented": 0.0
+        "survival_focused": -0.30611576347017955
       },
       "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
+      "contest_score": 2.481965125463411,
+      "category": "niche_concern",
+      "polarity": -1,
+      "sign_agreement": 0.5,
+      "central_tendency": 0.08040979801124218,
+      "contestedness": 0.03065770129675157,
+      "impact": 0.0825,
+      "top_clusters": {
+        "expression_oriented": 0.1235566448801743,
+        "knowledge_oriented": 0.10081855231926992
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.14907717564678638
+      },
+      "cluster_means": {
+        "survival_focused": -0.14907717564678638,
+        "stability_seeking": -0.042447296619742246,
+        "achievement_oriented": -0.01660562299309103,
+        "care_oriented": -0.013824439849077802,
+        "knowledge_oriented": 0.10081855231926992,
+        "governance_oriented": -0.0052592375841481204,
+        "sovereignty_order_oriented": -0.12448495541055307,
+        "expression_oriented": 0.1235566448801743,
+        "ecosystem_oriented": 0.016833261447673768
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0025292603569820045
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 1.1666433580754116,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.1712772371920156,
+      "contestedness": 0.012296110118116627,
+      "impact": 0.11249999999999999,
+      "top_clusters": {
+        "stability_seeking": 0.22622364830987116,
+        "knowledge_oriented": 0.20584072384036503
+      },
+      "bottom_clusters": {
+        "ecosystem_oriented": 0.09408336927616312
+      },
+      "cluster_means": {
+        "survival_focused": 0.17703858782339318,
+        "stability_seeking": 0.22622364830987116,
+        "achievement_oriented": 0.1620528114965455,
+        "care_oriented": 0.16066221992453888,
+        "knowledge_oriented": 0.20584072384036503,
+        "governance_oriented": 0.15637961879207407,
+        "sovereignty_order_oriented": 0.16474247770527656,
+        "expression_oriented": 0.19447167755991285,
+        "ecosystem_oriented": 0.09408336927616312
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0013833123882881204
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.9722222222222222,
@@ -492,14 +528,14 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "signal_id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -528,40 +564,328 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 1.5025600190125303,
-      "category": "convergent_priority",
-      "polarity": -1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.3826409767021477,
-      "contestedness": 0.09649020734906644,
-      "impact": 0.0825,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.6388888888888888,
+      "central_tendency": 0.08467432250569262,
+      "contestedness": 0.06419080936251757,
+      "impact": 0.0,
       "top_clusters": {
-        "expression_oriented": -0.21275329338596485,
-        "knowledge_oriented": -0.29047328829244584
+        "governance_oriented": 0.1546121838491193,
+        "stability_seeking": 0.11433465263604826
       },
       "bottom_clusters": {
-        "sovereignty_order_oriented": -0.5471234783334058
+        "expression_oriented": -0.07958809251434998
       },
       "cluster_means": {
-        "survival_focused": -0.5321216598749495,
-        "stability_seeking": -0.4160519236442378,
-        "achievement_oriented": -0.4336051179695394,
-        "care_oriented": -0.2992208070384481,
-        "knowledge_oriented": -0.29047328829244584,
-        "governance_oriented": -0.39571101438751455,
-        "sovereignty_order_oriented": -0.5471234783334058,
-        "expression_oriented": -0.21275329338596485,
-        "ecosystem_oriented": -0.31670820739282407
+        "survival_focused": 0.04579107505070995,
+        "stability_seeking": 0.11433465263604826,
+        "achievement_oriented": -0.035891957549620115,
+        "care_oriented": 0.028298851812897458,
+        "knowledge_oriented": -0.05939238956103796,
+        "governance_oriented": 0.1546121838491193,
+        "sovereignty_order_oriented": 0.061173501912827465,
+        "expression_oriented": -0.07958809251434998,
+        "ecosystem_oriented": -0.010511677677088079
       },
       "priority_raw": 0.0,
-      "contest_raw": 0.00796044210629798
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.015590527713339148,
+      "category": "niche_concern",
+      "polarity": 1,
+      "sign_agreement": 0.7222222222222222,
+      "central_tendency": 0.05791299262604288,
+      "contestedness": 0.004282601132464842,
+      "impact": 0.0825,
+      "top_clusters": {
+        "expression_oriented": 0.13052832244008716,
+        "knowledge_oriented": 0.11915927615963497
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.04703858782339319
+      },
+      "cluster_means": {
+        "survival_focused": -0.04703858782339319,
+        "stability_seeking": 0.03377635169012888,
+        "achievement_oriented": 0.03294718850345449,
+        "care_oriented": 0.0343377800754611,
+        "knowledge_oriented": 0.11915927615963497,
+        "governance_oriented": 0.03862038120792594,
+        "sovereignty_order_oriented": -0.034742477705276525,
+        "expression_oriented": 0.13052832244008716,
+        "ecosystem_oriented": 0.03591663072383689
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.00035331459342834946
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.4455519177820047,
+      "contestedness": 0.10925783601634442,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.26849514684035125,
+        "ecosystem_oriented": -0.32910768551170866
+      },
+      "bottom_clusters": {
+        "sovereignty_order_oriented": -0.5947526871588316
+      },
+      "cluster_means": {
+        "survival_focused": -0.5806307876639962,
+        "stability_seeking": -0.526885850387788,
+        "achievement_oriented": -0.5269954102782632,
+        "care_oriented": -0.3448896742732447,
+        "knowledge_oriented": -0.36683706627620627,
+        "governance_oriented": -0.4713729516476518,
+        "sovereignty_order_oriented": -0.5947526871588316,
+        "expression_oriented": -0.26849514684035125,
+        "ecosystem_oriented": -0.32910768551170866
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": 1,
+      "sign_agreement": 0.5277777777777778,
+      "central_tendency": 0.055015718572579135,
+      "contestedness": 0.02662925868560295,
+      "impact": 0.0,
+      "top_clusters": {
+        "achievement_oriented": 0.121782249858344,
+        "knowledge_oriented": 0.11075616754479833
+      },
+      "bottom_clusters": {
+        "sovereignty_order_oriented": 0.006455706912598358
+      },
+      "cluster_means": {
+        "survival_focused": 0.022718052738336714,
+        "stability_seeking": 0.03649927410750205,
+        "achievement_oriented": 0.121782249858344,
+        "care_oriented": 0.009870015421899098,
+        "knowledge_oriented": 0.11075616754479833,
+        "governance_oriented": 0.026049753411017937,
+        "sovereignty_order_oriented": 0.006455706912598358,
+        "expression_oriented": 0.11032994596873633,
+        "ecosystem_oriented": 0.0429111557959727
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.5833333333333334,
+      "central_tendency": 0.1564480739469424,
+      "contestedness": 0.11390073305345019,
+      "impact": 0.0,
+      "top_clusters": {
+        "care_oriented": 0.12386610489682497,
+        "ecosystem_oriented": 0.10622851477465944
+      },
+      "bottom_clusters": {
+        "sovereignty_order_oriented": -0.25298051802616695
+      },
+      "cluster_means": {
+        "survival_focused": -0.22798073075945308,
+        "stability_seeking": -0.14324112170602715,
+        "achievement_oriented": -0.17889973126387967,
+        "care_oriented": 0.12386610489682497,
+        "knowledge_oriented": 0.01606815399150048,
+        "governance_oriented": 0.009965371843374773,
+        "sovereignty_order_oriented": -0.25298051802616695,
+        "expression_oriented": 0.06644875436045952,
+        "ecosystem_oriented": 0.10622851477465944
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "title": "US storm continues to disrupt holiday travel",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
     },
     {
       "signal_id": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
@@ -571,7 +895,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 1.0,
@@ -600,122 +924,14 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "signal_id": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 0.950467454196797,
-      "category": "convergent_priority",
-      "polarity": -1,
-      "sign_agreement": 0.8333333333333334,
-      "central_tendency": 0.1380953636535471,
-      "contestedness": 0.07235326409160994,
-      "impact": 0.0825,
-      "top_clusters": {
-        "knowledge_oriented": -0.00480116038645868,
-        "expression_oriented": -0.008602098911273077
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.2511157634701796
-      },
-      "cluster_means": {
-        "survival_focused": -0.2511157634701796,
-        "stability_seeking": -0.15428507358780377,
-        "achievement_oriented": -0.06615843448963654,
-        "care_oriented": -0.13851169858124648,
-        "knowledge_oriented": -0.00480116038645868,
-        "governance_oriented": -0.12425456611452818,
-        "sovereignty_order_oriented": -0.22030511543765635,
-        "expression_oriented": -0.008602098911273077,
-        "ecosystem_oriented": -0.14753541937349962
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0059691442875578204
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 0.3438680006164646,
-      "category": "niche_concern",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.08555555555555558,
-      "contestedness": 0.027499999999999997,
-      "impact": 0.1375,
-      "top_clusters": {
-        "survival_focused": 0.1375,
-        "care_oriented": 0.1375
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.05500000000000001
-      },
-      "cluster_means": {
-        "survival_focused": 0.1375,
-        "stability_seeking": 0.0825,
-        "achievement_oriented": 0.05500000000000001,
-        "care_oriented": 0.1375,
-        "knowledge_oriented": 0.05500000000000001,
-        "governance_oriented": 0.0825,
-        "sovereignty_order_oriented": 0.11000000000000001,
-        "expression_oriented": 0.05500000000000001,
-        "ecosystem_oriented": 0.05500000000000001
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.00378125
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.15213448728595194,
-      "contestedness": 0.0961062448157008,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.2963794551537495,
-        "sovereignty_order_oriented": 0.2646186004201054
-      },
-      "bottom_clusters": {
-        "expression_oriented": -0.04311433149171143
-      },
-      "cluster_means": {
-        "survival_focused": 0.2963794551537495,
-        "stability_seeking": 0.21678249580829612,
-        "achievement_oriented": 0.11169444863976317,
-        "care_oriented": 0.12891961037791588,
-        "knowledge_oriented": -0.0022752916659175004,
-        "governance_oriented": 0.12067625099259531,
-        "sovereignty_order_oriented": 0.2646186004201054,
-        "expression_oriented": -0.04311433149171143,
-        "ecosystem_oriented": 0.028746215269459995
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -744,14 +960,14 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "title": "Australian mainland set for first white Christmas in 20 years",
+      "signal_id": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -780,412 +996,232 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "signal_id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "title": "China warns of global economic chaos over US chip law",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 0.6618810787724134,
+      "contest_score": 3.1049955975983075,
       "category": "background_noise",
       "polarity": -1,
-      "sign_agreement": 0.6111111111111112,
-      "central_tendency": 0.11981515650138913,
-      "contestedness": 0.059736551945127364,
-      "impact": 0.0825,
+      "sign_agreement": 0.5,
+      "central_tendency": 0.10254180239138716,
+      "contestedness": 0.020480421886585613,
+      "impact": 0.15000000000000002,
       "top_clusters": {
-        "expression_oriented": 0.11658496732026144,
-        "knowledge_oriented": 0.08247782847890486
+        "expression_oriented": 0.09158496732026142,
+        "knowledge_oriented": 0.05747782847890484
       },
       "bottom_clusters": {
-        "survival_focused": -0.2511157634701796
+        "survival_focused": -0.19361576347017956
       },
       "cluster_means": {
-        "survival_focused": -0.2511157634701796,
-        "stability_seeking": -0.11867094492961339,
-        "achievement_oriented": -0.06615843448963654,
-        "care_oriented": -0.06198665977361671,
-        "knowledge_oriented": 0.08247782847890486,
-        "governance_oriented": -0.04913885637622219,
-        "sovereignty_order_oriented": -0.2142274331158296,
-        "expression_oriented": 0.11658496732026144,
-        "ecosystem_oriented": -0.0022501078284893512
+        "survival_focused": -0.19361576347017956,
+        "stability_seeking": -0.11617094492961341,
+        "achievement_oriented": 0.03884156551036344,
+        "care_oriented": 0.043013340226383284,
+        "knowledge_oriented": 0.05747782847890484,
+        "governance_oriented": 0.018361143623777828,
+        "sovereignty_order_oriented": -0.1567274331158296,
+        "expression_oriented": 0.09158496732026142,
+        "ecosystem_oriented": 0.055249892171510634
       },
       "priority_raw": 0.0,
-      "contest_raw": 0.004928265535473008
+      "contest_raw": 0.0030720632829878422
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "signal_id": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.050443903858682256,
-      "contestedness": 0.02907885064837579,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.10203858782339319,
-        "sovereignty_order_oriented": 0.08974247770527653
-      },
-      "bottom_clusters": {
-        "expression_oriented": 0.006971677559912855
-      },
-      "cluster_means": {
-        "survival_focused": 0.10203858782339319,
-        "stability_seeking": 0.07622364830987113,
-        "achievement_oriented": 0.049552811496545515,
-        "care_oriented": 0.04816221992453891,
-        "knowledge_oriented": 0.01834072384036505,
-        "governance_oriented": 0.04387961879207406,
-        "sovereignty_order_oriented": 0.08974247770527653,
-        "expression_oriented": 0.006971677559912855,
-        "ecosystem_oriented": 0.01908336927616312
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "title": "Why talk of US military action against Cuba is growing",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 2.3999602217682394,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
       "polarity": -1,
-      "sign_agreement": 0.6666666666666666,
-      "central_tendency": 0.13448144030886822,
-      "contestedness": 0.08143419629616114,
-      "impact": 0.1375,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.14018010945856496,
+      "contestedness": 0.04044881460096436,
+      "impact": 0.0,
       "top_clusters": {
-        "care_oriented": 0.08028741481672325,
-        "expression_oriented": 0.011772153565597455
+        "achievement_oriented": -0.061077427829345984,
+        "knowledge_oriented": -0.09028283467655088
       },
       "bottom_clusters": {
-        "achievement_oriented": -0.3052491495879237
+        "care_oriented": -0.220452151836123
       },
       "cluster_means": {
-        "survival_focused": -0.1415757543740339,
-        "stability_seeking": -0.17448850299263585,
-        "achievement_oriented": -0.3052491495879237,
-        "care_oriented": 0.08028741481672325,
-        "knowledge_oriented": -0.04039978645161538,
-        "governance_oriented": -0.060141558077872775,
-        "sovereignty_order_oriented": -0.19531139344379408,
-        "expression_oriented": 0.011772153565597455,
-        "ecosystem_oriented": -0.04805038701486629
+        "survival_focused": -0.1574909655322586,
+        "stability_seeking": -0.15320604962785087,
+        "achievement_oriented": -0.061077427829345984,
+        "care_oriented": -0.220452151836123,
+        "knowledge_oriented": -0.09028283467655088,
+        "governance_oriented": -0.19460467917158558,
+        "sovereignty_order_oriented": -0.13594323954183493,
+        "expression_oriented": -0.10405741115528536,
+        "ecosystem_oriented": -0.14450622575624972
       },
       "priority_raw": 0.0,
-      "contest_raw": 0.011197201990722157
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 0.3438680006164646,
-      "category": "niche_concern",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.08555555555555558,
-      "contestedness": 0.027499999999999997,
-      "impact": 0.1375,
-      "top_clusters": {
-        "survival_focused": 0.1375,
-        "care_oriented": 0.1375
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.05500000000000001
-      },
-      "cluster_means": {
-        "survival_focused": 0.1375,
-        "stability_seeking": 0.0825,
-        "achievement_oriented": 0.05500000000000001,
-        "care_oriented": 0.1375,
-        "knowledge_oriented": 0.05500000000000001,
-        "governance_oriented": 0.0825,
-        "sovereignty_order_oriented": 0.11000000000000001,
-        "expression_oriented": 0.05500000000000001,
-        "ecosystem_oriented": 0.05500000000000001
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.00378125
+      "contest_raw": 0.0
     }
   ],
   "selected_priorities": [
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 2.1040733582759827,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.6666666666666666,
-      "central_tendency": 0.16164291792003926,
-      "contestedness": 0.122787778197989,
-      "impact": 0.0825,
-      "top_clusters": {
-        "expression_oriented": 0.27494979609182235,
-        "care_oriented": 0.27009537421706475
-      },
-      "bottom_clusters": {
-        "sovereignty_order_oriented": -0.10362920762516623
-      },
-      "cluster_means": {
-        "survival_focused": -0.061205834619629876,
-        "stability_seeking": 0.054870975725161246,
-        "achievement_oriented": -0.009882933917460777,
-        "care_oriented": 0.27009537421706475,
-        "knowledge_oriented": 0.22920634101887816,
-        "governance_oriented": 0.14730759601907575,
-        "sovereignty_order_oriented": -0.10362920762516623,
-        "expression_oriented": 0.27494979609182235,
-        "ecosystem_oriented": 0.2088157766098519
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.010129991701334093
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "title": "China warns of global economic chaos over US chip law",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 0.14724411550810526,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
       "polarity": -1,
-      "sign_agreement": 0.5,
-      "central_tendency": 0.10254180239138716,
-      "contestedness": 0.020480421886585613,
-      "impact": 0.15000000000000002,
-      "top_clusters": {
-        "expression_oriented": 0.09158496732026142,
-        "knowledge_oriented": 0.05747782847890484
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.19361576347017956
-      },
-      "cluster_means": {
-        "survival_focused": -0.19361576347017956,
-        "stability_seeking": -0.11617094492961341,
-        "achievement_oriented": 0.03884156551036344,
-        "care_oriented": 0.043013340226383284,
-        "knowledge_oriented": 0.05747782847890484,
-        "governance_oriented": 0.018361143623777828,
-        "sovereignty_order_oriented": -0.1567274331158296,
-        "expression_oriented": 0.09158496732026142,
-        "ecosystem_oriented": 0.055249892171510634
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0030720632829878422
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
       "impact": 0.0,
       "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
       },
       "bottom_clusters": {
-        "achievement_oriented": 0.0
+        "survival_focused": -0.30611576347017955
       },
       "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
+      "contest_score": 2.481965125463411,
+      "category": "niche_concern",
+      "polarity": -1,
+      "sign_agreement": 0.5,
+      "central_tendency": 0.08040979801124218,
+      "contestedness": 0.03065770129675157,
+      "impact": 0.0825,
+      "top_clusters": {
+        "expression_oriented": 0.1235566448801743,
+        "knowledge_oriented": 0.10081855231926992
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.14907717564678638
+      },
+      "cluster_means": {
+        "survival_focused": -0.14907717564678638,
+        "stability_seeking": -0.042447296619742246,
+        "achievement_oriented": -0.01660562299309103,
+        "care_oriented": -0.013824439849077802,
+        "knowledge_oriented": 0.10081855231926992,
+        "governance_oriented": -0.0052592375841481204,
+        "sovereignty_order_oriented": -0.12448495541055307,
+        "expression_oriented": 0.1235566448801743,
+        "ecosystem_oriented": 0.016833261447673768
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0025292603569820045
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 1.1666433580754116,
+      "category": "convergent_priority",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.1712772371920156,
+      "contestedness": 0.012296110118116627,
+      "impact": 0.11249999999999999,
+      "top_clusters": {
+        "stability_seeking": 0.22622364830987116,
+        "knowledge_oriented": 0.20584072384036503
+      },
+      "bottom_clusters": {
+        "ecosystem_oriented": 0.09408336927616312
+      },
+      "cluster_means": {
+        "survival_focused": 0.17703858782339318,
+        "stability_seeking": 0.22622364830987116,
+        "achievement_oriented": 0.1620528114965455,
+        "care_oriented": 0.16066221992453888,
+        "knowledge_oriented": 0.20584072384036503,
+        "governance_oriented": 0.15637961879207407,
+        "sovereignty_order_oriented": 0.16474247770527656,
+        "expression_oriented": 0.19447167755991285,
+        "ecosystem_oriented": 0.09408336927616312
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0013833123882881204
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.9722222222222222,
@@ -1214,14 +1250,14 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "signal_id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -1250,184 +1286,148 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 1.5025600190125303,
-      "category": "convergent_priority",
-      "polarity": -1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.3826409767021477,
-      "contestedness": 0.09649020734906644,
-      "impact": 0.0825,
-      "top_clusters": {
-        "expression_oriented": -0.21275329338596485,
-        "knowledge_oriented": -0.29047328829244584
-      },
-      "bottom_clusters": {
-        "sovereignty_order_oriented": -0.5471234783334058
-      },
-      "cluster_means": {
-        "survival_focused": -0.5321216598749495,
-        "stability_seeking": -0.4160519236442378,
-        "achievement_oriented": -0.4336051179695394,
-        "care_oriented": -0.2992208070384481,
-        "knowledge_oriented": -0.29047328829244584,
-        "governance_oriented": -0.39571101438751455,
-        "sovereignty_order_oriented": -0.5471234783334058,
-        "expression_oriented": -0.21275329338596485,
-        "ecosystem_oriented": -0.31670820739282407
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.00796044210629798
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
+      "contest_score": -0.421125847088987,
       "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.23118436180276833,
-      "contestedness": 0.03742173121143205,
+      "polarity": 1,
+      "sign_agreement": 0.6388888888888888,
+      "central_tendency": 0.08467432250569262,
+      "contestedness": 0.06419080936251757,
       "impact": 0.0,
       "top_clusters": {
-        "ecosystem_oriented": -0.14276178550557744,
-        "governance_oriented": -0.1645266725271029
+        "governance_oriented": 0.1546121838491193,
+        "stability_seeking": 0.11433465263604826
       },
       "bottom_clusters": {
-        "survival_focused": -0.3353246884194696
+        "expression_oriented": -0.07958809251434998
       },
       "cluster_means": {
-        "survival_focused": -0.3353246884194696,
-        "stability_seeking": -0.26433629229356514,
-        "achievement_oriented": -0.25955039203925667,
-        "care_oriented": -0.19118780796071927,
-        "knowledge_oriented": -0.2269145610821331,
-        "governance_oriented": -0.1645266725271029,
-        "sovereignty_order_oriented": -0.28305393120300215,
-        "expression_oriented": -0.21300312519408854,
-        "ecosystem_oriented": -0.14276178550557744
+        "survival_focused": 0.04579107505070995,
+        "stability_seeking": 0.11433465263604826,
+        "achievement_oriented": -0.035891957549620115,
+        "care_oriented": 0.028298851812897458,
+        "knowledge_oriented": -0.05939238956103796,
+        "governance_oriented": 0.1546121838491193,
+        "sovereignty_order_oriented": 0.061173501912827465,
+        "expression_oriented": -0.07958809251434998,
+        "ecosystem_oriented": -0.010511677677088079
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 0.950467454196797,
-      "category": "convergent_priority",
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
       "polarity": -1,
-      "sign_agreement": 0.8333333333333334,
-      "central_tendency": 0.1380953636535471,
-      "contestedness": 0.07235326409160994,
-      "impact": 0.0825,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
       "top_clusters": {
-        "knowledge_oriented": -0.00480116038645868,
-        "expression_oriented": -0.008602098911273077
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
       },
       "bottom_clusters": {
-        "survival_focused": -0.2511157634701796
+        "survival_focused": -0.30611576347017955
       },
       "cluster_means": {
-        "survival_focused": -0.2511157634701796,
-        "stability_seeking": -0.15428507358780377,
-        "achievement_oriented": -0.06615843448963654,
-        "care_oriented": -0.13851169858124648,
-        "knowledge_oriented": -0.00480116038645868,
-        "governance_oriented": -0.12425456611452818,
-        "sovereignty_order_oriented": -0.22030511543765635,
-        "expression_oriented": -0.008602098911273077,
-        "ecosystem_oriented": -0.14753541937349962
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
       },
       "priority_raw": 0.0,
-      "contest_raw": 0.0059691442875578204
+      "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 0.3438680006164646,
+      "contest_score": -0.421125847088987,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.015590527713339148,
       "category": "niche_concern",
       "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.08555555555555558,
-      "contestedness": 0.027499999999999997,
-      "impact": 0.1375,
+      "sign_agreement": 0.7222222222222222,
+      "central_tendency": 0.05791299262604288,
+      "contestedness": 0.004282601132464842,
+      "impact": 0.0825,
       "top_clusters": {
-        "survival_focused": 0.1375,
-        "care_oriented": 0.1375
+        "expression_oriented": 0.13052832244008716,
+        "knowledge_oriented": 0.11915927615963497
       },
       "bottom_clusters": {
-        "achievement_oriented": 0.05500000000000001
+        "survival_focused": -0.04703858782339319
       },
       "cluster_means": {
-        "survival_focused": 0.1375,
-        "stability_seeking": 0.0825,
-        "achievement_oriented": 0.05500000000000001,
-        "care_oriented": 0.1375,
-        "knowledge_oriented": 0.05500000000000001,
-        "governance_oriented": 0.0825,
-        "sovereignty_order_oriented": 0.11000000000000001,
-        "expression_oriented": 0.05500000000000001,
-        "ecosystem_oriented": 0.05500000000000001
+        "survival_focused": -0.04703858782339319,
+        "stability_seeking": 0.03377635169012888,
+        "achievement_oriented": 0.03294718850345449,
+        "care_oriented": 0.0343377800754611,
+        "knowledge_oriented": 0.11915927615963497,
+        "governance_oriented": 0.03862038120792594,
+        "sovereignty_order_oriented": -0.034742477705276525,
+        "expression_oriented": 0.13052832244008716,
+        "ecosystem_oriented": 0.03591663072383689
       },
       "priority_raw": 0.0,
-      "contest_raw": 0.00378125
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.15213448728595194,
-      "contestedness": 0.0961062448157008,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.2963794551537495,
-        "sovereignty_order_oriented": 0.2646186004201054
-      },
-      "bottom_clusters": {
-        "expression_oriented": -0.04311433149171143
-      },
-      "cluster_means": {
-        "survival_focused": 0.2963794551537495,
-        "stability_seeking": 0.21678249580829612,
-        "achievement_oriented": 0.11169444863976317,
-        "care_oriented": 0.12891961037791588,
-        "knowledge_oriented": -0.0022752916659175004,
-        "governance_oriented": 0.12067625099259531,
-        "sovereignty_order_oriented": 0.2646186004201054,
-        "expression_oriented": -0.04311433149171143,
-        "ecosystem_oriented": 0.028746215269459995
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
+      "contest_raw": 0.00035331459342834946
     }
   ],
   "mood": {
@@ -1438,233 +1438,249 @@
   },
   "root_causes": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "rank": 1,
-      "target": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "name": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "root_cause": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "target": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "name": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "root_cause": "Hezbollah's top military commander targeted in air strike, Israel says",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": 2.1040733582759827,
-      "contestedness": 0.122787778197989,
-      "mood": "↗ positive",
-      "rationale": "Classified as Background Noise with ↗ positive ensemble direction and strongest pull from expression_oriented, care_oriented.",
+      "contest_score": -0.421125847088987,
+      "contestedness": 0.08723655194512736,
+      "mood": "↘ negative",
+      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "Russia launches missile attack on Kyiv after Christmas ceasefire expires"
+        "Hezbollah's top military commander targeted in air strike, Israel says"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Momentum around Russia launches missile attack on Kyiv after Christmas ceasefire expires is likely to compound if current conditions hold.",
-      "falsification": "Signals tied to Russia launches missile attack on Kyiv after Christmas ceasefire expires fade or reverse without spillover."
+      "prediction": "Pressure around Hezbollah's top military commander targeted in air strike, Israel says is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Hezbollah's top military commander targeted in air strike, Israel says fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "rank": 2,
-      "target": "China warns of global economic chaos over US chip law",
-      "title": "China warns of global economic chaos over US chip law",
-      "name": "China warns of global economic chaos over US chip law",
-      "root_cause": "China warns of global economic chaos over US chip law",
-      "severity": "low",
-      "category": "background_noise",
+      "target": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "name": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "root_cause": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "severity": "moderate",
+      "category": "niche_concern",
       "priority_score": 0.0,
-      "contest_score": 0.14724411550810526,
-      "contestedness": 0.020480421886585613,
+      "contest_score": 2.481965125463411,
+      "contestedness": 0.03065770129675157,
       "mood": "↔ mixed",
-      "rationale": "Classified as Background Noise with ↔ mixed ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
+      "rationale": "Classified as Niche Concern with ↔ mixed ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "China warns of global economic chaos over US chip law"
+        "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around China warns of global economic chaos over US chip law is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to China warns of global economic chaos over US chip law fade or reverse without spillover."
+      "prediction": "Pressure around Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "rank": 3,
-      "target": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "name": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "root_cause": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "target": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "name": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "root_cause": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "contestedness": 0.0,
-      "mood": "→ flat",
-      "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
+      "contest_score": -0.421125847088987,
+      "contestedness": 0.08723655194512736,
+      "mood": "↘ negative",
+      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "US storms leave thousands without power and travel disrupted on Christmas Day"
+        "Finland accuses Russia of new airspace violation, days after shooting down suspected missile"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "US storms leave thousands without power and travel disrupted on Christmas Day is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to US storms leave thousands without power and travel disrupted on Christmas Day fade or reverse without spillover."
+      "prediction": "Pressure around Finland accuses Russia of new airspace violation, days after shooting down suspected missile is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Finland accuses Russia of new airspace violation, days after shooting down suspected missile fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
       "rank": 4,
-      "target": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "name": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "root_cause": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "target": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "name": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "root_cause": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "severity": "high",
+      "category": "convergent_priority",
+      "priority_score": 0.0,
+      "contest_score": 1.1666433580754116,
+      "contestedness": 0.012296110118116627,
+      "mood": "↗ positive",
+      "rationale": "Classified as Convergent Priority with ↗ positive ensemble direction and strongest pull from stability_seeking, knowledge_oriented.",
+      "signal_count": 1,
+      "signals": [
+        "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC"
+      ],
+      "timeline": "1-4 weeks",
+      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
+      "prediction": "Momentum around Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC is likely to compound if current conditions hold.",
+      "falsification": "Signals tied to Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC fade or reverse without spillover."
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "rank": 5,
+      "target": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "name": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "root_cause": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
+      "contest_score": -0.421125847088987,
       "contestedness": 0.04044881460096436,
       "mood": "↘ negative",
       "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from achievement_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing"
+        "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing fade or reverse without spillover."
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "rank": 5,
-      "target": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "name": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "root_cause": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "severity": "low",
-      "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": -0.704493520730583,
-      "contestedness": 0.0,
-      "mood": "→ flat",
-      "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
-      "signal_count": 1,
-      "signals": [
-        "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg"
-      ],
-      "timeline": "1-4 weeks",
-      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to South African influencer Sbahle Mpisane, 33, found dead in Johannesburg fade or reverse without spillover."
+      "prediction": "Pressure around Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured fade or reverse without spillover."
     }
   ],
   "predictions": [
     {
-      "root_cause": "Demand for cash jumps in Canada after cyber-attack warning",
-      "prediction": "Pressure around Demand for cash jumps in Canada after cyber-attack warning is likely to intensify or spill over without intervention.",
-      "timeline": "1-2 weeks",
-      "falsification": "Signals tied to Demand for cash jumps in Canada after cyber-attack warning fade or reverse without downstream spillover.",
-      "severity": "high"
-    },
-    {
-      "root_cause": "DR Congo floods kill at least 115 in Kinshasa",
-      "prediction": "Pressure around DR Congo floods kill at least 115 in Kinshasa is likely to intensify or spill over without intervention.",
-      "timeline": "1-2 weeks",
-      "falsification": "Signals tied to DR Congo floods kill at least 115 in Kinshasa fade or reverse without downstream spillover.",
-      "severity": "high"
-    },
-    {
-      "root_cause": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "prediction": "Momentum around Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station is likely to compound if current conditions hold.",
+      "root_cause": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "prediction": "Pressure around Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire is likely to intensify or spill over without intervention.",
       "timeline": "4-8 weeks",
-      "falsification": "Signals tied to Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station fade or reverse without downstream spillover.",
+      "falsification": "Signals tied to Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire fade or reverse without downstream spillover.",
+      "severity": "medium"
+    },
+    {
+      "root_cause": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "prediction": "Momentum around Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "falsification": "Signals tied to Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC fade or reverse without downstream spillover.",
+      "severity": "high"
+    },
+    {
+      "root_cause": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "prediction": "Momentum around At least 14 elderly people killed in retirement home fire in Brazil is likely to compound if current conditions hold.",
+      "timeline": "4-8 weeks",
+      "falsification": "Signals tied to At least 14 elderly people killed in retirement home fire in Brazil fade or reverse without downstream spillover.",
       "severity": "medium"
     }
   ],
-  "narrative": "Today reads as cautious 🟡: the ensemble sees Russia launches missile attack on Kyiv after Christmas ceasefire expires as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
+  "narrative": "Today reads as cautious 🟡: the ensemble sees Hezbollah's top military commander targeted in air strike, Israel says as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
   "noise_filtered": [
-    "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "China warns of global economic chaos over US chip law",
-    "US storms leave thousands without power and travel disrupted on Christmas Day",
-    "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+    "Hezbollah's top military commander targeted in air strike, Israel says",
+    "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+    "Beirut suspends all flights as protests block roads again after Christmas pause",
+    "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "Japan's defence minister admits failures over soldier's death",
+    "Love Is Blind South Africa fuels debate over paying bride prices",
+    "Bruce Willis' wife calls for US dementia registry",
+    "Al Jazeera network banned from operating in Pakistan",
+    "US storm continues to disrupt holiday travel",
     "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-    "Sale of Meta smart glasses banned in Netherlands",
-    "Belgium's king uses Christmas message to call for end to political crisis",
-    "Australian mainland set for first white Christmas in 20 years",
-    "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-    "At least 19 people killed in suicide bombing at Pakistan funeral",
-    "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-    "Where's Santa? Trump answers kids' calls to Norad tracker",
-    "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-    "Why talk of US military action against Cuba is growing",
-    "Why are tensions high between the US and Cuba right now?"
+    "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+    "Harry Potter fans and critics give their verdicts on new TV show",
+    "China warns of global economic chaos over US chip law",
+    "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing"
   ],
   "matured_predictions": [],
   "delta": {
     "is_first_run": false,
     "new_convergent": [
-      "DR Congo floods kill at least 115 in Kinshasa"
+      "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC"
     ],
     "new_contested": [],
     "removed_priorities": [
       {
-        "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "title": "Demand for cash jumps in Canada after cyber-attack warning",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "title": "DR Congo floods kill at least 115 in Kinshasa",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+        "title": "Sale of Meta smart glasses banned in Netherlands",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+        "title": "Belgium's king uses Christmas message to call for end to political crisis",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "US and China agree to extend trade truce by six months",
+        "title": "Australian mainland set for first white Christmas in 20 years",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Peru landslide death toll jumps as rescue efforts continue",
+        "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+        "reason": "No longer in today's news feed — story left the RSS cycle"
+      },
+      {
+        "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+        "reason": "No longer in today's news feed — story left the RSS cycle"
+      },
+      {
+        "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+        "reason": "No longer in today's news feed — story left the RSS cycle"
+      },
+      {
+        "title": "Why talk of US military action against Cuba is growing",
+        "reason": "No longer in today's news feed — story left the RSS cycle"
+      },
+      {
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "reason": "No longer in today's news feed — story left the RSS cycle"
+      },
+      {
+        "title": "The Nairobi roundabout home to 50 churches",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       }
     ],
     "category_changes": [
-      "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station: background_noise → niche_concern"
+      "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire: background_noise → niche_concern"
     ],
     "priority_score_changes": [],
     "mood_shift": "",
     "structural_shifts": [
-      "niche_concern: 0 → 2",
-      "Category change — Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station: background_noise → niche_concern"
+      "convergent_priority: 2 → 1",
+      "Category change — Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire: background_noise → niche_concern"
     ],
     "continuing_priorities": [
-      "Demand for cash jumps in Canada after cyber-attack warning",
-      "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "Sale of Meta smart glasses banned in Netherlands",
-      "Belgium's king uses Christmas message to call for end to political crisis",
-      "Australian mainland set for first white Christmas in 20 years",
-      "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "Why talk of US military action against Cuba is growing"
+      "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "US storm continues to disrupt holiday travel",
+      "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "China warns of global economic chaos over US chip law",
+      "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing"
     ],
-    "new_stories": 9,
-    "carried_stories": 11,
+    "new_stories": 16,
+    "carried_stories": 4,
     "total_stories": 20,
-    "summary": "1 new convergent priorities emerged: DR Congo floods kill at least 115 in Kinshasa · 9 priorities dropped: Zelensky and Putin say truce largely holding as Ukraine and allies call for extension (No longer in today's news feed — story left the RSS cycle); 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins (No longer in today's news feed — story left the RSS cycle); Christmas Eve storm bring flight chaos and flood warnings to US (No longer in today's news feed — story left the RSS cycle); Prominent Zimbabwean anti-sanctions activist shot dead in South Africa (No longer in today's news feed — story left the RSS cycle); Singapore bus driver shot dead by police after dramatic expressway chase (No longer in today's news feed — story left the RSS cycle); US and China agree to extend trade truce by six months (No longer in today's news feed — story left the RSS cycle); South Korea's 'divorce of the century' closes as court confirms $700m settlement (No longer in today's news feed — story left the RSS cycle); Peru landslide death toll jumps as rescue efforts continue (No longer in today's news feed — story left the RSS cycle); Anthropic's internal AI agents could cheat safety controls, report says (No longer in today's news feed — story left the RSS cycle) · Priority category shifted: Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station: background_noise → niche_concern · Structural shifts: niche_concern: 0 → 2; Category change — Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station: background_noise → niche_concern · Signal freshness: 9 new, 11 carried, 20 total"
+    "summary": "1 new convergent priorities emerged: Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC · 14 priorities dropped: Demand for cash jumps in Canada after cyber-attack warning (No longer in today's news feed — story left the RSS cycle); DR Congo floods kill at least 115 in Kinshasa (No longer in today's news feed — story left the RSS cycle); Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station (No longer in today's news feed — story left the RSS cycle); Sale of Meta smart glasses banned in Netherlands (No longer in today's news feed — story left the RSS cycle); Belgium's king uses Christmas message to call for end to political crisis (No longer in today's news feed — story left the RSS cycle); Australian mainland set for first white Christmas in 20 years (No longer in today's news feed — story left the RSS cycle); Nasa shares image of 'Christmas Tree' star cluster on holiday eve (No longer in today's news feed — story left the RSS cycle); At least 19 people killed in suicide bombing at Pakistan funeral (No longer in today's news feed — story left the RSS cycle); 'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians (No longer in today's news feed — story left the RSS cycle); Where's Santa? Trump answers kids' calls to Norad tracker (No longer in today's news feed — story left the RSS cycle); 'Absolutely dumping': Australians revel in rare Christmas snowfall (No longer in today's news feed — story left the RSS cycle); Why talk of US military action against Cuba is growing (No longer in today's news feed — story left the RSS cycle); Why are tensions high between the US and Cuba right now? (No longer in today's news feed — story left the RSS cycle); The Nairobi roundabout home to 50 churches (No longer in today's news feed — story left the RSS cycle) · Priority category shifted: Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire: background_noise → niche_concern · Structural shifts: convergent_priority: 2 → 1; Category change — Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire: background_noise → niche_concern · Signal freshness: 16 new, 4 carried, 20 total"
   }
 }
