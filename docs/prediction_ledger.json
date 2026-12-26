@@ -53,6 +53,32 @@
       "validated_at": null
     },
     {
+      "id": "bb01501d6112e63f",
+      "created_at": "2026-12-27",
+      "root_cause": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "prediction": "Momentum around At least 14 elderly people killed in retirement home fire in Brazil is likely to compound if current conditions hold.",
+      "timeline": "4-8 weeks",
+      "maturity_date": "2027-02-21",
+      "falsification": "Signals tied to At least 14 elderly people killed in retirement home fire in Brazil fade or reverse without downstream spillover.",
+      "severity": "medium",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
+      "id": "99a0cc8ffe42d614",
+      "created_at": "2026-12-27",
+      "root_cause": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "prediction": "Pressure around Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire is likely to intensify or spill over without intervention.",
+      "timeline": "4-8 weeks",
+      "maturity_date": "2027-02-21",
+      "falsification": "Signals tied to Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire fade or reverse without downstream spillover.",
+      "severity": "medium",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
       "id": "103803b62e8d7826",
       "created_at": "2026-12-26",
       "root_cause": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
@@ -165,6 +191,19 @@
       "maturity_date": "2027-01-16",
       "falsification": "Signals tied to Trump threatens ban on US firms building AI data centres overseas fade or reverse without downstream spillover.",
       "severity": "medium",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
+      "id": "66afd7e88d472583",
+      "created_at": "2026-12-27",
+      "root_cause": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "prediction": "Momentum around Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2027-01-10",
+      "falsification": "Signals tied to Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC fade or reverse without downstream spillover.",
+      "severity": "high",
       "status": "open",
       "validation_notes": "",
       "validated_at": null
@@ -2973,5 +3012,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-25T23:49:32.636821+00:00"
+  "last_updated": "2026-12-26T23:29:25.404337+00:00"
 }
