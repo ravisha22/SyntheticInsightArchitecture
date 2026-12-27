@@ -196,6 +196,19 @@
       "validated_at": null
     },
     {
+      "id": "4a78ecdc553e5d7f",
+      "created_at": "2026-12-28",
+      "root_cause": "Serbia's student-led movement declares victory in presidential election",
+      "prediction": "Momentum around Serbia's student-led movement declares victory in presidential election is likely to compound if current conditions hold.",
+      "timeline": "1-2 weeks",
+      "maturity_date": "2027-01-11",
+      "falsification": "Signals tied to Serbia's student-led movement declares victory in presidential election fade or reverse without downstream spillover.",
+      "severity": "high",
+      "status": "open",
+      "validation_notes": "",
+      "validated_at": null
+    },
+    {
       "id": "66afd7e88d472583",
       "created_at": "2026-12-27",
       "root_cause": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -308,9 +321,16 @@
       "maturity_date": "2026-12-28",
       "falsification": "Signals tied to Serbia explosion death toll rises to 14 as thousands still displaced fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-27T23:37:45.536383+00:00",
+      "evidence_used": [
+        "- Al Jazeera: Serbia’s student-backed Saicic projected to win presidential election (https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss)",
+        "- Al Jazeera: Gaza’s displaced children share their wishes for 2027 (https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss)",
+        "- ABC Australia: NFL player says family receiving death threats after 'dirty' Christmas act (https://www.abc.net.au/news/2026-12-26/nfl-player-zaire-franklin-says-family-receiving-death-threat/107537694)",
+        "- BBC World: Serbia's student-led movement declares victory in presidential election (https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: El Niño-linked heatwave in Bolivia kills 13, president says (https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss)"
+      ]
     },
     {
       "id": "9ae61a77c7135c27",
@@ -321,9 +341,16 @@
       "maturity_date": "2026-12-28",
       "falsification": "Signals tied to The hunt for missing flight MH370 is back on - but will finding it solve the mystery? fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-27T23:37:46.043584+00:00",
+      "evidence_used": [
+        "- BBC World: Two women killed by intercepted Houthi missile debris in Riyadh, officials say (https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Beirut flights to resume after street protests stopped air travel (https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: Korean food is having a global moment - but is struggling at home (https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss)",
+        "- BBC World: The Nairobi roundabout home to 50 churches (https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss)",
+        "- Al Jazeera: Boat accident in Ecuador kills at least six during El Nino-fuelled storms (https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss)"
+      ]
     },
     {
       "id": "8beaa4e3dede80ab",
@@ -334,9 +361,16 @@
       "maturity_date": "2026-12-28",
       "falsification": "Signals tied to Burnham will call out Putin if he joins G20 via video fade or reverse without downstream spillover.",
       "severity": "high",
-      "status": "open",
-      "validation_notes": "",
-      "validated_at": null
+      "status": "validated",
+      "validation_notes": "Fresh signals materially overlapped with the predicted topic.",
+      "validated_at": "2026-12-27T23:37:46.582303+00:00",
+      "evidence_used": [
+        "- BBC World: The Nairobi roundabout home to 50 churches (https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss)",
+        "- Al Jazeera: Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz (https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss)",
+        "- ABC Australia: England suffer injury scare as Root goes off on opening day against South Africa (https://www.abc.net.au/news/2026-12-27/england-suffer-injury-scare-joe-root-vs-south-africa/107538678)",
+        "- ABC Australia: Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28 (https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544)",
+        "- BBC World: El Niño-linked heatwave in Bolivia kills 13, president says (https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss)"
+      ]
     },
     {
       "id": "d9c5702433c9f756",
@@ -3012,5 +3046,5 @@
       "validated_at": null
     }
   ],
-  "last_updated": "2026-12-26T23:29:25.404337+00:00"
+  "last_updated": "2026-12-27T23:37:45.056810+00:00"
 }
