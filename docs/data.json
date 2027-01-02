@@ -1,28 +1,77 @@
 {
-  "report_date": "2027-01-01",
-  "generated_at": "2027-01-01T01:18:26.146043+00:00",
+  "report_date": "2027-01-02",
+  "generated_at": "2027-01-02T01:08:11.736148+00:00",
   "story_count": 20,
   "stories": [
+    {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "body": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 17:37:50 GMT"
+    },
+    {
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "body": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 17:12:38 GMT"
+    },
+    {
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "body": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 18:18:02 GMT"
+    },
+    {
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "body": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 22:20:53 GMT"
+    },
+    {
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "body": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 15:21:46 GMT"
+    },
+    {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "body": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 23:42:46 GMT"
+    },
+    {
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "body": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 11:47:07 GMT"
+    },
+    {
+      "title": "Truck explosion in New York City injures eight people",
+      "body": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 20:38:39 GMT"
+    },
+    {
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "body": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 19:52:32 GMT"
+    },
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "body": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 23:49:15 GMT"
-    },
-    {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "body": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 21:09:02 GMT"
-    },
-    {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "body": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 21:46:27 GMT"
+      "published": "Fri, 01 Jan 2027 04:10:27 GMT"
     },
     {
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
@@ -32,11 +81,11 @@
       "published": "Fri, 01 Jan 2027 01:08:55 GMT"
     },
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "body": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "body": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 17:53:40 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 21:48:47 GMT"
     },
     {
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -93,55 +142,6 @@
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 01:52:39 GMT"
-    },
-    {
-      "title": "Former Liberia vice-president ordered back to prison over drug charges",
-      "body": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 06:48:52 GMT"
-    },
-    {
-      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-      "body": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 10:26:02 GMT"
-    },
-    {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "body": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 16:27:31 GMT"
-    },
-    {
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "body": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 18:02:06 GMT"
-    },
-    {
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "body": "The latest attacks have drawn condemnation from countries around the world.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 01:16:09 GMT"
-    },
-    {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "body": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 16:12:12 GMT"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "body": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 18:59:27 GMT"
     }
   ],
   "signals": [
@@ -149,34 +149,104 @@
       "number": 1,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "body": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "body": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 23:49:15 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 17:37:50 GMT"
     },
     {
       "number": 2,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "body": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "body": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 21:09:02 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 17:12:38 GMT"
     },
     {
       "number": 3,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "body": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "body": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 21:46:27 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 18:18:02 GMT"
     },
     {
       "number": 4,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "body": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 22:20:53 GMT"
+    },
+    {
+      "number": 5,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "body": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 15:21:46 GMT"
+    },
+    {
+      "number": 6,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "body": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 23:42:46 GMT"
+    },
+    {
+      "number": 7,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "body": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 11:47:07 GMT"
+    },
+    {
+      "number": 8,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Truck explosion in New York City injures eight people",
+      "body": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 20:38:39 GMT"
+    },
+    {
+      "number": 9,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "body": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 19:52:32 GMT"
+    },
+    {
+      "number": 10,
+      "signal_type": "community_report",
+      "source": "bbc-world",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "body": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "labels": [],
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 04:10:27 GMT"
+    },
+    {
+      "number": 11,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
@@ -186,17 +256,17 @@
       "published": "Fri, 01 Jan 2027 01:08:55 GMT"
     },
     {
-      "number": 5,
+      "number": 12,
       "signal_type": "community_report",
       "source": "bbc-world",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "body": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "body": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 17:53:40 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 21:48:47 GMT"
     },
     {
-      "number": 6,
+      "number": 13,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -206,7 +276,7 @@
       "published": "Thu, 31 Dec 2026 20:15:31 GMT"
     },
     {
-      "number": 7,
+      "number": 14,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -216,7 +286,7 @@
       "published": "Thu, 31 Dec 2026 12:33:17 GMT"
     },
     {
-      "number": 8,
+      "number": 15,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
@@ -226,7 +296,7 @@
       "published": "Thu, 31 Dec 2026 17:09:13 GMT"
     },
     {
-      "number": 9,
+      "number": 16,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -236,7 +306,7 @@
       "published": "Thu, 31 Dec 2026 07:20:23 GMT"
     },
     {
-      "number": 10,
+      "number": 17,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
@@ -246,7 +316,7 @@
       "published": "Thu, 31 Dec 2026 11:08:35 GMT"
     },
     {
-      "number": 11,
+      "number": 18,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -256,7 +326,7 @@
       "published": "Thu, 31 Dec 2026 10:52:37 GMT"
     },
     {
-      "number": 12,
+      "number": 19,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
@@ -266,7 +336,7 @@
       "published": "Thu, 31 Dec 2026 10:11:44 GMT"
     },
     {
-      "number": 13,
+      "number": 20,
       "signal_type": "community_report",
       "source": "bbc-world",
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
@@ -274,79 +344,333 @@
       "labels": [],
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 01:52:39 GMT"
-    },
-    {
-      "number": 14,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Former Liberia vice-president ordered back to prison over drug charges",
-      "body": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 06:48:52 GMT"
-    },
-    {
-      "number": 15,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-      "body": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 10:26:02 GMT"
-    },
-    {
-      "number": 16,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "body": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 16:27:31 GMT"
-    },
-    {
-      "number": 17,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "body": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 18:02:06 GMT"
-    },
-    {
-      "number": 18,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "body": "The latest attacks have drawn condemnation from countries around the world.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 01:16:09 GMT"
-    },
-    {
-      "number": 19,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "body": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 16:12:12 GMT"
-    },
-    {
-      "number": 20,
-      "signal_type": "community_report",
-      "source": "bbc-world",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "body": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "labels": [],
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 18:59:27 GMT"
     }
   ],
   "priorities": [
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 1.3980369377327224,
+      "category": "niche_concern",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.10694444444444445,
+      "contestedness": 0.02750000000000001,
+      "impact": 0.11000000000000001,
+      "top_clusters": {
+        "ecosystem_oriented": 0.165,
+        "survival_focused": 0.1375
+      },
+      "bottom_clusters": {
+        "governance_oriented": 0.05500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.1375,
+        "stability_seeking": 0.0825,
+        "achievement_oriented": 0.0825,
+        "care_oriented": 0.0825,
+        "knowledge_oriented": 0.11000000000000001,
+        "governance_oriented": 0.05500000000000001,
+        "sovereignty_order_oriented": 0.11000000000000001,
+        "expression_oriented": 0.1375,
+        "ecosystem_oriented": 0.165
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0030250000000000016
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.14018010945856496,
+      "contestedness": 0.04044881460096436,
+      "impact": 0.0,
+      "top_clusters": {
+        "achievement_oriented": -0.061077427829345984,
+        "knowledge_oriented": -0.09028283467655088
+      },
+      "bottom_clusters": {
+        "care_oriented": -0.220452151836123
+      },
+      "cluster_means": {
+        "survival_focused": -0.1574909655322586,
+        "stability_seeking": -0.15320604962785087,
+        "achievement_oriented": -0.061077427829345984,
+        "care_oriented": -0.220452151836123,
+        "knowledge_oriented": -0.09028283467655088,
+        "governance_oriented": -0.19460467917158558,
+        "sovereignty_order_oriented": -0.13594323954183493,
+        "expression_oriented": -0.10405741115528536,
+        "ecosystem_oriented": -0.14450622575624972
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "title": "Truck explosion in New York City injures eight people",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
     {
       "signal_id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -355,7 +679,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.9444444444444444,
@@ -384,78 +708,6 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 2.8275868066500136,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.15305555555555556,
-      "contestedness": 0.0475,
-      "impact": 0.14250000000000002,
-      "top_clusters": {
-        "knowledge_oriented": 0.23750000000000002,
-        "expression_oriented": 0.23750000000000002
-      },
-      "bottom_clusters": {
-        "ecosystem_oriented": 0.09500000000000001
-      },
-      "cluster_means": {
-        "survival_focused": 0.09500000000000001,
-        "stability_seeking": 0.19000000000000003,
-        "achievement_oriented": 0.14250000000000002,
-        "care_oriented": 0.14250000000000002,
-        "knowledge_oriented": 0.23750000000000002,
-        "governance_oriented": 0.14250000000000002,
-        "sovereignty_order_oriented": 0.09500000000000001,
-        "expression_oriented": 0.23750000000000002,
-        "ecosystem_oriented": 0.09500000000000001
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0067687500000000005
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
       "signal_id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
       "source": "",
@@ -463,7 +715,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -492,37 +744,37 @@
       "contest_raw": 0.0
     },
     {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "signal_id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "source": "",
       "url": "",
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "category": "background_noise",
       "polarity": 1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
+      "sign_agreement": 0.6388888888888888,
+      "central_tendency": 0.15467174326489821,
+      "contestedness": 0.12509519530543606,
       "impact": 0.0,
       "top_clusters": {
         "survival_focused": 0.30611576347017955,
-        "sovereignty_order_oriented": 0.2692274331158296
+        "sovereignty_order_oriented": 0.2631497507940028
       },
       "bottom_clusters": {
-        "expression_oriented": 0.020915032679738564
+        "expression_oriented": -0.10427203355179596
       },
       "cluster_means": {
         "survival_focused": 0.30611576347017955,
-        "stability_seeking": 0.22867094492961337,
+        "stability_seeking": 0.193056816271423,
         "achievement_oriented": 0.14865843448963656,
-        "care_oriented": 0.14448665977361672,
-        "knowledge_oriented": 0.05502217152109515,
-        "governance_oriented": 0.1316388563762222,
-        "sovereignty_order_oriented": 0.2692274331158296,
-        "expression_oriented": 0.020915032679738564,
-        "ecosystem_oriented": 0.057250107828489355
+        "care_oriented": 0.06796162096598693,
+        "knowledge_oriented": -0.0322568173442684,
+        "governance_oriented": 0.0565231466379162,
+        "sovereignty_order_oriented": 0.2631497507940028,
+        "expression_oriented": -0.10427203355179596,
+        "ecosystem_oriented": -0.0880352037165209
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
@@ -535,7 +787,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -571,7 +823,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 2.297464215088793,
+      "contest_score": 2.9709585851735527,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.5,
@@ -607,7 +859,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "category": "background_noise",
       "polarity": 0,
       "sign_agreement": 1.0,
@@ -643,7 +895,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "category": "background_noise",
       "polarity": 1,
       "sign_agreement": 0.6666666666666666,
@@ -679,7 +931,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 1.0,
@@ -715,8 +967,8 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": 1.9456469849326916,
-      "category": "background_noise",
+      "contest_score": 2.533102148744989,
+      "category": "niche_concern",
       "polarity": -1,
       "sign_agreement": 0.6111111111111112,
       "central_tendency": 0.11981515650138913,
@@ -751,7 +1003,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 1.0,
@@ -787,7 +1039,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.5,
@@ -814,261 +1066,333 @@
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-      "title": "Former Liberia vice-president ordered back to prison over drug charges",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.30611576347017955,
-        "sovereignty_order_oriented": 0.2692274331158296
-      },
-      "bottom_clusters": {
-        "expression_oriented": 0.020915032679738564
-      },
-      "cluster_means": {
-        "survival_focused": 0.30611576347017955,
-        "stability_seeking": 0.22867094492961337,
-        "achievement_oriented": 0.14865843448963656,
-        "care_oriented": 0.14448665977361672,
-        "knowledge_oriented": 0.05502217152109515,
-        "governance_oriented": 0.1316388563762222,
-        "sovereignty_order_oriented": 0.2692274331158296,
-        "expression_oriented": 0.020915032679738564,
-        "ecosystem_oriented": 0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "expression_oriented": -0.020915032679738564,
-        "knowledge_oriented": -0.05502217152109515
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.30611576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.30611576347017955,
-        "stability_seeking": -0.22867094492961337,
-        "achievement_oriented": -0.14865843448963656,
-        "care_oriented": -0.14448665977361672,
-        "knowledge_oriented": -0.05502217152109515,
-        "governance_oriented": -0.1316388563762222,
-        "sovereignty_order_oriented": -0.2692274331158296,
-        "expression_oriented": -0.020915032679738564,
-        "ecosystem_oriented": -0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
     }
   ],
   "selected_priorities": [
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": 1.3980369377327224,
+      "category": "niche_concern",
+      "polarity": 1,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.10694444444444445,
+      "contestedness": 0.02750000000000001,
+      "impact": 0.11000000000000001,
+      "top_clusters": {
+        "ecosystem_oriented": 0.165,
+        "survival_focused": 0.1375
+      },
+      "bottom_clusters": {
+        "governance_oriented": 0.05500000000000001
+      },
+      "cluster_means": {
+        "survival_focused": 0.1375,
+        "stability_seeking": 0.0825,
+        "achievement_oriented": 0.0825,
+        "care_oriented": 0.0825,
+        "knowledge_oriented": 0.11000000000000001,
+        "governance_oriented": 0.05500000000000001,
+        "sovereignty_order_oriented": 0.11000000000000001,
+        "expression_oriented": 0.1375,
+        "ecosystem_oriented": 0.165
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0030250000000000016
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": 0,
+      "sign_agreement": 1.0,
+      "central_tendency": 0.0,
+      "contestedness": 0.0,
+      "impact": 0.0,
+      "top_clusters": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0
+      },
+      "bottom_clusters": {
+        "achievement_oriented": 0.0
+      },
+      "cluster_means": {
+        "survival_focused": 0.0,
+        "stability_seeking": 0.0,
+        "achievement_oriented": 0.0,
+        "care_oriented": 0.0,
+        "knowledge_oriented": 0.0,
+        "governance_oriented": 0.0,
+        "sovereignty_order_oriented": 0.0,
+        "expression_oriented": 0.0,
+        "ecosystem_oriented": 0.0
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.9722222222222222,
+      "central_tendency": 0.14018010945856496,
+      "contestedness": 0.04044881460096436,
+      "impact": 0.0,
+      "top_clusters": {
+        "achievement_oriented": -0.061077427829345984,
+        "knowledge_oriented": -0.09028283467655088
+      },
+      "bottom_clusters": {
+        "care_oriented": -0.220452151836123
+      },
+      "cluster_means": {
+        "survival_focused": -0.1574909655322586,
+        "stability_seeking": -0.15320604962785087,
+        "achievement_oriented": -0.061077427829345984,
+        "care_oriented": -0.220452151836123,
+        "knowledge_oriented": -0.09028283467655088,
+        "governance_oriented": -0.19460467917158558,
+        "sovereignty_order_oriented": -0.13594323954183493,
+        "expression_oriented": -0.10405741115528536,
+        "ecosystem_oriented": -0.14450622575624972
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "title": "Truck explosion in New York City injures eight people",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
+    {
+      "signal_id": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "source": "",
+      "url": "",
+      "published": "",
+      "classifier_fallback": true,
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "category": "background_noise",
+      "polarity": -1,
+      "sign_agreement": 0.8055555555555556,
+      "central_tendency": 0.1513317115760468,
+      "contestedness": 0.08723655194512736,
+      "impact": 0.0,
+      "top_clusters": {
+        "expression_oriented": -0.020915032679738564,
+        "knowledge_oriented": -0.05502217152109515
+      },
+      "bottom_clusters": {
+        "survival_focused": -0.30611576347017955
+      },
+      "cluster_means": {
+        "survival_focused": -0.30611576347017955,
+        "stability_seeking": -0.22867094492961337,
+        "achievement_oriented": -0.14865843448963656,
+        "care_oriented": -0.14448665977361672,
+        "knowledge_oriented": -0.05502217152109515,
+        "governance_oriented": -0.1316388563762222,
+        "sovereignty_order_oriented": -0.2692274331158296,
+        "expression_oriented": -0.020915032679738564,
+        "ecosystem_oriented": -0.057250107828489355
+      },
+      "priority_raw": 0.0,
+      "contest_raw": 0.0
+    },
     {
       "signal_id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -1077,7 +1401,7 @@
       "published": "",
       "classifier_fallback": true,
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "category": "background_noise",
       "polarity": -1,
       "sign_agreement": 0.9444444444444444,
@@ -1104,330 +1428,6 @@
       },
       "priority_raw": 0.0,
       "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 2.8275868066500136,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.15305555555555556,
-      "contestedness": 0.0475,
-      "impact": 0.14250000000000002,
-      "top_clusters": {
-        "knowledge_oriented": 0.23750000000000002,
-        "expression_oriented": 0.23750000000000002
-      },
-      "bottom_clusters": {
-        "ecosystem_oriented": 0.09500000000000001
-      },
-      "cluster_means": {
-        "survival_focused": 0.09500000000000001,
-        "stability_seeking": 0.19000000000000003,
-        "achievement_oriented": 0.14250000000000002,
-        "care_oriented": 0.14250000000000002,
-        "knowledge_oriented": 0.23750000000000002,
-        "governance_oriented": 0.14250000000000002,
-        "sovereignty_order_oriented": 0.09500000000000001,
-        "expression_oriented": 0.23750000000000002,
-        "ecosystem_oriented": 0.09500000000000001
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0067687500000000005
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.8055555555555556,
-      "central_tendency": 0.1513317115760468,
-      "contestedness": 0.08723655194512736,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.30611576347017955,
-        "sovereignty_order_oriented": 0.2692274331158296
-      },
-      "bottom_clusters": {
-        "expression_oriented": 0.020915032679738564
-      },
-      "cluster_means": {
-        "survival_focused": 0.30611576347017955,
-        "stability_seeking": 0.22867094492961337,
-        "achievement_oriented": 0.14865843448963656,
-        "care_oriented": 0.14448665977361672,
-        "knowledge_oriented": 0.05502217152109515,
-        "governance_oriented": 0.1316388563762222,
-        "sovereignty_order_oriented": 0.2692274331158296,
-        "expression_oriented": 0.020915032679738564,
-        "ecosystem_oriented": 0.057250107828489355
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": 2.297464215088793,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 0.5,
-      "central_tendency": 0.12408691923908549,
-      "contestedness": 0.03973655194512736,
-      "impact": 0.14250000000000002,
-      "top_clusters": {
-        "expression_oriented": 0.21658496732026145,
-        "knowledge_oriented": 0.18247782847890487
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.21111576347017955
-      },
-      "cluster_means": {
-        "survival_focused": -0.21111576347017955,
-        "stability_seeking": -0.038670944929613364,
-        "achievement_oriented": -0.006158434489636537,
-        "care_oriented": -0.0019866597736167,
-        "knowledge_oriented": 0.18247782847890487,
-        "governance_oriented": 0.010861143623777821,
-        "sovereignty_order_oriented": -0.17422743311582956,
-        "expression_oriented": 0.21658496732026145,
-        "ecosystem_oriented": 0.03774989217151066
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.005662458652180649
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 0,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.0,
-      "contestedness": 0.0,
-      "impact": 0.0,
-      "top_clusters": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0
-      },
-      "bottom_clusters": {
-        "achievement_oriented": 0.0
-      },
-      "cluster_means": {
-        "survival_focused": 0.0,
-        "stability_seeking": 0.0,
-        "achievement_oriented": 0.0,
-        "care_oriented": 0.0,
-        "knowledge_oriented": 0.0,
-        "governance_oriented": 0.0,
-        "sovereignty_order_oriented": 0.0,
-        "expression_oriented": 0.0,
-        "ecosystem_oriented": 0.0
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": 1,
-      "sign_agreement": 0.6666666666666666,
-      "central_tendency": 0.17940460169989494,
-      "contestedness": 0.1396034501113115,
-      "impact": 0.0,
-      "top_clusters": {
-        "sovereignty_order_oriented": 0.2914848953566216,
-        "survival_focused": 0.24986682942474386
-      },
-      "bottom_clusters": {
-        "expression_oriented": -0.14886024607994744
-      },
-      "cluster_means": {
-        "survival_focused": 0.24986682942474386,
-        "stability_seeking": 0.22132315562868413,
-        "achievement_oriented": 0.2493571920383036,
-        "care_oriented": 0.010511436996174212,
-        "knowledge_oriented": -0.07649260310942256,
-        "governance_oriented": 0.10975374192699208,
-        "sovereignty_order_oriented": 0.2914848953566216,
-        "expression_oriented": -0.14886024607994744,
-        "ecosystem_oriented": 0.017538709337778208
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
-    },
-    {
-      "signal_id": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "source": "",
-      "url": "",
-      "published": "",
-      "classifier_fallback": true,
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "category": "background_noise",
-      "polarity": -1,
-      "sign_agreement": 1.0,
-      "central_tendency": 0.20548419177151409,
-      "contestedness": 0.06561707544143143,
-      "impact": 0.0,
-      "top_clusters": {
-        "ecosystem_oriented": -0.10016126362446205,
-        "expression_oriented": -0.1312449786484749
-      },
-      "bottom_clusters": {
-        "survival_focused": -0.32883381620851626
-      },
-      "cluster_means": {
-        "survival_focused": -0.32883381620851626,
-        "stability_seeking": -0.2651702190371154,
-        "achievement_oriented": -0.2704406843479805,
-        "care_oriented": -0.15435667519551582,
-        "knowledge_oriented": -0.16577833906589348,
-        "governance_oriented": -0.15768860978724014,
-        "sovereignty_order_oriented": -0.275683140028428,
-        "expression_oriented": -0.1312449786484749,
-        "ecosystem_oriented": -0.10016126362446205
-      },
-      "priority_raw": 0.0,
-      "contest_raw": 0.0
     }
   ],
   "mood": {
@@ -1438,144 +1438,150 @@
   },
   "root_causes": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
       "rank": 1,
-      "target": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "name": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "root_cause": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "target": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "name": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "root_cause": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "contestedness": 0.21013753533995383,
+      "contest_score": -0.40600574539125084,
+      "contestedness": 0.0,
+      "mood": "→ flat",
+      "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
+      "signal_count": 1,
+      "signals": [
+        "Kashmir villagers tell BBC they dug for avalanche survivors for days"
+      ],
+      "timeline": "1-4 weeks",
+      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
+      "prediction": "Kashmir villagers tell BBC they dug for avalanche survivors for days is likely to remain unstable until clearer directional evidence appears.",
+      "falsification": "Signals tied to Kashmir villagers tell BBC they dug for avalanche survivors for days fade or reverse without spillover."
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "rank": 2,
+      "target": "Inside Havana shipyard targeted by US strikes",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "name": "Inside Havana shipyard targeted by US strikes",
+      "root_cause": "Inside Havana shipyard targeted by US strikes",
+      "severity": "moderate",
+      "category": "niche_concern",
+      "priority_score": 0.0,
+      "contest_score": 1.3980369377327224,
+      "contestedness": 0.02750000000000001,
+      "mood": "↗ positive",
+      "rationale": "Classified as Niche Concern with ↗ positive ensemble direction and strongest pull from ecosystem_oriented, survival_focused.",
+      "signal_count": 1,
+      "signals": [
+        "Inside Havana shipyard targeted by US strikes"
+      ],
+      "timeline": "1-4 weeks",
+      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
+      "prediction": "Momentum around Inside Havana shipyard targeted by US strikes is likely to compound if current conditions hold.",
+      "falsification": "Signals tied to Inside Havana shipyard targeted by US strikes fade or reverse without spillover."
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "rank": 3,
+      "target": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "name": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "root_cause": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "severity": "low",
+      "category": "background_noise",
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "contestedness": 0.0,
+      "mood": "→ flat",
+      "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
+      "signal_count": 1,
+      "signals": [
+        "Cuba says drones targeted in US strikes were for 'defensive' use"
+      ],
+      "timeline": "1-4 weeks",
+      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
+      "prediction": "Cuba says drones targeted in US strikes were for 'defensive' use is likely to remain unstable until clearer directional evidence appears.",
+      "falsification": "Signals tied to Cuba says drones targeted in US strikes were for 'defensive' use fade or reverse without spillover."
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "rank": 4,
+      "target": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "name": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "root_cause": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "severity": "low",
+      "category": "background_noise",
+      "priority_score": 0.0,
+      "contest_score": -0.40600574539125084,
+      "contestedness": 0.08723655194512736,
       "mood": "↘ negative",
       "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "Trump raises US auto tariffs on Canada in trade war escalation"
+        "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Pressure around Trump raises US auto tariffs on Canada in trade war escalation is likely to intensify or spill over without intervention.",
-      "falsification": "Signals tied to Trump raises US auto tariffs on Canada in trade war escalation fade or reverse without spillover."
+      "prediction": "Pressure around Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say fade or reverse without spillover."
     },
     {
-      "id": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "rank": 2,
-      "target": "'The toughest year for Cubans' - BBC reports from Havana",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "name": "'The toughest year for Cubans' - BBC reports from Havana",
-      "root_cause": "'The toughest year for Cubans' - BBC reports from Havana",
-      "severity": "low",
-      "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": 2.8275868066500136,
-      "contestedness": 0.0475,
-      "mood": "↗ positive",
-      "rationale": "Classified as Background Noise with ↗ positive ensemble direction and strongest pull from knowledge_oriented, expression_oriented.",
-      "signal_count": 1,
-      "signals": [
-        "'The toughest year for Cubans' - BBC reports from Havana"
-      ],
-      "timeline": "1-4 weeks",
-      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Momentum around 'The toughest year for Cubans' - BBC reports from Havana is likely to compound if current conditions hold.",
-      "falsification": "Signals tied to 'The toughest year for Cubans' - BBC reports from Havana fade or reverse without spillover."
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "rank": 3,
-      "target": "Trump says US working to get stranded Americans out of Cuba",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "name": "Trump says US working to get stranded Americans out of Cuba",
-      "root_cause": "Trump says US working to get stranded Americans out of Cuba",
-      "severity": "low",
-      "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "contestedness": 0.0,
-      "mood": "→ flat",
-      "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
-      "signal_count": 1,
-      "signals": [
-        "Trump says US working to get stranded Americans out of Cuba"
-      ],
-      "timeline": "1-4 weeks",
-      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Trump says US working to get stranded Americans out of Cuba is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to Trump says US working to get stranded Americans out of Cuba fade or reverse without spillover."
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "rank": 4,
-      "target": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "name": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "root_cause": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "severity": "low",
-      "category": "background_noise",
-      "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
-      "contestedness": 0.0,
-      "mood": "→ flat",
-      "rationale": "Classified as Background Noise with → flat ensemble direction and strongest pull from survival_focused, stability_seeking.",
-      "signal_count": 1,
-      "signals": [
-        "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
-      ],
-      "timeline": "1-4 weeks",
-      "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver is likely to remain unstable until clearer directional evidence appears.",
-      "falsification": "Signals tied to Actor Kiefer Sutherland facing charges in alleged assault on Uber driver fade or reverse without spillover."
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
       "rank": 5,
-      "target": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "name": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "root_cause": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "target": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "name": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "root_cause": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
       "severity": "low",
       "category": "background_noise",
       "priority_score": 0.0,
-      "contest_score": -0.4159234121571469,
+      "contest_score": -0.40600574539125084,
       "contestedness": 0.08723655194512736,
-      "mood": "↗ positive",
-      "rationale": "Classified as Background Noise with ↗ positive ensemble direction and strongest pull from survival_focused, sovereignty_order_oriented.",
+      "mood": "↘ negative",
+      "rationale": "Classified as Background Noise with ↘ negative ensemble direction and strongest pull from expression_oriented, knowledge_oriented.",
       "signal_count": 1,
       "signals": [
-        "At least 31 dead and dozens missing after avalanche buries Kashmir village"
+        "'Every step we take is a victory': One year on from deadly Swiss ski resort fire"
       ],
       "timeline": "1-4 weeks",
       "intervention": "Monitor the structural drivers and prepare targeted mitigations around the exposed subsystem.",
-      "prediction": "Momentum around At least 31 dead and dozens missing after avalanche buries Kashmir village is likely to compound if current conditions hold.",
-      "falsification": "Signals tied to At least 31 dead and dozens missing after avalanche buries Kashmir village fade or reverse without spillover."
+      "prediction": "Pressure around 'Every step we take is a victory': One year on from deadly Swiss ski resort fire is likely to intensify or spill over without intervention.",
+      "falsification": "Signals tied to 'Every step we take is a victory': One year on from deadly Swiss ski resort fire fade or reverse without spillover."
     }
   ],
-  "predictions": [],
-  "narrative": "Today reads as cautious 🟡: the ensemble sees Trump raises US auto tariffs on Canada in trade war escalation as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
+  "predictions": [
+    {
+      "root_cause": "Inside Havana shipyard targeted by US strikes",
+      "prediction": "Momentum around Inside Havana shipyard targeted by US strikes is likely to compound if current conditions hold.",
+      "timeline": "4-8 weeks",
+      "falsification": "Signals tied to Inside Havana shipyard targeted by US strikes fade or reverse without downstream spillover.",
+      "severity": "medium"
+    }
+  ],
+  "narrative": "Today reads as cautious 🟡: the ensemble sees Kashmir villagers tell BBC they dug for avalanche survivors for days as the clearest structural priority. The emphasis is less about headline volume than about compounding exposure across multiple value clusters. Watch whether these pressures broaden into adjacent systems over the next reporting cycle.",
   "noise_filtered": [
+    "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "In pictures: World rings in new year with spectacular celebrations",
+    "Truck explosion in New York City injures eight people",
+    "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
     "Trump raises US auto tariffs on Canada in trade war escalation",
-    "'The toughest year for Cubans' - BBC reports from Havana",
-    "Trump says US working to get stranded Americans out of Cuba",
     "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-    "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
     "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
     "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
     "Actor sues over Grand Theft Auto 6 character's resemblance to him",
     "Trump signs legislation to ban Chinese cars from US market",
     "Tour bus crashes in Turkey, killing 23 and injuring 25",
-    "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
     "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-    "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-    "Former Liberia vice-president ordered back to prison over drug charges",
-    "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-    "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-    "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-    "Bishop says more than 30 Christians beheaded in Mozambique",
-    "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-    "California's Rose Parade postponed for first time ever over relentless storm"
+    "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
   ],
   "matured_predictions": [],
   "delta": {
@@ -1584,76 +1590,70 @@
     "new_contested": [],
     "removed_priorities": [
       {
-        "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+        "title": "'The toughest year for Cubans' - BBC reports from Havana",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+        "title": "Trump says US working to get stranded Americans out of Cuba",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+        "title": "Former Liberia vice-president ordered back to prison over drug charges",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+        "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Resident investigated after eight killed in German building collapse",
+        "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Corsican crime figure shot dead in French Riviera",
+        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "New Dune film to be released in China despite cancellation of premiere",
+        "title": "Bishop says more than 30 Christians beheaded in Mozambique",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+        "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       },
       {
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "Watch: On the ground in Cuba after US strikes",
-        "reason": "No longer in today's news feed — story left the RSS cycle"
-      },
-      {
-        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
         "reason": "No longer in today's news feed — story left the RSS cycle"
       }
     ],
-    "category_changes": [],
+    "category_changes": [
+      "Al Jazeera cameraman killed in drone strike on hotel in Sudan: background_noise → niche_concern"
+    ],
     "priority_score_changes": [],
     "mood_shift": "",
     "structural_shifts": [
-      "niche_concern: 1 → 0"
+      "niche_concern: 0 → 2",
+      "Category change — Al Jazeera cameraman killed in drone strike on hotel in Sudan: background_noise → niche_concern"
     ],
     "continuing_priorities": [
+      "Trump raises US auto tariffs on Canada in trade war escalation",
+      "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
       "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-      "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "Bishop says more than 30 Christians beheaded in Mozambique",
-      "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "California's Rose Parade postponed for first time ever over relentless storm"
+      "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "Trump signs legislation to ban Chinese cars from US market",
+      "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
     ],
-    "new_stories": 16,
-    "carried_stories": 4,
+    "new_stories": 10,
+    "carried_stories": 10,
     "total_stories": 20,
-    "summary": "13 priorities dropped: Co-pilot who survived Nigeria plane crash dies in hospital (No longer in today's news feed — story left the RSS cycle); Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack (No longer in today's news feed — story left the RSS cycle); Bonding at Bite Club: The shark attack survivor group you hope to never join (No longer in today's news feed — story left the RSS cycle); Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio (No longer in today's news feed — story left the RSS cycle); South Korea set to end year with no foreign adoptions, for first time in 70 years (No longer in today's news feed — story left the RSS cycle); Resident investigated after eight killed in German building collapse (No longer in today's news feed — story left the RSS cycle); Corsican crime figure shot dead in French Riviera (No longer in today's news feed — story left the RSS cycle); New Dune film to be released in China despite cancellation of premiere (No longer in today's news feed — story left the RSS cycle); Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee (No longer in today's news feed — story left the RSS cycle); Google says cutting-edge AI code stolen in Christmas hack (No longer in today's news feed — story left the RSS cycle); AI allegations against award-winning Australian writer prompt magazine to remove stories (No longer in today's news feed — story left the RSS cycle); Watch: On the ground in Cuba after US strikes (No longer in today's news feed — story left the RSS cycle); Watch: Combining life on Kyiv's front line and backstage at the ballet (No longer in today's news feed — story left the RSS cycle) · Structural shifts: niche_concern: 1 → 0 · Signal freshness: 16 new, 4 carried, 20 total"
+    "summary": "10 priorities dropped: 'The toughest year for Cubans' - BBC reports from Havana (No longer in today's news feed — story left the RSS cycle); Trump says US working to get stranded Americans out of Cuba (No longer in today's news feed — story left the RSS cycle); At least 31 dead and dozens missing after avalanche buries Kashmir village (No longer in today's news feed — story left the RSS cycle); Former Liberia vice-president ordered back to prison over drug charges (No longer in today's news feed — story left the RSS cycle); Nigerian singer surrenders to police after concert no-show sparks deadly rampage (No longer in today's news feed — story left the RSS cycle); Boss of Gucci owner apologises after saying they 'milk' big spenders like cows (No longer in today's news feed — story left the RSS cycle); Snapchat owner agrees to pay up to $500m in US child safety settlement (No longer in today's news feed — story left the RSS cycle); Bishop says more than 30 Christians beheaded in Mozambique (No longer in today's news feed — story left the RSS cycle); Cuba 'will not kneel before the empire', President Díaz-Canel says (No longer in today's news feed — story left the RSS cycle); California's Rose Parade postponed for first time ever over relentless storm (No longer in today's news feed — story left the RSS cycle) · Priority category shifted: Al Jazeera cameraman killed in drone strike on hotel in Sudan: background_noise → niche_concern · Structural shifts: niche_concern: 0 → 2; Category change — Al Jazeera cameraman killed in drone strike on hotel in Sudan: background_noise → niche_concern · Signal freshness: 10 new, 10 carried, 20 total"
   }
 }
